@@ -1,0 +1,352 @@
+[
+ {
+  "rating": 2,
+  "title": "Expected a better product",
+  "text": "Too much swee",
+  "city": "Banapur",
+  "state": "Odisha",
+  "created": "6 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 2,
+  "title": "Bad quality",
+  "text": "Bad Quality",
+  "city": "Chakdah",
+  "state": "West Bengal",
+  "created": "6 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 3,
+  "title": "Does the job",
+  "text": "",
+  "city": "Dhenkanal",
+  "state": "Odisha",
+  "created": "3 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 3,
+  "title": "Fair",
+  "text": "Good but orange flavour not present.",
+  "city": "Ghaziabad",
+  "state": "Uttar Pradesh",
+  "created": "5 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 3,
+  "title": "Just okay",
+  "text": "Just good",
+  "city": "Kamrup District",
+  "state": "Assam",
+  "created": "5 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 3,
+  "title": "Decent product",
+  "text": "Good",
+  "city": "Nazira",
+  "state": "Assam",
+  "created": "6 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 3,
+  "title": "Just okay",
+  "text": "Good",
+  "city": "Golaghat",
+  "state": "Assam",
+  "created": "6 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Pretty good",
+  "text": "Good",
+  "city": "Howrah",
+  "state": "West Bengal",
+  "created": "2 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Worth the money",
+  "text": "Product is good",
+  "city": "Kangra",
+  "state": "Himachal Pradesh",
+  "created": "3 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Nice product",
+  "text": "Very good product as per price",
+  "city": "Bankura",
+  "state": "West Bengal",
+  "created": "4 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Good choice",
+  "text": "As on price proformance is better",
+  "city": "Dhenkanal",
+  "state": "Odisha",
+  "created": "4 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Wonderful",
+  "text": "All good",
+  "city": "Mahrajganj Mahrajganj District",
+  "state": "Uttar Pradesh",
+  "created": "5 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Good quality product",
+  "text": "Value for money good product",
+  "city": "Thane",
+  "state": "Maharashtra",
+  "created": "5 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Very Good",
+  "text": "Value for money",
+  "city": "Purba Bardhaman District",
+  "state": "West Bengal",
+  "created": "5 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Wonderful",
+  "text": "Its go",
+  "city": "Nadia",
+  "state": "West Bengal",
+  "created": "5 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Just wow!",
+  "text": "This is the best electrolyte for instant extra energy.... I am very much satisfied",
+  "city": "Kendrapara District",
+  "state": "Odisha",
+  "created": "6 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Fabulous!",
+  "text": "Nice",
+  "city": "Morigaon",
+  "state": "Assam",
+  "created": "1 month ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Mind-blowing purchase",
+  "text": "Good",
+  "city": "Bhagalpur",
+  "state": "Bihar",
+  "created": "3 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Wonderful",
+  "text": "Quality good",
+  "city": "Kannur",
+  "state": "Kerala",
+  "created": "4 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Must buy!",
+  "text": "Good",
+  "city": "Tiruchirappalli District",
+  "state": "Tamil Nadu",
+  "created": "4 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Awesome",
+  "text": "Nice product",
+  "city": "Cuttack District",
+  "state": "Odisha",
+  "created": "4 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Brilliant",
+  "text": "Best",
+  "city": "Bhubaneswar",
+  "state": "Odisha",
+  "created": "4 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Brilliant",
+  "text": "Nice 1",
+  "city": "Nagpur",
+  "state": "Maharashtra",
+  "created": "5 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Wonderful",
+  "text": "Very effective",
+  "city": "Thrissur",
+  "state": "Kerala",
+  "created": "5 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Must buy!",
+  "text": "Good",
+  "city": "Boudh",
+  "state": "Odisha",
+  "created": "5 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Awesome",
+  "text": "Tasty",
+  "city": "Medinipur",
+  "state": "West Bengal",
+  "created": "5 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Worth every penny",
+  "text": "Must buy",
+  "city": "Nua Hata",
+  "state": "Odisha",
+  "created": "5 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Terrific purchase",
+  "text": "Nice product under cheap price.",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "created": "6 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Mind-blowing purchase",
+  "text": "Best",
+  "city": "Kannur",
+  "state": "Kerala",
+  "created": "6 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Just wow!",
+  "text": "Best product",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "created": "6 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Wonderful",
+  "text": "Good",
+  "city": "Greater Noida",
+  "state": "Uttar Pradesh",
+  "created": "6 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Perfect product!",
+  "text": "Beats in-store pricing.",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "created": "6 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Wonderful",
+  "text": "Nice product",
+  "city": "Patna",
+  "state": "Bihar",
+  "created": "6 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Great product",
+  "text": "Nice",
+  "city": "Ujjain",
+  "state": "Madhya Pradesh",
+  "created": "7 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Simply awesome",
+  "text": "",
+  "city": "Jajapur District",
+  "state": "Odisha",
+  "created": "7 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ }
+]

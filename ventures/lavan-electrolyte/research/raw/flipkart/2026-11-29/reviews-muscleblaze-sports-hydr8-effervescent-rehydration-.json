@@ -1,0 +1,392 @@
+[
+ {
+  "rating": 1,
+  "title": "Absolute rubbish!",
+  "text": "Taste very bad !! One of the worst thing I shop .",
+  "city": "Bamora",
+  "state": "Madhya Pradesh",
+  "created": "Aug, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 1,
+  "title": "Worthless",
+  "text": "Very bad..No effect at all",
+  "city": "Guwahati",
+  "state": "Assam",
+  "created": "Aug, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 1,
+  "title": "Hated it!",
+  "text": "",
+  "city": "Kanpur",
+  "state": "Uttar Pradesh",
+  "created": "Mar, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 1,
+  "title": "Worst experience ever!",
+  "text": "Very bad taste dont buy",
+  "city": "Solapur",
+  "state": "Maharashtra",
+  "created": "Feb, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 1,
+  "title": "Useless product",
+  "text": "Worst product ever no result with 0 benefit",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "created": "May, 2024",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 2,
+  "title": "Not good",
+  "text": "Not that great,",
+  "city": "Bodri",
+  "state": "Chhattisgarh",
+  "created": "Apr, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 2,
+  "title": "Bad quality",
+  "text": "Not that much efficient as expected ok product",
+  "city": "Chengalpattu District",
+  "state": "Tamil Nadu",
+  "created": "May, 2024",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 3,
+  "title": "Decent product",
+  "text": "Taste very bad\ud83d\ude14",
+  "city": "Jorhat",
+  "state": "Assam",
+  "created": "Jun, 2024",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 3,
+  "title": "Does the job",
+  "text": "Best product",
+  "city": "Pen",
+  "state": "Maharashtra",
+  "created": "Aug, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Worth the money",
+  "text": "To good for athletes for running workout se 5 minutes phle Lelo Pani ke sath",
+  "city": "Jalaun District",
+  "state": "Uttar Pradesh",
+  "created": "Dec, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Good choice",
+  "text": "Product is good but muscleblaze need to improve taste",
+  "city": "Saidpur Ghazipur District",
+  "state": "Uttar Pradesh",
+  "created": "5 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Delightful",
+  "text": "Good product",
+  "city": "Singrauli District",
+  "state": "Madhya Pradesh",
+  "created": "7 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Value-for-money",
+  "text": "Nice product",
+  "city": "Raigarh District",
+  "state": "Maharashtra",
+  "created": "Sep, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Wonderful",
+  "text": "Good \ud83d\udc4d",
+  "city": "Shahjahanpur",
+  "state": "Uttar Pradesh",
+  "created": "Jul, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Really Nice",
+  "text": "Super Best products",
+  "city": "Farrukhnagar",
+  "state": "Haryana",
+  "created": "Jan, 2024",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Worth the money",
+  "text": "Great product, After using it for few days it really works. It helped a lot during my intense workout keeping it hydrated and energetic.",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "created": "Nov, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Fabulous!",
+  "text": "Very helpful for gymfreaks\ud83d\udcaa\ud83d\udca5go for it!",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "created": "May, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Best in the market!",
+  "text": "Good",
+  "city": "Akola District",
+  "state": "Maharashtra",
+  "created": "Jun, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Classy product",
+  "text": "Good product \u2764\ufe0f",
+  "city": "Dhamtari",
+  "state": "Chhattisgarh",
+  "created": "3 days ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Simply awesome",
+  "text": "Good product",
+  "city": "Kutiyana",
+  "state": "Gujarat",
+  "created": "1 month ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Great product",
+  "text": "Activily Fine",
+  "city": "Cuttack",
+  "state": "Odisha",
+  "created": "5 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Brilliant",
+  "text": "Good o",
+  "city": "Sitamarhi",
+  "state": "Bihar",
+  "created": "7 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Simply awesome",
+  "text": "Very nice product thankyou flipkart \ud83d\udc9d",
+  "city": "Samastipur",
+  "state": "Bihar",
+  "created": "8 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Brilliant",
+  "text": "Nice product",
+  "city": "Guwahati",
+  "state": "Assam",
+  "created": "8 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Classy product",
+  "text": "Super",
+  "city": "Nalgonda",
+  "state": "Telangana",
+  "created": "May, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Best in the market!",
+  "text": "Good power good energy",
+  "city": "Raigarh District",
+  "state": "Maharashtra",
+  "created": "Jan, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Brilliant",
+  "text": "Average go for other sports tablets",
+  "city": "Kupwara",
+  "state": "Jammu & Kashmir",
+  "created": "Dec, 2024",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Perfect product!",
+  "text": "Nice",
+  "city": "Ranaghat",
+  "state": "West Bengal",
+  "created": "Aug, 2024",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Fabulous!",
+  "text": "Good for hydration",
+  "city": "Faridabad",
+  "state": "Haryana",
+  "created": "Apr, 2024",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Terrific",
+  "text": "Good test",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "created": "Dec, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Mind-blowing purchase",
+  "text": "Amazing product \ud83d\udc4d",
+  "city": "Ghaziabad",
+  "state": "Uttar Pradesh",
+  "created": "Dec, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Best in the market!",
+  "text": "Super for work out time i like this product",
+  "city": "Haveri District",
+  "state": "Karnataka",
+  "created": "Nov, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Excellent",
+  "text": "Just ok \ud83d\udc4c",
+  "city": "Kanpur",
+  "state": "Uttar Pradesh",
+  "created": "Oct, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Super!",
+  "text": "Loved this \ud83d\ude4c\ud83c\udffb",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "created": "Oct, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Best in the market!",
+  "text": "Super \ud83d\udc4d",
+  "city": "Noida",
+  "state": "Uttar Pradesh",
+  "created": "Sep, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Awesome",
+  "text": "",
+  "city": "Chandannagar",
+  "state": "West Bengal",
+  "created": "Aug, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Highly recommended",
+  "text": "Amazing tsamina",
+  "city": "Roha Ashtami",
+  "state": "Maharashtra",
+  "created": "Jul, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Excellent",
+  "text": "Nice",
+  "city": "Kanpur",
+  "state": "Uttar Pradesh",
+  "created": "Jun, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Best in the market!",
+  "text": "Nice",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "created": "Jun, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ }
+]

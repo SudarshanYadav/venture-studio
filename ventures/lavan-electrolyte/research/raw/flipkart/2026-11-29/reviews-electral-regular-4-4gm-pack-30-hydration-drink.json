@@ -1,0 +1,102 @@
+[
+ {
+  "rating": 4,
+  "title": "Value-for-money",
+  "text": "Good but More price",
+  "city": "Ibrahimpatnam",
+  "state": "Telangana",
+  "created": "Jun, 2022",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Value-for-money",
+  "text": "Same  price",
+  "city": "Paschim Medinipur District",
+  "state": "West Bengal",
+  "created": "Apr, 2021",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Excellent",
+  "text": "Awesome just go for it, best intra workout.",
+  "city": "Ramnagar",
+  "state": "Uttrakhand",
+  "created": "Sep, 2022",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Perfect product!",
+  "text": "Good",
+  "city": "Jasidih",
+  "state": "Jharkhand",
+  "created": "Apr, 2021",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Classy product",
+  "text": "Nice product",
+  "city": "Lakhipur Cachar District",
+  "state": "Assam",
+  "created": "Apr, 2021",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Very Good",
+  "text": "Good",
+  "city": "Hisar",
+  "state": "Haryana",
+  "created": "Feb, 2023",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Excellent",
+  "text": "Good \ud83d\udc4d\ud83e\udd1e",
+  "city": "Jewar",
+  "state": "Uttar Pradesh",
+  "created": "Jan, 2023",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ },
+ {
+  "rating": 1,
+  "title": "Don't waste your money",
+  "text": "Very bad",
+  "city": "Konnagar",
+  "state": "West Bengal",
+  "created": "Nov, 2022",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Highly recommended",
+  "text": "Very very nice",
+  "city": "Bokaro Steel City",
+  "state": "Jharkhand",
+  "created": "Oct, 2022",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Great product",
+  "text": "Thank u flipkart",
+  "city": "Uttara Kannada District",
+  "state": "Karnataka",
+  "created": "Oct, 2022",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ }
+]

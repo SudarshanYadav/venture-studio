@@ -1,0 +1,322 @@
+[
+ {
+  "rating": 1,
+  "title": "Worthless",
+  "text": "Taste very bad",
+  "city": "Jhargram",
+  "state": "West Bengal",
+  "created": "1 month ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 1,
+  "title": "Useless product",
+  "text": "only for atheletes not for normal purpose. pls dnt buy for normal use",
+  "city": "Garhwal District",
+  "state": "Uttrakhand",
+  "created": "4 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 1,
+  "title": "Unsatisfactory",
+  "text": "Worst product..",
+  "city": "Bhadrak",
+  "state": "Odisha",
+  "created": "Jul, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 2,
+  "title": "Could be way better",
+  "text": "The smell is kinda funny and more over its a pungent smelling",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "created": "Nov, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 2,
+  "title": "Slightly disappointed",
+  "text": "Broken pieces",
+  "city": "Jammu.",
+  "state": "Jammu & Kashmir",
+  "created": "Aug, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 3,
+  "title": "Good",
+  "text": "Taste is not that good ....lemon !",
+  "city": "Kharagpur",
+  "state": "West Bengal",
+  "created": "Oct, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 3,
+  "title": "Does the job",
+  "text": "Taste is not good enough",
+  "city": "Katghar Lalganj",
+  "state": "Uttar Pradesh",
+  "created": "Mar, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Pretty good",
+  "text": "Taste is good \ud83d\udc4d",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "created": "Jun, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Pretty good",
+  "text": "Good",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "created": "11 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Good quality product",
+  "text": "V good",
+  "city": "Yavatmal District",
+  "state": "Maharashtra",
+  "created": "Jan, 2024",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Worth the money",
+  "text": "Amazing product",
+  "city": "Itahar",
+  "state": "West Bengal",
+  "created": "Jun, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Wonderful",
+  "text": "Osm product",
+  "city": "Muzaffarpur District",
+  "state": "Bihar",
+  "created": "May, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Terrific purchase",
+  "text": "Great",
+  "city": "Pandaria",
+  "state": "Chhattisgarh",
+  "created": "6 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Fabulous!",
+  "text": "Lovely product",
+  "city": "Ratlam",
+  "state": "Madhya Pradesh",
+  "created": "1 month ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Perfect product!",
+  "text": "Healthy for Body",
+  "city": "Palanpur",
+  "state": "Gujarat",
+  "created": "2 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Perfect product!",
+  "text": "Good",
+  "city": "Fatehabad",
+  "state": "Haryana",
+  "created": "3 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Just wow!",
+  "text": "Loved it",
+  "city": "Habra",
+  "state": "West Bengal",
+  "created": "7 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Terrific purchase",
+  "text": "Best after heavy work",
+  "city": "Bhilai",
+  "state": "Chhattisgarh",
+  "created": "Sep, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Worth every penny",
+  "text": "Good",
+  "city": "Dehradun",
+  "state": "Uttrakhand",
+  "created": "Aug, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Just wow!",
+  "text": "Running useful",
+  "city": "Darbhanga",
+  "state": "Bihar",
+  "created": "Jun, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Worth every penny",
+  "text": "Loved it",
+  "city": "Bolpur",
+  "state": "West Bengal",
+  "created": "Apr, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Super!",
+  "text": "MB electrolytes are the best during workout sessions",
+  "city": "Pune District",
+  "state": "Maharashtra",
+  "created": "Apr, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Must buy!",
+  "text": "Awesome taste",
+  "city": "Jalpaiguri District",
+  "state": "West Bengal",
+  "created": "Mar, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Brilliant",
+  "text": "Super",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "created": "Dec, 2024",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Terrific",
+  "text": "Good",
+  "city": "Sikar",
+  "state": "Rajasthan",
+  "created": "Jun, 2024",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Wonderful",
+  "text": "Very Refreshing",
+  "city": "Berhampur",
+  "state": "Odisha",
+  "created": "Jan, 2024",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Great product",
+  "text": "Nice",
+  "city": "Ahmadnagar District",
+  "state": "Maharashtra",
+  "created": "Jan, 2024",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Classy product",
+  "text": "Good product for zim working",
+  "city": "Kanpur",
+  "state": "Uttar Pradesh",
+  "created": "Oct, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Must buy!",
+  "text": "Outstanding",
+  "city": "Baripada",
+  "state": "Odisha",
+  "created": "Oct, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Worth every penny",
+  "text": "Fast delivery. tqs Flipkart...it is inja .",
+  "city": "Bamun Sualkuchi",
+  "state": "Assam",
+  "created": "Aug, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Perfect product!",
+  "text": "Nice",
+  "city": "Pipiganj",
+  "state": "Uttar Pradesh",
+  "created": "Aug, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Just wow!",
+  "text": "This product is very good \ud83d\ude0a\u2764\ufe0f",
+  "city": "Kokrajhar District",
+  "state": "Assam",
+  "created": "Jun, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ }
+]

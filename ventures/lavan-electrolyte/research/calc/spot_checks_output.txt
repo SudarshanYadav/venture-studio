@@ -1,0 +1,17 @@
+PASS Wellversed OSMO 30 sachets Rs 389 / MRP 599 | {'t': 'Default Title', 'price': '389.00', 'compare_at': '599.00', 'available': True}
+PASS Hydrasalt pack of 15 Rs 639 / 799 | {'t': 'Blood Orange / Pack of 1', 'price': '639.00', 'compare_at': '799.00', 'available': True}
+PASS Hydrasalt sodium 304 mg, potassium 200 mg, magnesium 250 mg, 6 g stick | page text
+PASS UP&RUN Rs 599, '1000mg sodium per sachet', stevia, 15 sachets | page text + feed
+PASS Fast&Up Reload Zero sticks 15 = Rs 449, Rs 29.93 per serving, sweetener INS 955 | page text
+PASS Unived Daily Hydration Rs 600 / 20 sachets / Rs 30 per serving; dextrose 22.02 g per sachet | page text + products.json body
+PASS Glucon-D Tangy Orange 450 g ratings sum = 72,372 | 72372
+PASS Fast&Up Reload Berry listing ratings sum = 2,245 | {'1': 139, '2': 72, '3': 184, '4': 436, '5': 1414}
+PASS GST Notif 9/2025: '2106 (other than 21069020)' appears before 'Schedule II - 18 %' (i.e. Schedule I 5%) | pos 38574 < 125691
+PASS GST Notif 9/2025: Schedule III 40% lists 2202 10 and 2202 99 90 'Other non-alcoholic beverages' | text
+PASS Entrackr: Fullife revenue Rs 188 crore FY24 from Rs 171 crore FY23 | page text
+PASS Deloitte-HFA: 12.3 million in 2024, 0.8 percent penetration | page text
+PASS Delhi HC 31.10.2025: embargo on the word ORS 'whether as a standalone term or in combination with any prefix/suffix' | order text
+PASS Merit Healthcare listing: Rs 120/Kg, MOQ 500 Kg (C-Jal) and 300 Kg | page text
+PASS FSSAI FAQ 26-07-2022 Q71: third-party manufacture needs licence under 'Relabeller' | FAQ text
+
+15/15 checks pass
