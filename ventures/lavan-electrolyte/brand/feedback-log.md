@@ -3,7 +3,7 @@
 Owner: Brand Strategist. Past entries are never edited; add a new entry per round.
 
 ## Current taste profile
-_Updated after round 4 (2026-12-03): name set by the founder to Maximus (placeholder pending trademark attorney); direction and colour still open. Earlier note: updated after round 3 (2026-12-03): added the founder wish to emulate Humantra (principles only). Source: founder reactions to round 1, relayed and summarised by the CEO. One round only so far, so none of this is a durable lesson yet unless the founder stated it as a rule._
+_Updated after round 5 (2026-12-03): founder wants to copy the Humantra genre as Minimalist did with The Ordinary (verbatim in log); round 5 built genre-close, awaiting pick. Earlier: updated after round 4 (2026-12-03): name set by the founder to Maximus (placeholder pending trademark attorney); direction and colour still open. Earlier note: updated after round 3 (2026-12-03): added the founder wish to emulate Humantra (principles only). Source: founder reactions to round 1, relayed and summarised by the CEO. One round only so far, so none of this is a durable lesson yet unless the founder stated it as a rule._
 
 | Dimension | Leaning | Evidence (round) |
 |---|---|---|
@@ -171,3 +171,34 @@ Other candidates shown: A (Pehar, Saara, Lavana), B (Ghoont, Gatak, Jhatpat), C 
 **Decided:** name = Maximus as placeholder (founder). Nothing else.
 
 **Bar status (concept stage):** B9, B10 checked (two OFL families per direction, six colours, contrast computed, all AA for all four palettes). B1 NOT RUN. B2 partly: DNS shows .in, .co.in, .com taken or parked, handles NOT RUN. B3 to B5 NOT RUN. B6 partly: 8 names scored on the rubric, none tested. Still DRAFT.
+
+
+---
+
+## Founder remark before round 5 (received 2026-12-03, via the CEO; new entry)
+
+**Founder's words (verbatim):** "Minimalist copied ordinary in India, it was not a problem. Similarly we can copy humantra".
+
+**CEO position, agreed with the founder:** copy the playbook and genre (as Minimalist did with The Ordinary), with our own name, logo and pack. Never their name, logo, exact pack and colour combination, taglines, photos, or health and function claims.
+
+---
+
+## Round 5 (2026-12-03): Minimalist-style, genre-close
+
+**Decides:** final look and colour: Main (light paper) or Variant (dark ink); whether anything is too close to Humantra.
+
+**Teardown gap retried:** humantra.co.uk (text and alt text only) and a search for pack colours. Still no logo, palette, type or pack artwork seen. One weak marketplace field lists a Berry Pomegranate box as blue (S). So the closeness is to the genre cues found in text (O/S) plus premium DTC electrolyte norms (I), not to a pack I viewed. Tags are in the page's collapsed "genre borrowed" table.
+
+**Shown:** `ventures/lavan-electrolyte/brand/round-5/round-5.html`. Logo (3 grounds) and name-swap tiles (Maximus, Aroh, Summa); variety carton plus 3 sticks; single-flavour cartons; phone ad; website hero. Main = light paper, full colour block per flavour (nimbu lemon, orange, aam panna green), big lowercase flavour name, a disc over a horizon at low, half, full level as flavour code. Variant = same on dark ink.
+
+**Screenshots (Chrome headless, deviceScaleFactor 1):** `round-5/screenshot-desktop-top.png`, `screenshot-desktop-full.png` (1366), `screenshot-phone-top.png`, `screenshot-phone-full.png` (390).
+
+**Distance check:** 1 name PASS on paper; 2 side by side NOT RUN; 3 mark NOT RUN; 4 colour combination NOT RUN; 5 copy PASS against known protected lines (full-site search NOT RUN). Founder 2-minute side-by-side needed.
+
+**Questions asked:** (1) Main or variant? (2) Side-by-side with real Humantra pack: too close on mark or colour? (3) Keep the rising-disc glyph or go more fruit-forward?
+
+**Founder's answers (verbatim):** _awaiting_
+
+**Decided:** nothing yet.
+
+**Bar status (concept stage):** B9 (2 OFL families: Bricolage Grotesque, Instrument Sans) and B10 (6 colours, all text pairs AA, computed) checked. B1 to B6, B8, B11 to B13, B15 NOT RUN or not testable. Compliance grep (ORS, hydrat, cure, treat, boost, detox, immunity, natural, clean, sugar-free, energy, focus, performance): 0 hits. No external image URLs. Still DRAFT.
