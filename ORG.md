@@ -1,6 +1,6 @@
 # ORG: venture-studio org chart and status
 
-Last updated: 2026-12-03 by chief-of-staff (onboarded Flavour & Product Developer and Brand Strategist for Lavan; founder chose Lavan for launch prep, see [decision](decisions/2026-12-03-lavan-launch-prep.md); Lavan price owned by founder; Mrudu NO-GO on the shower-cartridge form still pending founder confirmation; other chat's branch merged locally, push pending founder OK).
+Last updated: 2026-12-03 by chief-of-staff (Flavour & Product Developer DONE and reviewed by CEO; Brand Strategist rounds 1 and 2 DONE, awaiting founder pick of name and colour; Lavan launch-prep founder OKs pending; feedback-loop lessons added to both agents; 6 local commits not yet pushed; Mrudu NO-GO on the shower-cartridge form still pending founder confirmation).
 
 **Rule: two-way street.** Every specialist challenges the brief and flags what the studio is missing; every report ends with "What I'd do differently / what we're missing"; the CEO passes material pushback to the founder with its own view alongside. See `CLAUDE.md` §5 and [decision](decisions/2026-11-25-two-way-street.md).
 
@@ -55,8 +55,10 @@ Founder (board: approves money, launches, publishing, contacts, GitHub pushes)
 | Market Researcher | WaterScience CLEO tap deep dive, cost to make, demand by city | **IN PROGRESS** | `ventures/mrudu-shower-softener/research/REPORT.md` §16 (not yet written) |
 | Market Researcher | Lavan electrolyte: Stage 0 (decode inspiration brand Humantra) + Stage 1 (India market map) + feedback on proposed 5-stage research structure | **DONE (reviewed by CEO)**. Stage 0: CONTINUE. Stage 1: CONTINUE to a narrow Stage 2, low confidence; ₹599/20 fails the CAC bar (max CAC about ₹289 GST-incl.), works only at about ₹699–899. Known gaps: no Indian customer quotes; Amazon.in, Blinkit and Zepto, and Meta Ad Library were blocked; costs are placeholders. | `ventures/lavan-electrolyte/research/` (`REPORT.md`, `structure-feedback.md`, `customer-voice.md`, `sources.md`, `calc/`) |
 | Recruiter | Hire Flavour & Product Developer + Brand Strategist; source skills | **DONE (reviewed by CEO)** | Both agent files (`.claude/agents/flavour-product-developer.md`, `.claude/agents/brand-strategist.md`), `.claude/skills/product-marketing/` (MIT, vetted), `.claude/skills/SOURCES.md` |
-| Flavour & Product Developer | Lavan flavour research, product spec, co-packer shortlist, FSSAI route, taste-panel protocol | **IN PROGRESS** | `ventures/lavan-electrolyte/product/` (folder created by the agent on first output) |
-| Brand Strategist | Lavan brand round 1: 3 premium directions + founder questions | **IN PROGRESS** | `ventures/lavan-electrolyte/brand/` (feedback log at `ventures/lavan-electrolyte/brand/feedback-log.md`, created by the agent on first output) |
+| Flavour & Product Developer | Lavan flavour research, product spec, co-packer shortlist, FSSAI route, taste-panel protocol | **DONE (reviewed by CEO)**. Launch set: Nimbu, Orange, Aam panna, plus 1 gated (Jaljeera or tender coconut). FSSAI timing is unknown and may push first shipment to about week 14–18 (CEO estimate; the FSSAI file says "later than week 10", not yet 14–18). | `ventures/lavan-electrolyte/product/` (`flavour-research.md`, `product-spec.md`, `copacker-shortlist.md`, `fssai-route.md`, `taste-panel-protocol.md` + `taste-panel-results-template.csv`, `sources.md`). Not yet present from the agent's output list: `formulation-brief.md`, `fssai-and-labelling.md`, `premium-feel-spec.md` (`product-spec.md` and `fssai-route.md` cover part of this; CEO to decide if they are still needed). |
+| Brand Strategist | Lavan brand: rounds 1 and 2 (audience, name, colour, pack) | **Rounds 1 and 2 DONE (reviewed by CEO); awaiting founder pick of name + colour.** Lead pick: Aroh in Glacier & violet (runner-up Dhruv). Still DRAFT against the quality bar; no trademark, domain or reading tests run. | `ventures/lavan-electrolyte/brand/` (`round-1/directions.html`, `round-2/round-2.html`, `feedback-log.md`) |
+
+**Feedback loop (2026-12-03, CLAUDE.md §13):** Brand Strategist got two lessons in `.claude/agents/brand-strategist.md` ("Lessons from the founder"): lead every round with big visuals and minimal text, reasoning collapsed; Lavan audience is 25 to 40 and the "superpower" feel is carried through name, symbol and voice only, never sport or performance promises (FSSAI FAQ 46). Flavour & Product Developer got one lesson in `.claude/agents/flavour-product-developer.md`: launch narrow (3 + 1 gated), wide range as variety pack and rotating drops.
 
 **Feedback loop (2026-11-27):** the scope-check lesson (never inherit geography or segment from the brief) was added to `.claude/agents/market-researcher.md` ("Lessons from the founder") and to `playbooks/market-research.md` Stage 1 (item 1a).
 
@@ -92,3 +94,10 @@ Founder (board: approves money, launches, publishing, contacts, GitHub pushes)
     - (c) samples plus a taste panel;
     - (d) real product photography;
     - (e) packaging engineering / printer proof.
+13. **Founder OKs pending (Lavan, 2026-12-03; none taken):**
+    - ₹1,859 competitor benchmark purchase;
+    - contact 2–3 co-packers for quotes (shortlist in `ventures/lavan-electrolyte/product/copacker-shortlist.md`);
+    - food-law consultant (fee unknown);
+    - IP India, domain and handle tests for the picked name, then a trademark attorney;
+    - optional founder screenshots of Indian reviews.
+    - **Git:** 6 local commits on `claude/peaceful-brahmagupta-7c6erg` are not yet pushed (founder OK pending).

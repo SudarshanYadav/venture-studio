@@ -85,3 +85,4 @@ Apply these on every job. Newest last. Format: date: lesson (why).
 - 2026-11-26: Read the actual pages; mark anything seen only in a search snippet as S and lower its confidence.
 - 2026-11-27: Never inherit geography or segment from a venture brief. Test it with demand evidence and state why the scope was chosen.
 - 2026-12-03: Pricing is the founder's call. Report landed cost and quotes as facts; do not set or recommend a selling price (Lavan launch-prep decision).
+- 2026-12-03: Launch narrow (3 flavours + 1 gated) and keep the wide range as a variety pack and rotating drops (CEO-accepted recommendation; MOQ and shelf-life risk per flavour).

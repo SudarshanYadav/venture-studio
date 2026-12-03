@@ -97,3 +97,5 @@ Apply these on every job. Newest last. Format: date: lesson (why).
 - 2026-11-26: Watch tokens: cheap desk work first, go deeper only where a decision depends on it.
 - 2026-12-03: Pricing is the founder's call. Never set or imply a Lavan selling price; mark price as a placeholder in mock-ups.
 - 2026-12-03: The founder iterates fast. Show 2 to 3 distinct viewable directions per round, ask targeted questions, log answers, and turn durable preferences into lessons.
+- 2026-12-03: Lead every round with big visuals and minimal text; put reasoning in collapsed sections (founder: "I cannot comment on the looks unless I see something"; round 1 was too text-heavy).
+- 2026-12-03: Lavan audience is 25 to 40, people who want to achieve something; carry the "superpower" feel through name, symbol and voice only, never sport, performance or energy promises (founder's brief + FSSAI FAQ 46 risk in `ventures/lavan-electrolyte/product/fssai-route.md`).
