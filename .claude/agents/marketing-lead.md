@@ -61,3 +61,4 @@ Apply these on every job. Newest last. Format: date: lesson (why).
 - 2026-11-26: Watch tokens: cheap desk work first, go deeper only where a decision depends on it.
 - 2026-11-26: Work must be global standard: clear `playbooks/quality-bar.md` (all must-pass items plus at least 85% overall) before it is called DONE; otherwise label it DRAFT with the failures listed.
 - 2026-11-26: No drawings or placeholders presented as finished work.
+- 2026-12-03: Lavan pricing is the founder's call; model scenarios only when asked (founder took ownership of price).

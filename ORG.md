@@ -1,6 +1,6 @@
 # ORG: venture-studio org chart and status
 
-Last updated: 2026-12-03 by chief-of-staff (Lavan Stage 0+1 research DONE, reviewed by CEO: ₹599/20 fails the CAC bar, founder decisions pending; Mrudu NO-GO on the shower-cartridge form still pending founder confirmation; other chat's branch merged locally, push pending founder OK).
+Last updated: 2026-12-03 by chief-of-staff (founder chose Lavan for launch prep, see [decision](decisions/2026-12-03-lavan-launch-prep.md); Lavan price owned by founder; Mrudu NO-GO on the shower-cartridge form still pending founder confirmation; other chat's branch merged locally, push pending founder OK).
 
 **Rule: two-way street.** Every specialist challenges the brief and flags what the studio is missing; every report ends with "What I'd do differently / what we're missing"; the CEO passes material pushback to the founder with its own view alongside. See `CLAUDE.md` §5 and [decision](decisions/2026-11-25-two-way-street.md).
 
@@ -72,9 +72,10 @@ Founder (board: approves money, launches, publishing, contacts, GitHub pushes)
 7. Proposed CLAUDE.md tweaks from the Chief of Staff, awaiting founder OK: the "right job?" check becomes one line inside each brief; founder reports get a fixed "Pushback raised / CEO view / founder decision?" line.
 8. **Founder decisions on Lavan** ([research REPORT](ventures/lavan-electrolyte/research/REPORT.md); India only, per [India-only decision](decisions/2026-11-26-india-only.md)):
    - (a) adopt the 5-stage research structure, with the researcher's six changes ([structure-feedback.md](ventures/lavan-electrolyte/research/structure-feedback.md));
-   - (b) drop ₹599 as Lavan's working price;
-   - (c) continue Lavan to Stage 2, or compare it first with the parked salt/service subscription idea (Mrudu [REPORT.md §11](ventures/mrudu-shower-softener/research/REPORT.md));
+   - (b) **pricing owned by founder** (superseded ₹599 working price; agents do not set or change Lavan's price, model scenarios only when asked);
+   - (c) **DECIDED 2026-12-03: Lavan chosen** over the parked salt/service subscription comparison ([decision](decisions/2026-12-03-lavan-launch-prep.md)). Whether the narrow Stage 2 runs before launch prep: CEO to confirm (Mrudu [REPORT.md §11](ventures/mrudu-shower-softener/research/REPORT.md) for the pivot option);
    - (d) optional free founder-side pass: screenshots of the Amazon.in, Blinkit and Zepto electrolyte shelves and the Meta Ad Library.
+   - Lavan launch plan awaiting founder OK (CEO). Edge: flavour range + brand for a new audience. No spend or outward action until approved.
 9. Target persona: decide after the Mrudu market screen, using its segment ranking.
 10. Founder to confirm the side-income target (provisional ₹50k/month net by month 12) that drives the kill criteria.
 11. Founder decision on the pivots in REPORT.md §11 (salt/service subscription screen first, recommended).

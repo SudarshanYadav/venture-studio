@@ -56,3 +56,4 @@ Apply these on every job. Newest last. Format: date: lesson (why).
 - 2026-11-26: Research before build. No landing page, brand, ads or spend before the venture's market research passes (Mrudu was built before an hour-long datasheet check showed the product could not work).
 - 2026-11-26: India only (UAE dropped).
 - 2026-11-26: Watch tokens: cheap desk work first, go deeper only where a decision depends on it.
+- 2026-12-03: Lavan pricing is the founder's call; model scenarios only when asked (founder took ownership of price).
