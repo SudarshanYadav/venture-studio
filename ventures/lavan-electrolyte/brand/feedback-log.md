@@ -3,7 +3,7 @@
 Owner: Brand Strategist. Past entries are never edited; add a new entry per round.
 
 ## Current taste profile
-_Updated after round 2 reaction handling (2026-12-03). Source: founder reactions to round 1, relayed and summarised by the CEO. One round only so far, so none of this is a durable lesson yet unless the founder stated it as a rule._
+_Updated after round 3 (2026-12-03): added the founder wish to emulate Humantra (principles only). Source: founder reactions to round 1, relayed and summarised by the CEO. One round only so far, so none of this is a durable lesson yet unless the founder stated it as a rule._
 
 | Dimension | Leaning | Evidence (round) |
 |---|---|---|
@@ -15,6 +15,7 @@ _Updated after round 2 reaction handling (2026-12-03). Source: founder reactions
 | Premium level | Wants premium. Not yet reacted to the packs. | |
 | Tagline tone | Not yet reacted. | |
 | Honesty gate (print exact mg on the front) | Not answered. | |
+| Reference brand | "What is the brand for humantra? Lets copy it" (2026-12-03). Taken as: wants Humantra's ritual, flavour-led, confident feel; principles only, never trade dress. | Pre-round 3 |
 | Decision path | "If we are able to decide the name and the colour, we might be able to go ahead." | R1 reaction |
 
 ---
@@ -94,3 +95,38 @@ Other candidates shown: A (Pehar, Saara, Lavana), B (Ghoont, Gatak, Jhatpat), C 
 **Decided:** nothing yet.
 
 **Bar status (concept stage):** B9 and B10 pass (at most 2 type families per combination, OFL; every text pair AA, computed). B1 to B6, B8, B11 to B13, B15 not testable yet. B6 partly started: 12 names scored on a written rubric, but none tested. Still DRAFT.
+
+
+---
+
+## Founder remark before round 3 (received 2026-12-03, via the CEO; new entry)
+
+**Founder's words (verbatim):** "What is the brand for humantra? Lets copy it"
+
+**CEO response relayed:** we will not copy name, logo, pack or trade dress (passing-off and trade-dress risk, CLAUDE.md section 7). We learn why the brand works and build Lavan's own version.
+
+**Founder's answers to round 2 questions:** _awaiting_ (name, colour, feel check and go-ahead still open).
+
+---
+
+## Round 3 (2026-12-03): Humantra-inspired, legally distinct
+
+**Decides:** which of two directions, and which name, to carry forward; plus whether anything is too close to Humantra.
+
+**Teardown:** `ventures/lavan-electrolyte/brand/humantra-teardown.md`. Limit: text only; their logo, palette and pack art were not seen.
+
+**Shown:** `ventures/lavan-electrolyte/brand/round-3/round-3.html`. Two directions, each with logo, name swap (Aroh, Kairos, Dhruv), variety carton plus three sticks (Nimbu, Orange, Aam panna), phone ad. Collapsed: Humantra in 5 lines, principles and protected elements, distance test table, contrast, not checked.
+- 1 Quiet rise: premium-calm, aubergine and lilac with three muted tints; flavour code is lit steps; lead name Aroh.
+- 2 Warm north: warm India-native, cream, umber and clay with three earthy tints; flavour code is star rays; lead name Dhruv.
+
+**Screenshots (Chrome headless, deviceScaleFactor 1):** `round-3/screenshot-desktop-top.png`, `screenshot-desktop-full.png` (1366), `screenshot-phone-top.png`, `screenshot-phone-full.png` (390).
+
+**My recommendation:** direction 1 with Aroh (furthest from Humantra's bright fruit-led mood; continues round 2 pick). Direction 2 if the founder wants more warmth and shelf presence.
+
+**Questions asked:** (1) direction 1 or 2; (2) name Aroh, Kairos or Dhruv; (3) open Humantra's site beside the page: too close anywhere?
+
+**Founder's answers (verbatim):** _awaiting_
+
+**Decided:** nothing yet.
+
+**Bar status (concept stage):** B9 and B10 checked (two OFL families per direction; contrast computed, all text pairs AA). B1 to B6, B8, B11 to B13, B15 not testable yet. Distance checks 2 and 5 NOT RUN. Still DRAFT.
