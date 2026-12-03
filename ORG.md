@@ -1,6 +1,6 @@
 # ORG: venture-studio org chart and status
 
-Last updated: 2026-11-27 by chief-of-staff (feedback-loop rule adopted: lessons sections in every agent file and CLAUDE.md §13; India-only focus, UAE dropped; Mrudu Stage 1 screen DONE with NO-GO on the shower-cartridge form, pending founder confirmation; India landscape research in progress; Notion dropped, tracking moved to ORG.md; model allocation and market-research gate adopted; global quality bar adopted).
+Last updated: 2026-12-03 by chief-of-staff (Lavan Stage 0+1 research DONE, reviewed by CEO: ₹599/20 fails the CAC bar, founder decisions pending; Mrudu NO-GO on the shower-cartridge form still pending founder confirmation; other chat's branch merged locally, push pending founder OK).
 
 **Rule: two-way street.** Every specialist challenges the brief and flags what the studio is missing; every report ends with "What I'd do differently / what we're missing"; the CEO passes material pushback to the founder with its own view alongside. See `CLAUDE.md` §5 and [decision](decisions/2026-11-25-two-way-street.md).
 
@@ -49,6 +49,7 @@ Founder (board: approves money, launches, publishing, contacts, GitHub pushes)
 | Market Researcher | Consolidated Mrudu research into one REPORT.md; single-report template made standard | **DONE (reviewed by CEO)** | `ventures/mrudu-shower-softener/research/REPORT.md` |
 | Chief of Staff | Feedback loop: lessons sections in every agent + CLAUDE.md §13 | **DONE** (founder approved 2026-11-27) | `CLAUDE.md` §3 and §13, `.claude/agents/*.md` ("Lessons from the founder"), `playbooks/market-research.md` (Link column). [Decision](decisions/2026-11-27-feedback-loop.md) |
 | Market Researcher | WaterScience CLEO tap deep dive, cost to make, demand by city | **IN PROGRESS** | `ventures/mrudu-shower-softener/research/REPORT.md` §16 (not yet written) |
+| Market Researcher | Lavan electrolyte: Stage 0 (decode inspiration brand Humantra) + Stage 1 (India market map) + feedback on proposed 5-stage research structure | **DONE (reviewed by CEO)**. Stage 0: CONTINUE. Stage 1: CONTINUE to a narrow Stage 2, low confidence; ₹599/20 fails the CAC bar (max CAC about ₹289 GST-incl.), works only at about ₹699–899. Known gaps: no Indian customer quotes; Amazon.in, Blinkit and Zepto, and Meta Ad Library were blocked; costs are placeholders. | `ventures/lavan-electrolyte/research/` (`REPORT.md`, `structure-feedback.md`, `customer-voice.md`, `sources.md`, `calc/`) |
 
 **Feedback loop (2026-11-27):** the scope-check lesson (never inherit geography or segment from the brief) was added to `.claude/agents/market-researcher.md` ("Lessons from the founder") and to `playbooks/market-research.md` Stage 1 (item 1a).
 
@@ -56,7 +57,7 @@ Founder (board: approves money, launches, publishing, contacts, GitHub pushes)
 
 **Blocker:** Mrudu shower-cartridge form: NO-GO pending founder confirmation; all landing, brand and ad rework stopped; sample purchase not needed.
 
-**Git:** repo at https://github.com/SudarshanYadav/venture-studio (private, branch `main`). All studio work is committed and pushed (founder approved pushes to this repo on 2026-11-26). Note: all work since 2026-11-26 is on branch `claude/sleepy-bardeen-45dzuq`, not `main`.
+**Git:** repo at https://github.com/SudarshanYadav/venture-studio (private, branch `main`). All studio work is committed and pushed (founder approved pushes to this repo on 2026-11-26). Note: all work since 2026-11-26 is on branch `claude/sleepy-bardeen-45dzuq`, not `main`. On 2026-12-03 the other chat's branch `claude/sleepy-bardeen-45dzuq` was merged locally into `claude/peaceful-brahmagupta-7c6erg`. Pushing is pending the founder's OK.
 
 **Migration:** done 2026-11-26. The zip was unpacked in a Claude Code cloud session on the founder's personal account and pushed as commit `791d891`. Founder preferences live in [founder-preferences.md](founder-preferences.md), not per-machine memory. The calculator artifact link above is still on the old account and has not been republished; the local `ventures/mrudu-shower-softener/finance/calculator.html` is available.
 
@@ -69,7 +70,11 @@ Founder (board: approves money, launches, publishing, contacts, GitHub pushes)
 5. Developer applies the brand hand-off once the capacity blocker clears and the brand passes the bar.
 6. Founder OKs needed: Razorpay and Meta test accounts; the ship date; seller/grievance-officer details for the policies page; Mrudu trademark check.
 7. Proposed CLAUDE.md tweaks from the Chief of Staff, awaiting founder OK: the "right job?" check becomes one line inside each brief; founder reports get a fixed "Pushback raised / CEO view / founder decision?" line.
-8. **Decide market research for Lavan** (India only, per [India-only decision](decisions/2026-11-26-india-only.md)). Mrudu gets market research (decided by founder 2026-11-26). Founder decision needed ([decision](decisions/2026-11-26-drop-notion-persona-after-research.md)).
+8. **Founder decisions on Lavan** ([research REPORT](ventures/lavan-electrolyte/research/REPORT.md); India only, per [India-only decision](decisions/2026-11-26-india-only.md)):
+   - (a) adopt the 5-stage research structure, with the researcher's six changes ([structure-feedback.md](ventures/lavan-electrolyte/research/structure-feedback.md));
+   - (b) drop ₹599 as Lavan's working price;
+   - (c) continue Lavan to Stage 2, or compare it first with the parked salt/service subscription idea (Mrudu [REPORT.md §11](ventures/mrudu-shower-softener/research/REPORT.md));
+   - (d) optional free founder-side pass: screenshots of the Amazon.in, Blinkit and Zepto electrolyte shelves and the Meta Ad Library.
 9. Target persona: decide after the Mrudu market screen, using its segment ranking.
 10. Founder to confirm the side-income target (provisional ₹50k/month net by month 12) that drives the kill criteria.
 11. Founder decision on the pivots in REPORT.md §11 (salt/service subscription screen first, recommended).
