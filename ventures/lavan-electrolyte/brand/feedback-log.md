@@ -3,14 +3,14 @@
 Owner: Brand Strategist. Past entries are never edited; add a new entry per round.
 
 ## Current taste profile
-_Updated after round 3 (2026-12-03): added the founder wish to emulate Humantra (principles only). Source: founder reactions to round 1, relayed and summarised by the CEO. One round only so far, so none of this is a durable lesson yet unless the founder stated it as a rule._
+_Updated after round 4 (2026-12-03): name set by the founder to Maximus (placeholder pending trademark attorney); direction and colour still open. Earlier note: updated after round 3 (2026-12-03): added the founder wish to emulate Humantra (principles only). Source: founder reactions to round 1, relayed and summarised by the CEO. One round only so far, so none of this is a durable lesson yet unless the founder stated it as a rule._
 
 | Dimension | Leaning | Evidence (round) |
 |---|---|---|
 | Audience | Age 25 to 40, "people who want to go achieve something". Agrees with B's flavour idea with A's restraint. | R1 reaction |
 | Feel | "Premium, for people who want to go achieve something, and it kind of gives you superpowers." Carry through symbolism and voice only; no sport, performance or energy promises (FSSAI FAQ 46 risk). | R1 reaction; product team |
 | How the founder judges looks | Only from visuals. "I cannot comment on the looks unless I see something." Round 1 was too text-heavy. Visuals first, reasoning collapsed. | R1 reaction |
-| Name style | Tarang rejected: "sounds very basic". May mix Hindi, Sanskrit, English and Greek roots. | R1 reaction |
+| Name style | Tarang rejected: "sounds very basic". May mix Hindi, Sanskrit, English and Greek roots. Chose Maximus (Latin): "Name lets keep as maximus". Founder picks by feel; asked how to decide the name properly. | R1 reaction; R3 reply |
 | Colour | Not yet reacted. Round 2 offers three systems. | |
 | Premium level | Wants premium. Not yet reacted to the packs. | |
 | Tagline tone | Not yet reacted. | |
@@ -130,3 +130,44 @@ Other candidates shown: A (Pehar, Saara, Lavana), B (Ghoont, Gatak, Jhatpat), C 
 **Decided:** nothing yet.
 
 **Bar status (concept stage):** B9 and B10 checked (two OFL families per direction; contrast computed, all text pairs AA). B1 to B6, B8, B11 to B13, B15 not testable yet. Distance checks 2 and 5 NOT RUN. Still DRAFT.
+
+
+---
+
+## Round 3 reply (received 2026-12-03, via the CEO; new entry, round 3 entry above is unchanged)
+
+**Founder's words (verbatim):** "Name lets keep as maximus"
+
+**Mapped:** Q2 (name): Maximus, not Aroh, Kairos or Dhruv. Q1 (direction 1 or 2) and Q3 (distance from Humantra): not answered. Round 2 questions (colour, feel, go-ahead): still not answered.
+
+---
+
+## Founder follow-up (received 2026-12-03, via the CEO; new entry)
+
+**Founder's words (verbatim):** "Ask brand strategist how we should decide the name of the brand"
+
+**Response:** "How we decide the name" section in `round-4/round-4.html` and `name-check-maximus.md`: weighted criteria, seven steps with time, cost and who needs the founder's OK. Advice: do not decide by taste alone.
+
+---
+
+## Round 4 (2026-12-03): Maximus in the two systems
+
+**Decides:** direction (1 Quiet rise or 2 Warm north), colour (main or alternative), and whether to run the free IP India search before paying an attorney.
+
+**What changed from round 3:** name is Maximus. Direction 1 mark redrawn: the three bars (read as a phone signal icon, CEO note) are replaced by a disc rising over a horizon line, level = flavour code. One alternative colour per direction (teal and sage; sand and indigo).
+
+**Shown:** `ventures/lavan-electrolyte/brand/round-4/round-4.html` (logo, variety carton plus three sticks, phone ad, for each direction and colour). Collapsed: how we decide the name, name read, fallbacks scored, contrast, not checked. Full read: `brand/name-check-maximus.md`.
+
+**Name verdict: RED to lock today.** An electrolyte sports drink named Maximus exists (Suntory Oceania, Australia); the word reads gym and "greatest"; maximus.in, .co.in and .com are taken or parked; IP India search NOT RUN (could not drive it). Becomes AMBER only if the registry search and an attorney find India clear.
+
+**Screenshots (Chrome headless, deviceScaleFactor 1):** `round-4/screenshot-desktop-top.png`, `screenshot-desktop-full.png` (1366), `screenshot-phone-top.png`, `screenshot-phone-full.png` (390).
+
+**My recommendation:** direction 1, main colour, only if the name clears; run the free registry search before any attorney fee.
+
+**Questions asked:** (1) direction 1 or 2; (2) colour main or alternative; (3) run the free IP India search first, yes or no.
+
+**Founder's answers (verbatim):** _awaiting_
+
+**Decided:** name = Maximus as placeholder (founder). Nothing else.
+
+**Bar status (concept stage):** B9, B10 checked (two OFL families per direction, six colours, contrast computed, all AA for all four palettes). B1 NOT RUN. B2 partly: DNS shows .in, .co.in, .com taken or parked, handles NOT RUN. B3 to B5 NOT RUN. B6 partly: 8 names scored on the rubric, none tested. Still DRAFT.
