@@ -1,0 +1,33 @@
+Rs per AED = 23.14
+Humantra 20 list (AED115)        AED 5.75/serv = Rs 133 ; pack Rs 2662
+Humantra 20 sub (AED92)          AED 4.60/serv = Rs 106 ; pack Rs 2129
+Humantra Starter (AED184/40)     AED 4.60/serv = Rs 106 ; pack Rs 4259
+Spinneys Lime 20 (AED123.75)     AED 6.19/serv = Rs 143 ; pack Rs 2864
+Trendyol Lime 20 (AED199)        AED 9.95/serv = Rs 230 ; pack Rs 4606
+--- India per serving (selling price tax-incl.)
+Lavan placeholder                        Rs 29.9/serv
+Fast&Up Reload tube (Nykaa 259/20)       Rs 12.9/serv
+Fast&Up Reload BB 265/20                 Rs 13.2/serv
+Electral 21.8g 30pk Flipkart 765/30      Rs 25.5/serv
+Electral 21.8g 1mg ~22.2                 Rs 22.2/serv
+Gatorade powder 199/5                    Rs 39.8/serv
+Wellbeing HydraSalt 639/15               Rs 42.6/serv
+Wellbeing HydraSalt MRP 799/15           Rs 53.3/serv
+What's Up Wellness 399/15                Rs 26.6/serv
+Liquid IV Nykaa 12pk 1075/12             Rs 89.6/serv
+Liquid IV Nykaa 3pk 285/3                Rs 95.0/serv
+Liquid IV SugarFree 12pk 1296/12         Rs 108.0/serv
+Liquid IV 3pk SF 348/3                   Rs 116.0/serv
+Humantra/Lavan serving ratio: 3.6x - 4.4x
+--- Lavan unit economics, GST 18% incl, landed 180, ship+fees 90, returns 10% of price (placeholders)
+price 599 (Rs30/serv): P1 178  maxCAC(25% repeat counted) 289  GO(70%) 202
+price 699 (Rs35/serv): P1 252  maxCAC(25% repeat counted) 410  GO(70%) 287
+price 799 (Rs40/serv): P1 327  maxCAC(25% repeat counted) 532  GO(70%) 372
+price 899 (Rs45/serv): P1 402  maxCAC(25% repeat counted) 653  GO(70%) 457
+price 999 (Rs50/serv): P1 477  maxCAC(25% repeat counted) 775  GO(70%) 542
+--- orders/month for Rs50k net at various CAC, price 799
+CAC 250: contribution/order 77 -> 648 orders/mo
+CAC 350: contribution/order -23 -> never
+CAC 450: contribution/order -123 -> never
+--- Fast&Up parent Fullife FY24: rev 188 Cr, loss ~30 Cr => loss/rev 16%
+--- Market size claims ratio 1420/63 = 23x
