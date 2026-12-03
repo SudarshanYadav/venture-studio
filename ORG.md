@@ -1,6 +1,6 @@
 # ORG: venture-studio org chart and status
 
-Last updated: 2026-12-03 by chief-of-staff (founder chose Lavan for launch prep, see [decision](decisions/2026-12-03-lavan-launch-prep.md); Lavan price owned by founder; Mrudu NO-GO on the shower-cartridge form still pending founder confirmation; other chat's branch merged locally, push pending founder OK).
+Last updated: 2026-12-03 by chief-of-staff (onboarded Flavour & Product Developer and Brand Strategist for Lavan; founder chose Lavan for launch prep, see [decision](decisions/2026-12-03-lavan-launch-prep.md); Lavan price owned by founder; Mrudu NO-GO on the shower-cartridge form still pending founder confirmation; other chat's branch merged locally, push pending founder OK).
 
 **Rule: two-way street.** Every specialist challenges the brief and flags what the studio is missing; every report ends with "What I'd do differently / what we're missing"; the CEO passes material pushback to the founder with its own view alongside. See `CLAUDE.md` §5 and [decision](decisions/2026-11-25-two-way-street.md).
 
@@ -12,7 +12,9 @@ Founder (board: approves money, launches, publishing, contacts, GitHub pushes)
     ├── Developer        (.claude/agents/developer.md)
     ├── Marketing Lead   (.claude/agents/marketing-lead.md)
     ├── Finance Analyst  (.claude/agents/finance-analyst.md)
-    └── Market Researcher (.claude/agents/market-researcher.md)
+    ├── Market Researcher (.claude/agents/market-researcher.md)
+    ├── Flavour & Product Developer (.claude/agents/flavour-product-developer.md)
+    └── Brand Strategist (.claude/agents/brand-strategist.md)
 ```
 
 ## Roles
@@ -25,6 +27,8 @@ Founder (board: approves money, launches, publishing, contacts, GitHub pushes)
 | Marketing Lead | Meta ad test plans, creatives, offline tests, tracking sheets, ad compliance. | ads, ad-creative, ab-testing, customer-research, marketing-psychology, offers, launch; `playbooks/smoke-test.md` | sonnet |
 | Finance Analyst | Unit economics, max CAC / CPO go-no-go, payback, pricing, sensitivity; builds calculators. | ads/references/payback-period.md, pricing, ab-testing/references/sample-size-guide.md; `playbooks/smoke-test.md` | sonnet |
 | Market Researcher | Deep market research for India only (market potential, competition, launch plan, growth potential) before any landing page, ads or spend. | `playbooks/market-research.md`; `competitor-profiling`, `market-sizing` | sonnet |
+| Flavour & Product Developer | Flavour research for India, formulation brief, desk co-packer shortlist, FSSAI route and labelling, taste-panel protocol, premium product feel. Does not set price. | customer-research, competitor-profiling, offers; `playbooks/quality-bar.md`. No food-science skill vetted (see `SOURCES.md`); uses primary sources. | sonnet |
+| Brand Strategist | Audience, positioning, naming with trademark-check step, identity, packaging direction. Runs fast founder-feedback rounds of 2–3 directions each, logged in `ventures/lavan-electrolyte/brand/feedback-log.md`. | product-marketing (MIT, vetted), customer-research, competitor-profiling, frontend-design, copywriting, ad-creative, marketing-psychology; `playbooks/quality-bar.md` | sonnet |
 
 ## Current assignments
 
@@ -50,6 +54,9 @@ Founder (board: approves money, launches, publishing, contacts, GitHub pushes)
 | Chief of Staff | Feedback loop: lessons sections in every agent + CLAUDE.md §13 | **DONE** (founder approved 2026-11-27) | `CLAUDE.md` §3 and §13, `.claude/agents/*.md` ("Lessons from the founder"), `playbooks/market-research.md` (Link column). [Decision](decisions/2026-11-27-feedback-loop.md) |
 | Market Researcher | WaterScience CLEO tap deep dive, cost to make, demand by city | **IN PROGRESS** | `ventures/mrudu-shower-softener/research/REPORT.md` §16 (not yet written) |
 | Market Researcher | Lavan electrolyte: Stage 0 (decode inspiration brand Humantra) + Stage 1 (India market map) + feedback on proposed 5-stage research structure | **DONE (reviewed by CEO)**. Stage 0: CONTINUE. Stage 1: CONTINUE to a narrow Stage 2, low confidence; ₹599/20 fails the CAC bar (max CAC about ₹289 GST-incl.), works only at about ₹699–899. Known gaps: no Indian customer quotes; Amazon.in, Blinkit and Zepto, and Meta Ad Library were blocked; costs are placeholders. | `ventures/lavan-electrolyte/research/` (`REPORT.md`, `structure-feedback.md`, `customer-voice.md`, `sources.md`, `calc/`) |
+| Recruiter | Hire Flavour & Product Developer + Brand Strategist; source skills | **DONE (reviewed by CEO)** | Both agent files (`.claude/agents/flavour-product-developer.md`, `.claude/agents/brand-strategist.md`), `.claude/skills/product-marketing/` (MIT, vetted), `.claude/skills/SOURCES.md` |
+| Flavour & Product Developer | Lavan flavour research, product spec, co-packer shortlist, FSSAI route, taste-panel protocol | **IN PROGRESS** | `ventures/lavan-electrolyte/product/` (folder created by the agent on first output) |
+| Brand Strategist | Lavan brand round 1: 3 premium directions + founder questions | **IN PROGRESS** | `ventures/lavan-electrolyte/brand/` (feedback log at `ventures/lavan-electrolyte/brand/feedback-log.md`, created by the agent on first output) |
 
 **Feedback loop (2026-11-27):** the scope-check lesson (never inherit geography or segment from the brief) was added to `.claude/agents/market-researcher.md` ("Lessons from the founder") and to `playbooks/market-research.md` Stage 1 (item 1a).
 
@@ -75,7 +82,13 @@ Founder (board: approves money, launches, publishing, contacts, GitHub pushes)
    - (b) **pricing owned by founder** (superseded ₹599 working price; agents do not set or change Lavan's price, model scenarios only when asked);
    - (c) **DECIDED 2026-12-03: Lavan chosen** over the parked salt/service subscription comparison ([decision](decisions/2026-12-03-lavan-launch-prep.md)). Whether the narrow Stage 2 runs before launch prep: CEO to confirm (Mrudu [REPORT.md §11](ventures/mrudu-shower-softener/research/REPORT.md) for the pivot option);
    - (d) optional free founder-side pass: screenshots of the Amazon.in, Blinkit and Zepto electrolyte shelves and the Meta Ad Library.
-   - Lavan launch plan awaiting founder OK (CEO). Edge: flavour range + brand for a new audience. No spend or outward action until approved.
+   - Lavan launch prep started 2026-12-03 (founder approved week 1).
 9. Target persona: decide after the Mrudu market screen, using its segment ranking.
 10. Founder to confirm the side-income target (provisional ₹50k/month net by month 12) that drives the kill criteria.
 11. Founder decision on the pivots in REPORT.md §11 (salt/service subscription screen first, recommended).
+12. **Future founder decisions for Lavan launch prep** (flagged by the Recruiter, 2026-12-03; none is approved or spent yet):
+    - (a) a one-off food-regulatory professional (FSSAI) before any sale;
+    - (b) a trademark attorney check on the name;
+    - (c) samples plus a taste panel;
+    - (d) real product photography;
+    - (e) packaging engineering / printer proof.
