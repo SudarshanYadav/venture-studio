@@ -126,3 +126,7 @@ A must-pass FAIL at Rs599 on CAC means the placeholder is KILL; the venture surv
 5. Regulatory route and cost (FSSAI) is unpriced.
 
 Appendices (links only): [customer-voice.md](customer-voice.md), [sources.md](sources.md), [structure-feedback.md](structure-feedback.md), [calc/stage01_calc_output.txt](calc/stage01_calc_output.txt), [raw/](raw/).
+
+---
+## Update 2026-12-06: HydraSalt teardown
+Full teardown, side-by-side vs Humantra, and 12 brand-hosted quotes: `hydrasalt-teardown.md`. Short result: **genre-peer, not a copy** (different positioning, name logic and price tier; same stick/stevia/vitamin genre); live at about Rs42.6 per serving incl. tax with about 15 independent Nykaa ratings and 1,035 brand-hosted all-5-star reviews (unreliable); HydraSalt does not own the "premium daily, Humantra-style" slot in India. Correction: HydraSalt's brand page does publish mg per stick (sodium 304.8, potassium 200, magnesium 250). New to screen: AQUON (July 2026, about Rs50 per sachet; S, L). Confidence Low to Medium; HydraSalt launch date, Amazon, quick-commerce and ad data are Unknown.

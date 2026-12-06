@@ -28,3 +28,19 @@ O = page opened via fetch tool (extracted by a small model, so verify quotes), S
 | 24 | Amazon.in, Zepto, Blinkit, Flipkart reviews, Healthkart, exchange4media, Tofler | | B |
 Not found at all: "Unived" (no results), Sprint, any Blinkit/Zepto/Amazon private-label electrolyte, Google Trends (not tried; not reachable by fetch tool in this setup), Meta Ad Library for any brand.
 Budget used: 17 searches, 22 fetches (several failed).
+
+## Added 2026-12-06: HydraSalt teardown (see hydrasalt-teardown.md)
+| # | URL | Used for | Tag |
+|---|---|---|---|
+| 25 | https://wellbeingnutrition.com/products/hydrasalt-electrolyte-drink | range, price, nutrition, claims, FSSAI licences, reviews | O |
+| 26 | https://wellbeingnutrition.com/products/hydrasalt-cucumber-lemonade-pack-of-15 | price, 219 reviews (100% 5-star), quotes | O |
+| 27 | https://wellbeingnutrition.com/products/hydrasalt-blood-orange-pack-of-15 | 466 reviews, FAQ, quotes | O |
+| 28 | https://wellbeingnutrition.com/products/hydrasalt-raspberry-lemon-pack-of-15 | 350 reviews, quotes, dimensions | O |
+| 29 | https://wellbeingnutrition.com/collections/hydrasalt | member price, accessories, tone lines | O |
+| 30 | https://www.nykaa.com/best-selling-products/electrolytes-hydration/91973 | ranks and rating counts, re-read 2026-12-06 | O |
+| 31 | https://www.nykaa.com/wellbeing-nutrition-hydrasalt-electrolyte-drink-cucumber-lemonade-flavor/p/20193753 ; .../blood-orange-flavor/p/20193754 | 4.3 (11) and 4.0 (2), no review text | O |
+| 32 | https://www.1mg.com/otc/wellbeing-nutrition-hydrasalt-advanced-hydration-electrolytes-sachet-6gm-each-cucumber-lemonade-zero-added-sugar-otc1123376 | ingredients, 35% coconut powder, disclaimer, re-read | O |
+| 33 | https://inc42.com/buzz/wellbeing-nutrition-to-close-fy25-with-inr-140-cr-revenue-founder-avnish-chhabria/ | FY24 revenue, FY25 projection, HUL 19.8%, funding | O |
+| 34 | Search results: thekredible.com, entrackr.com, inc42.com/company pages, tracxn, modash.io, afaqs.com, medianews4u.com (campaigns) | revenue conflicts, campaigns for other products | S |
+| 35 | https://www.foodresearchlab.com/?p=73001 | AQUON (July 2026, Rs299/6), first 100,000 characters read | O (roundup, L) |
+| 36 | Nykaa Raspberry Lemon /p/20193755 (503), Tira Beauty (403), Amazon.in search (503), Meta Ad Library (403), archive.org (404), two brand slugs (404) | | B |
