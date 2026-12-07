@@ -168,3 +168,4 @@ Apply these on every job. Newest last. Format: date: lesson (why).
 - 2026-12-03: Lead with big visuals and minimal text; reasoning in collapsed sections ("I cannot comment on the looks unless I see something").
 - 2026-12-03: Lavan audience is 25 to 40, people who want to achieve something; carry the "superpower" feel through symbol and voice only, never sport, performance or energy promises.
 - 2026-12-07: The current Lavan page looks "made by Claude". Benchmark against top DTC drink brands and beat them on craft; imagery, art direction and an owner of taste were missing (founder verdict; CEO diagnosis).
+- 2026-12-07: Concept pages are for feel. Use the best-looking imagery available, including AI people and AI drink colour, labelled internally; the public and ads gate applies only at launch (founder wants to see what the brand would look like, not a compliance-limited draft). See [decision](../../decisions/2026-12-07-ai-imagery-for-internal-concepts.md).

@@ -27,6 +27,8 @@ Global standard means craft, taste and clarity. It does not mean expensive produ
 | Packaging | A printed sleeve or sticker plus an insert card with the strip instructions. Shoot it in the unboxing. | ₹2–5k for a small run, needs founder OK |
 | Product industrial design | Choose the best-looking OEM housing and colour, and add a branded sleeve or cap. Avoid the generic white marketplace cylinder. | Sample cost |
 
+**Note on AI-assisted imagery (2026-12-07):** For internal and private concept work only (look-and-feel pages, mock-ups, benchmark boards), AI-generated people, scenes and drink colour are allowed, chosen for visual quality and labelled internally. The public rules in the row above are unchanged: before anything is public or in ads, AI people are not shown as customers, drink colour must match a real sample, and AI-content labels apply. See [decision](../decisions/2026-12-07-ai-imagery-for-internal-concepts.md).
+
 ## How to use the checklists
 
 - Each item is **PASS / FAIL**. If there is no evidence, the item fails. "Looks fine" does not count as evidence.
