@@ -1,0 +1,98 @@
+{
+ "carton": {
+  "ok": true,
+  "pass": true,
+  "errors": [],
+  "warnings": [
+   "Carton: ~100.0% UV overlap (ok only if mirrored/stacked on purpose; bakes break)"
+  ],
+  "ground_z": 0.0,
+  "zfighting": [],
+  "floating": [],
+  "back_to_back": [],
+  "enclosed": [],
+  "objects": {
+   "Carton": {
+    "verts": 96,
+    "faces": 98,
+    "tris": 188,
+    "ngons": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "wire_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "zero_length_edges": 0,
+    "inconsistent_normals_edges": 0,
+    "duplicate_verts": 0,
+    "islands": 1,
+    "inside_out_islands": 0,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "materials": 4,
+    "uv_maps": 1,
+    "uv_oob_pct": 0.0,
+    "uv_zero_area_faces": 0,
+    "uv_overlap_pct": 100.0,
+    "uv_coverage_pct": 100.0
+   }
+  },
+  "dimensions_mm": [
+   81.0,
+   46.0,
+   114.0
+  ]
+ },
+ "stick": {
+  "ok": true,
+  "pass": true,
+  "errors": [],
+  "warnings": [
+   "Stick: 296 zero-area UV faces",
+   "Stick: ~100.0% UV overlap (ok only if mirrored/stacked on purpose; bakes break)",
+   "asset lowest point z=-0.002 (not resting on ground plane z=0)"
+  ],
+  "ground_z": -0.002,
+  "zfighting": [],
+  "floating": [],
+  "back_to_back": [],
+  "enclosed": [],
+  "objects": {
+   "Stick": {
+    "verts": 7018,
+    "faces": 7016,
+    "tris": 14032,
+    "ngons": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "wire_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "zero_length_edges": 0,
+    "inconsistent_normals_edges": 0,
+    "duplicate_verts": 0,
+    "islands": 1,
+    "inside_out_islands": 0,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "materials": 2,
+    "uv_maps": 1,
+    "uv_oob_pct": 0.0,
+    "uv_zero_area_faces": 296,
+    "uv_overlap_pct": 100.0,
+    "uv_coverage_pct": 100.0
+   }
+  },
+  "dimensions_mm": [
+   32.0,
+   108.0,
+   3.76
+  ]
+ }
+}
