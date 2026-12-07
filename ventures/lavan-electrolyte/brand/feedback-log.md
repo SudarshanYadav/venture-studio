@@ -3,7 +3,7 @@
 Owner: Brand Strategist. Past entries are never edited; add a new entry per round.
 
 ## Current taste profile
-_Updated after round 5 (2026-12-03): founder wants to copy the Humantra genre as Minimalist did with The Ordinary (verbatim in log); round 5 built genre-close, awaiting pick. Earlier: updated after round 4 (2026-12-03): name set by the founder to Maximus (placeholder pending trademark attorney); direction and colour still open. Earlier note: updated after round 3 (2026-12-03): added the founder wish to emulate Humantra (principles only). Source: founder reactions to round 1, relayed and summarised by the CEO. One round only so far, so none of this is a durable lesson yet unless the founder stated it as a rule._
+_Updated after round 6 (2026-12-07): founder supplied real screenshots of both reference brands; distance checks run; one polished direction shown. Earlier: updated after round 5 (2026-12-03): founder wants to copy the Humantra genre as Minimalist did with The Ordinary (verbatim in log); round 5 built genre-close, awaiting pick. Earlier: updated after round 4 (2026-12-03): name set by the founder to Maximus (placeholder pending trademark attorney); direction and colour still open. Earlier note: updated after round 3 (2026-12-03): added the founder wish to emulate Humantra (principles only). Source: founder reactions to round 1, relayed and summarised by the CEO. One round only so far, so none of this is a durable lesson yet unless the founder stated it as a rule._
 
 | Dimension | Leaning | Evidence (round) |
 |---|---|---|
@@ -202,3 +202,26 @@ Other candidates shown: A (Pehar, Saara, Lavana), B (Ghoont, Gatak, Jhatpat), C 
 **Decided:** nothing yet.
 
 **Bar status (concept stage):** B9 (2 OFL families: Bricolage Grotesque, Instrument Sans) and B10 (6 colours, all text pairs AA, computed) checked. B1 to B6, B8, B11 to B13, B15 NOT RUN or not testable. Compliance grep (ORS, hydrat, cure, treat, boost, detox, immunity, natural, clean, sugar-free, energy, focus, performance): 0 hits. No external image URLs. Still DRAFT.
+
+
+---
+
+## Founder input before round 6 (2026-12-07, via the CEO; new entry)
+
+The founder supplied real full-page screenshots of the two reference brands (internal reference only, never embedded): `research/raw/founder-screenshots/2026-12-07/humantra-home.webp` and `hydrasalt-blood-orange-pdp.webp`. Teardowns updated (`brand/humantra-teardown.md`, `research/hydrasalt-teardown.md`). Round 5 answers still not received.
+
+## Round 6 (2026-12-07): one polished direction, distance checks closed
+
+**Decides:** approve the look to take forward; two small choices.
+
+**Distance checks 2 to 4 on round 5 (run on the screenshots):** 2 side by side PASS vs both; 3 mark FIX (vertical brand name on sticks matched both; disc over a line could read as a user icon); 4 colour PASS (watch orange vs the second brand's burnt orange); 5 copy FIX ("shop your way" heading was theirs). Not run: a person comparing real packs, five-words test, full-site phrase search.
+
+**Shown:** `ventures/lavan-electrolyte/brand/round-6/round-6.html`. Logo with level ring, variety carton plus 3 sticks (light or ink), single cartons, side-by-side panel in words and grey boxes, phone ad, website (announcement bar, hero, "three ways in" tiles, flavour cards with a gated fourth, variety box). Screenshots: `round-6/screenshot-desktop-top.png`, `screenshot-desktop-full.png` (1366), `screenshot-phone-top.png`, `screenshot-phone-full.png` (390).
+
+**Questions asked:** (1) light paper or dark ink carton; (2) ring with the wordmark or wordmark only; (3) is this the look to polish and take to name and trademark steps.
+
+**Founder's answers (verbatim):** _awaiting_
+
+**Decided:** nothing yet.
+
+**Bar status (concept stage):** B9 and B10 checked (2 OFL families, 6 colours, contrast computed, all AA). B1 to B6, B8, B11 to B13, B15 NOT RUN or not testable. Compliance grep 0 hits; no external images. Still DRAFT.

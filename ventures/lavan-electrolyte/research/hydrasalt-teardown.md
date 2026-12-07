@@ -116,3 +116,31 @@ About 120 review entries were displayed on four brand pages; **none is an indepe
 - Note: Inc42 FY24 revenue read in full; HydraSalt launch date unknown.
 - All fetched pages come through a summarising tool; quotes should be re-checked on the live page before any public use.
 Budget used: 8 searches, 20 fetches.
+
+---
+
+## Visual teardown (from founder screenshot, 2026-12-07)
+
+Source: `research/raw/founder-screenshots/2026-12-07/hydrasalt-blood-orange-pdp.webp` (full product page, Blood Orange pack of 15, 357 x 2000, very low resolution; small text unreadable). Internal reference only. Tags: O = seen. Hex approximate.
+
+| Item | What I saw | Tag |
+|---|---|---|
+| Palette | White carton and page, black type, a burnt-orange flavour colour (stick band about #B04B16, approximate) matching the fruit; pale blue panels (about #ECF3FC) for the benefits strip and sections; black buttons; a dark grey footer; a teal-green review button. | O |
+| Type | Wordmark "Hydrasalt" very large, mixed case, geometric sans, "Hydra" bold and "salt" light, with a registered mark. Page headings in a light neutral sans ("Earth's Most Complete..."). Small body text. | O |
+| Pack architecture | Wide white carton: a round "W / Wellbeing Nutrition" badge top centre, large red-orange fruit slices at the top left and corner, the wordmark across the middle, a bold descriptor line, a small nutrient table at the left, the flavour name in orange at the right with a fruit round, veg mark top right. Stick: silver-white, wordmark vertical, parent badge near the top, an orange band with the flavour name at the foot. | O |
+| Flavour coding | Fruit photography plus the flavour name set in the fruit colour and a coloured band on the stick. | O |
+| Imagery | Fruit photographs on the pack; Himalayan salt photos on ingredient cards; icons for the benefits row. No people on this page. | O |
+| Layout | Breadcrumb, title and rating, short description, six small benefit icons, price block, member-price banner, pack selector, add to cart; pale-blue icon strip (six "free-from" icons); a stat strip (customers, clinical studies, a manufacturing-facility badge); science and journal cards; ingredient cards; review list; lab reports and long text accordions; additional-information table; dark footer. | O |
+| Voice | Science-led headline and many claim bullets. We use none of them. | O |
+
+### Corrections
+- The earlier teardown could not judge visual copying. Now it can: HydraSalt is a clinical, white, photo-led pack with a parent-brand badge. Ours shares only the stick-in-a-box format.
+- The vertical wordmark on the stick is also theirs, so it is a genre cue shared by both brands. We removed it.
+
+### Round 5 distance checks 2 to 4
+| Check | Result | Exact element |
+|---|---|---|
+| 2 Side by side | PASS | White photo-led carton with a huge two-weight wordmark vs our flat colour blocks and lowercase name. |
+| 3 Mark | FIX (applied) | Vertical brand name on the stick, as above. Their circular badge vs our level ring: both round, different construction; PASS. |
+| 4 Colour | PASS, watch orange | Our orange (#EE6A1F) is brighter than their burnt band; computed colour distance about 22 (approximate). Both are fruit-led oranges. If the founder wants more room, shift ours toward saffron. |
+Limits: very low resolution; fine print unreadable; one flavour only.

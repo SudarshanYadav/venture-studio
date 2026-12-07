@@ -77,3 +77,39 @@ Images, logo, palette, typefaces and actual pack of Humantra; about-us page (404
 
 ## Compliance grep (round-3.html and this file)
 Terms searched: ORS, hydrat, cure, treat, boost, detox, immunity, natural, clean, sugar-free, energy, superpower, focus, http. `round-3.html`: 0 hits. This file: hits are quotations of Humantra's claims or the rules above, each shown as theirs or as a not-allowed item; none is a Lavan claim.
+
+---
+
+## Visual teardown (from founder screenshots, 2026-12-07)
+
+Source: `research/raw/founder-screenshots/2026-12-07/humantra-home.webp` (one full-page capture of the UAE home page, 587 x 2000, low resolution). Internal reference only; nothing from it is embedded in our designs. Tags: O = seen in the screenshot. Hex values are **approximate** (sampled from a compressed, scaled image).
+
+| Item | What I saw | Tag |
+|---|---|---|
+| Brand colour | Pale aqua/cyan on the announcement bar (about #C8F4F3), buttons and pill nav (about #81E9ED, approximate), tinted card backgrounds. Hero ground a mid teal-blue (about #2D7A99 to #5199B7). Text black, page white. | O |
+| Flavour colours | Each flavour has its own saturated colour on the stick and a tile on the carton: pink, yellow, red, orange, deep maroon, green/pink mix. Seen as sticks and cartons on the flavour-card row. One limited-edition carton is navy. | O |
+| Wordmark | Heavy condensed all-caps grotesque, black. No symbol seen; a square "H" monogram appears on pink sticks in the community photos. **Set vertically** (reading up) on sticks and on the 1 L glass bottle in white. | O |
+| Other type | Light, thin geometric sans for the big hero line; condensed bold caps for section heads ("SHOP YOUR WAY", "WHAT OUR COMMUNITY SAYS"); a monospace in caps for buttons, nav, product titles and FAQ questions; small plain sans for body. | O |
+| Pack architecture | Carton: white or pale-aqua box, wordmark on a white label panel, a tall coloured flavour tile at the top right, a row of small colour chips and fine print on the panel. Stick: tall and narrow, flavour colour, vertical wordmark. Bundle: boxes plus stick plus glass bottle. | O |
+| Flavour coding | Colour of stick and tile; fruit photograph beside each pack on the flavour cards; small round fruit swatch in the flavour dropdown. | O |
+| Imagery | Studio product shots on flat colour grounds; fruit-with-pack cards; coloured drinks in glasses as a full-width band; community photos of people holding bottles, sticks in a bag. | O |
+| Layout | Announcement bar; nav with one highlighted pill; full-width hero (big light headline, mono sub-line, aqua button, pack and bottle at right); "SHOP YOUR WAY" three square tiles with discount badges; "Featured in" logo strip; starter-pack product block with perk list, flavour dropdowns, frequency and an aqua button; flavour cards in a row (fruit photo, caps name, reviews, price, add to cart); Trustpilot strip; community quote grid; full-bleed glasses band with overlay card; FAQ accordion; footer. | O |
+| Offer | Starter pack of 40 sachets, two flavours, free 1 L glass bottle, discount on first subscription order, free delivery. | O |
+| Voice | Hero "Dubai, this ones for you."; "UAE's No.1 electrolyte brand"; "Make hydration your daily mantra." The page also carries health-style claims in its copy, which we do not use. | O |
+
+### Corrections to my earlier guesses
+- Round 5 said both brands "may use a lowercase sans wordmark". **Wrong.** Humantra is heavy condensed capitals.
+- The marketplace snippet that listed a Berry Pomegranate box as blue was not confirmed; only the limited-edition box is navy. Main cartons are white and aqua.
+- "Round fruit icon" as the flavour code is right, but it is a small swatch; the main code is stick colour and carton tile.
+- The teardown said a "colour per flavour" but I assumed packs were colourful all over. They are mostly white and aqua with a coloured tile, and the colour is carried by the stick.
+- New fact: the brand name runs vertically on sticks and bottle. Our round 5 did the same with our own name; fixed in round 6.
+
+### Round 5 distance checks 2 to 4 (now run on screenshots)
+| Check | Result | Exact element |
+|---|---|---|
+| 2 Side by side | PASS | Ours is a warm-paper or ink carton with three whole-block colours and a lowercase name. Theirs is a white and aqua carton with a small coloured tile, a caps wordmark label and mono UI. Different at arm's length. |
+| 3 Mark | FIX (applied in round 6) | Rotated brand name up the stick matched their vertical wordmark: now horizontal at the top of ours. Disc over a line could read as a user icon: replaced by a level ring. Lowercase single-weight wordmark vs their condensed caps: PASS. |
+| 4 Colour combination | PASS | No aqua. Paper and ink ground. Yellow and orange flavour colours are fruit-driven and share a family with their pineapple and apricot sticks, but the whole-block use on warm paper is ours. |
+Check 5 copy: "shop your way" is their heading, so our tiles say "three ways in". Their free-bottle starter offer is not copied. Full-site phrase search and a real hand-held comparison remain NOT RUN.
+
+Limits: one page, low resolution; the Humantra pack text is unreadable; I cannot see the back of pack, the sachet material or the UK pages.
