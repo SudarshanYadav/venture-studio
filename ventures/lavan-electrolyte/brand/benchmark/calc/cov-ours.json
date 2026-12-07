@@ -1,0 +1,82 @@
+{
+ "ours": {
+  "url": "file:///home/user/venture-studio/ventures/lavan-electrolyte/landing/index.html",
+  "visited": "2026-12-07",
+  "views": {
+   "d": {
+    "status": 200,
+    "error": null,
+    "title": "maximus home page concept",
+    "coverage": [
+     {
+      "viewport": 1,
+      "photo_pct": 0,
+      "svg_pct": 17.4
+     },
+     {
+      "viewport": 2,
+      "photo_pct": 0,
+      "svg_pct": 13.3
+     },
+     {
+      "viewport": 3,
+      "photo_pct": 0,
+      "svg_pct": 18.5
+     }
+    ],
+    "full_height": 5904,
+    "fonts": [
+     "system-ui",
+     "\"Instrument Sans\"",
+     "\"Bricolage Grotesque\""
+    ],
+    "h1": {
+     "text": "Nimbu.\nOrange.\nAam panna.",
+     "size": "92px"
+    },
+    "max_heading_px": 92,
+    "body_size": "21px",
+    "btn_radius": [
+     "999px"
+    ]
+   },
+   "m": {
+    "status": 200,
+    "error": null,
+    "title": "maximus home page concept",
+    "coverage": [
+     {
+      "viewport": 1,
+      "photo_pct": 0,
+      "svg_pct": 11.1
+     },
+     {
+      "viewport": 2,
+      "photo_pct": 0,
+      "svg_pct": 36.4
+     },
+     {
+      "viewport": 3,
+      "photo_pct": 0,
+      "svg_pct": 20.3
+     }
+    ],
+    "full_height": 9816,
+    "fonts": [
+     "system-ui",
+     "\"Instrument Sans\"",
+     "\"Bricolage Grotesque\""
+    ],
+    "h1": {
+     "text": "Nimbu.\nOrange.\nAam panna.",
+     "size": "46px"
+    },
+    "max_heading_px": 46,
+    "body_size": "21px",
+    "btn_radius": [
+     "999px"
+    ]
+   }
+  }
+ }
+}

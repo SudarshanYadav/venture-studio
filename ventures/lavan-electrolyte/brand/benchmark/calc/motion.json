@@ -1,0 +1,142 @@
+{
+ "ours": {
+  "no-preference": {
+   "running_anim_max": 0,
+   "running_anim_sum": 0,
+   "autoplay_videos": 0,
+   "carousel_nodes": 0
+  },
+  "reduce": {
+   "running_anim_max": 0,
+   "running_anim_sum": 0,
+   "autoplay_videos": 0,
+   "carousel_nodes": 0
+  }
+ },
+ "humantra": {
+  "no-preference": {
+   "running_anim_max": 0,
+   "running_anim_sum": 0,
+   "autoplay_videos": 0,
+   "carousel_nodes": 5
+  },
+  "reduce": {
+   "running_anim_max": 0,
+   "running_anim_sum": 0,
+   "autoplay_videos": 0,
+   "carousel_nodes": 5
+  }
+ },
+ "hydrasalt": {
+  "no-preference": {
+   "running_anim_max": 2,
+   "running_anim_sum": 2,
+   "autoplay_videos": 0,
+   "carousel_nodes": 2
+  },
+  "reduce": {
+   "running_anim_max": 2,
+   "running_anim_sum": 2,
+   "autoplay_videos": 0,
+   "carousel_nodes": 2
+  }
+ },
+ "liquidiv": {
+  "no-preference": {
+   "running_anim_max": 0,
+   "running_anim_sum": 0,
+   "autoplay_videos": 0,
+   "carousel_nodes": 25
+  },
+  "reduce": {
+   "running_anim_max": 0,
+   "running_anim_sum": 0,
+   "autoplay_videos": 0,
+   "carousel_nodes": 25
+  }
+ },
+ "olipop": {
+  "no-preference": {
+   "running_anim_max": 0,
+   "running_anim_sum": 0,
+   "autoplay_videos": 1,
+   "carousel_nodes": 124
+  },
+  "reduce": {
+   "running_anim_max": 0,
+   "running_anim_sum": 0,
+   "autoplay_videos": 1,
+   "carousel_nodes": 124
+  }
+ },
+ "graza": {
+  "no-preference": {
+   "running_anim_max": 27,
+   "running_anim_sum": 203,
+   "autoplay_videos": 5,
+   "carousel_nodes": 28
+  },
+  "reduce": {
+   "running_anim_max": 1,
+   "running_anim_sum": 1,
+   "autoplay_videos": 0,
+   "carousel_nodes": 28
+  }
+ },
+ "athletic": {
+  "no-preference": {
+   "running_anim_max": 8,
+   "running_anim_sum": 9,
+   "autoplay_videos": 0,
+   "carousel_nodes": 66
+  },
+  "reduce": {
+   "running_anim_max": 0,
+   "running_anim_sum": 0,
+   "autoplay_videos": 0,
+   "carousel_nodes": 66
+  }
+ },
+ "minimalist": {
+  "no-preference": {
+   "running_anim_max": 4,
+   "running_anim_sum": 14,
+   "autoplay_videos": 0,
+   "carousel_nodes": 912
+  },
+  "reduce": {
+   "running_anim_max": 3,
+   "running_anim_sum": 6,
+   "autoplay_videos": 0,
+   "carousel_nodes": 912
+  }
+ },
+ "wholetruth": {
+  "no-preference": {
+   "running_anim_max": 23,
+   "running_anim_sum": 48,
+   "autoplay_videos": 4,
+   "carousel_nodes": 3
+  },
+  "reduce": {
+   "running_anim_max": 6,
+   "running_anim_sum": 28,
+   "autoplay_videos": 4,
+   "carousel_nodes": 3
+  }
+ },
+ "sleepyowl": {
+  "no-preference": {
+   "running_anim_max": 88,
+   "running_anim_sum": 89,
+   "autoplay_videos": 0,
+   "carousel_nodes": 34
+  },
+  "reduce": {
+   "running_anim_max": 6,
+   "running_anim_sum": 7,
+   "autoplay_videos": 0,
+   "carousel_nodes": 34
+  }
+ }
+}
