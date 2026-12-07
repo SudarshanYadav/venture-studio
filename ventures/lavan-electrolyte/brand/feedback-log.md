@@ -220,8 +220,10 @@ The founder supplied real full-page screenshots of the two reference brands (int
 
 **Questions asked:** (1) light paper or dark ink carton; (2) ring with the wordmark or wordmark only; (3) is this the look to polish and take to name and trademark steps.
 
-**Founder's answers (verbatim):** _awaiting_
+**Founder's answers (verbatim):** "LIght Paper, logo with the ring"
 
-**Decided:** nothing yet.
+**Mapped:** Q1 (light or dark carton): **light paper**. Q2 (ring with the wordmark, or wordmark only): **ring with the wordmark**. Q3 (is this the look to polish and take to name and trademark steps): **not explicitly answered**; the CEO treats round 6 as the working direction (see decision below).
+
+**Decided (2026-12-07, CEO-recorded):** light paper carton (not dark ink). Logo = level ring with the wordmark. Round 6 look is the working direction to polish. Not yet approved as final: founder to confirm Q3 before name and trademark steps. The name stays a placeholder (Maximus; name verdict RED to lock, see `brand/name-check-maximus.md`). Decision: [decisions/2026-12-07-lavan-round6-light-paper-ring.md](../../../decisions/2026-12-07-lavan-round6-light-paper-ring.md).
 
 **Bar status (concept stage):** B9 and B10 checked (2 OFL families, 6 colours, contrast computed, all AA). B1 to B6, B8, B11 to B13, B15 NOT RUN or not testable. Compliance grep 0 hits; no external images. Still DRAFT.
