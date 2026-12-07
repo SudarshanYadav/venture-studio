@@ -1,8 +1,35 @@
 # Label lock: re-project the exact flat pack art onto a pack face in an AI image (4-point perspective),
 # keeping the AI image's light by multiplying with its smoothed relative luminance.
-# usage: label_lock.py target.png art.png out.png x0,y0 x1,y1 x2,y2 x3,y3   (TL TR BR BL corners of the face)
+#
+# USAGE
+#   python3 -I label_lock.py TARGET ART OUT  TLx,TLy TRx,TRy BRx,BRy BLx,BLy
+#   e.g. python3 -I label_lock.py founder-out/S01_t2_G.png ../../renders/textures/carton_variety_front.png \
+#            locked/S01_t2_G_locked.png 412,388 690,402 676,812 398,798
+#
+# INPUT EXPECTATIONS (founder outputs from the Gemini app or Flow, see ../founder-kit/KIT.md)
+#   TARGET  The original download (PNG/JPG/WebP, any size, RGB or RGBA; alpha is dropped). Never a screenshot,
+#           never a re-saved or cropped copy: work on a copy, keep the original untouched in founder-out/.
+#   ART     The flat front art for the SAME face and flavour, from art/renders/textures/:
+#             carton front -> carton_<variety|nimbu|orange|aampanna>_front.png (1800x2520, ratio 5:7)
+#             sachet front -> stick_<nimbu|orange|aampanna>_front.png (1080x3600, ratio 3:10)
+#           Use the full-size texture, not the small JPEG in founder-kit/refs/.
+#   CORNERS Pixel coordinates in TARGET of the visible face's four corners, in this order:
+#           top-left, top-right, bottom-right, bottom-left AS PRINTED on the art (so if the pack is upside
+#           down in the picture, "top-left" is the art's top-left, wherever it lands). Read them in any
+#           image viewer that shows cursor position (GIMP, Photoshop, Preview inspector), at 100% zoom.
+#   FACE    Must be flat and fully visible: carton fronts, or sachets lying flat. Fingers or objects over the
+#           face get painted over by the art (fix by hand: mask the fingers back from TARGET). Curved or
+#           bent sachets (held, torn) do NOT lock well: check the word by eye and reject if it is wrong.
+#           The model's face shape must roughly match the art ratio; if the AI drew a wider or squatter
+#           box, the warp will stretch the art: reject that try instead of locking it.
+#   OUT     Written as PNG at TARGET's size. Then: compare at 100% with ART (every word, ring fill level,
+#           colour block order, veg mark), do a grade pass (the locked face often reads too bright), and log
+#           the file in art/image-licence-log.csv as an ai-composite, internal concept only.
+# Shading is clipped to 0.7..1.15 of the art and blurred (radius ~ width/60) so the AI's wrong letters
+# do not print through; strong hard-light patterns on the face are softened as a result.
 import sys, numpy as np
 from PIL import Image, ImageFilter, ImageDraw
+if len(sys.argv)!=8: sys.exit(__doc__ or 'usage: label_lock.py TARGET ART OUT TL TR BR BL (see header)')
 tgt=Image.open(sys.argv[1]).convert('RGB'); art=Image.open(sys.argv[2]).convert('RGB')
 pts=[tuple(map(float,p.split(','))) for p in sys.argv[4:8]]
 W,H=tgt.size; aw,ah=art.size
