@@ -1,0 +1,348 @@
+{
+ "olipop": {
+  "url": "https://drinkolipop.com/",
+  "visited": "2026-12-07",
+  "views": {
+   "d": {
+    "status": 200,
+    "error": null,
+    "title": "OLIPOP | Healthy Prebiotic Soda",
+    "coverage": [
+     {
+      "viewport": 1,
+      "photo_pct": 41.6,
+      "svg_pct": 0
+     },
+     {
+      "viewport": 2,
+      "photo_pct": 38.4,
+      "svg_pct": 0
+     },
+     {
+      "viewport": 3,
+      "photo_pct": 100,
+      "svg_pct": 0
+     }
+    ],
+    "full_height": 6000,
+    "fonts": [
+     "Ano",
+     "Helvetica",
+     "WindsorEF",
+     "\"Ano Bold\""
+    ],
+    "h1": {
+     "text": "",
+     "size": "20px"
+    },
+    "max_heading_px": 70,
+    "body_size": "16px",
+    "btn_radius": [
+     "100px",
+     "0px",
+     "50px",
+     "9999px",
+     "100%"
+    ]
+   },
+   "m": {
+    "status": 200,
+    "error": null,
+    "title": "OLIPOP | Healthy Prebiotic Soda",
+    "coverage": [
+     {
+      "viewport": 1,
+      "photo_pct": 43.8,
+      "svg_pct": 0
+     },
+     {
+      "viewport": 2,
+      "photo_pct": 56.8,
+      "svg_pct": 0
+     },
+     {
+      "viewport": 3,
+      "photo_pct": 79.3,
+      "svg_pct": 0
+     }
+    ],
+    "full_height": 5943,
+    "fonts": [
+     "Ano",
+     "Helvetica",
+     "WindsorEF",
+     "\"Ano Bold\""
+    ],
+    "h1": {
+     "text": "",
+     "size": "20px"
+    },
+    "max_heading_px": 42,
+    "body_size": "16px",
+    "btn_radius": [
+     "100px",
+     "0px",
+     "50px",
+     "9999px",
+     "100%"
+    ]
+   }
+  }
+ },
+ "minimalist": {
+  "url": "https://beminimalist.co/",
+  "visited": "2026-12-07",
+  "views": {
+   "d": {
+    "status": 200,
+    "error": null,
+    "title": "Minimalist - Honest, Authentic & Affordable Beauty Products",
+    "coverage": [
+     {
+      "viewport": 1,
+      "photo_pct": 63.4,
+      "svg_pct": 0
+     },
+     {
+      "viewport": 2,
+      "photo_pct": 33.9,
+      "svg_pct": 0
+     },
+     {
+      "viewport": 3,
+      "photo_pct": 83.1,
+      "svg_pct": 0
+     }
+    ],
+    "full_height": 7251,
+    "fonts": [
+     "ProximaNovaRegular"
+    ],
+    "h1": null,
+    "max_heading_px": 36,
+    "body_size": "16px",
+    "btn_radius": [
+     "0px",
+     "100%",
+     "41px"
+    ]
+   },
+   "m": {
+    "status": 200,
+    "error": null,
+    "title": "Minimalist - Honest, Authentic & Affordable Beauty Products",
+    "coverage": [
+     {
+      "viewport": 1,
+      "photo_pct": 74.1,
+      "svg_pct": 0
+     },
+     {
+      "viewport": 2,
+      "photo_pct": 44.5,
+      "svg_pct": 0
+     },
+     {
+      "viewport": 3,
+      "photo_pct": 76.5,
+      "svg_pct": 0
+     }
+    ],
+    "full_height": 6892,
+    "fonts": [
+     "ProximaNovaRegular"
+    ],
+    "h1": null,
+    "max_heading_px": 24,
+    "body_size": "16px",
+    "btn_radius": [
+     "0px",
+     "100%",
+     "41px",
+     "5px"
+    ]
+   }
+  }
+ },
+ "wholetruth": {
+  "url": "https://thewholetruthfoods.com/",
+  "visited": "2026-12-07",
+  "views": {
+   "d": {
+    "status": 200,
+    "error": null,
+    "title": "The Whole Truth Foods - Online Store",
+    "coverage": [
+     {
+      "viewport": 1,
+      "photo_pct": 48.6,
+      "svg_pct": 0.4
+     },
+     {
+      "viewport": 2,
+      "photo_pct": 14.8,
+      "svg_pct": 1.7
+     },
+     {
+      "viewport": 3,
+      "photo_pct": 50.4,
+      "svg_pct": 0.4
+     }
+    ],
+    "full_height": 7656,
+    "fonts": [
+     "obviously",
+     "obviouslyNarrow",
+     "\"IBM Plex Mono\"",
+     "gooddogNew",
+     "sans-serif"
+    ],
+    "h1": {
+     "text": "Real food\n made by real people.",
+     "size": "90px"
+    },
+    "max_heading_px": 90,
+    "body_size": "12px",
+    "btn_radius": [
+     "0px",
+     "8px",
+     "3.35544e+07px",
+     "5px",
+     "30px",
+     "50%"
+    ]
+   },
+   "m": {
+    "status": 200,
+    "error": null,
+    "title": "The Whole Truth Foods - Online Store",
+    "coverage": [
+     {
+      "viewport": 1,
+      "photo_pct": 24.9,
+      "svg_pct": 0
+     },
+     {
+      "viewport": 2,
+      "photo_pct": 24.8,
+      "svg_pct": 0
+     },
+     {
+      "viewport": 3,
+      "photo_pct": 45.1,
+      "svg_pct": 0
+     }
+    ],
+    "full_height": 8405,
+    "fonts": [
+     "obviously",
+     "obviouslyNarrow",
+     "\"IBM Plex Mono\"",
+     "gooddogNew",
+     "sans-serif"
+    ],
+    "h1": {
+     "text": "Real food\n made by real people.",
+     "size": "64.5px"
+    },
+    "max_heading_px": 64.5,
+    "body_size": "10px",
+    "btn_radius": [
+     "0px",
+     "8px",
+     "3.35544e+07px",
+     "5px",
+     "30px"
+    ]
+   }
+  }
+ },
+ "sleepyowl": {
+  "url": "https://sleepyowl.co/",
+  "visited": "2026-12-07",
+  "views": {
+   "d": {
+    "status": 200,
+    "error": null,
+    "title": "Buy Premium Instant Coffee Powder Online | 100% Arabica | Sleepy Owl – Sleepy Owl Coffee",
+    "coverage": [
+     {
+      "viewport": 1,
+      "photo_pct": 100,
+      "svg_pct": 0
+     },
+     {
+      "viewport": 2,
+      "photo_pct": 38,
+      "svg_pct": 0
+     },
+     {
+      "viewport": 3,
+      "photo_pct": 79.6,
+      "svg_pct": 0
+     }
+    ],
+    "full_height": 6859,
+    "fonts": [
+     "Rubik",
+     "fenomensans-black"
+    ],
+    "h1": {
+     "text": "SLEEPY OWL: INDIA’S BEST COFFEE BRAND ",
+     "size": "14px"
+    },
+    "max_heading_px": 48,
+    "body_size": "14px",
+    "btn_radius": [
+     "0px",
+     "4px",
+     "0px 0px 4px 4px",
+     "50%",
+     "0px 8px",
+     "2px"
+    ]
+   },
+   "m": {
+    "status": 200,
+    "error": null,
+    "title": "Buy Premium Instant Coffee Powder Online | 100% Arabica | Sleepy Owl – Sleepy Owl Coffee",
+    "coverage": [
+     {
+      "viewport": 1,
+      "photo_pct": 67.8,
+      "svg_pct": 0
+     },
+     {
+      "viewport": 2,
+      "photo_pct": 35.6,
+      "svg_pct": 0
+     },
+     {
+      "viewport": 3,
+      "photo_pct": 34.3,
+      "svg_pct": 0
+     }
+    ],
+    "full_height": 7757,
+    "fonts": [
+     "Rubik",
+     "fenomensans-black"
+    ],
+    "h1": {
+     "text": "SLEEPY OWL: INDIA’S BEST COFFEE BRAND",
+     "size": "14px"
+    },
+    "max_heading_px": 42,
+    "body_size": "14px",
+    "btn_radius": [
+     "0px",
+     "4px",
+     "0px 0px 4px 4px",
+     "0px 8px",
+     "2px",
+     "0px 4px 4px 0px"
+    ]
+   }
+  }
+ }
+}

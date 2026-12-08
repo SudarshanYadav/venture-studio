@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lavan benchmark board (internal)</title>
+<style>
+  :root { --ink:#141414; --mute:#666; --line:#ddd; --bg:#fafaf8; --bad:#b3261e; --good:#1d6b3a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 "Helvetica Neue", Arial, sans-serif; }
+  .wrap { max-width:1280px; margin:0 auto; padding:32px 40px 80px; }
+  .note { font-size:13px; color:var(--mute); border-bottom:1px solid var(--line); padding-bottom:12px; }
+  h1 { font:700 56px/1.02 Georgia, serif; letter-spacing:-0.02em; margin:28px 0 8px; }
+  h2 { font:700 34px/1.05 Georgia, serif; letter-spacing:-0.01em; margin:72px 0 16px; }
+  .nums { display:grid; grid-template-columns:repeat(4,1fr); gap:24px; margin:28px 0 8px; }
+  .num b { display:block; font:700 88px/1 Georgia, serif; font-variant-numeric:tabular-nums lining-nums; }
+  .num span { color:var(--mute); font-size:14px; }
+  .num.bad b { color:var(--bad); }
+  .row { display:grid; gap:16px; }
+  .r4 { grid-template-columns:repeat(4,1fr); }
+  .r2 { grid-template-columns:1fr 1fr; }
+  figure { margin:0; }
+  figure img { width:100%; display:block; border:1px solid var(--line); }
+  figcaption { font-size:14px; margin-top:6px; }
+  figcaption b { display:block; font-size:15px; }
+  .tall img { height:640px; object-fit:cover; object-position:top; }
+  table { border-collapse:collapse; width:100%; font-size:14px; font-variant-numeric:tabular-nums; }
+  th, td { padding:6px 8px; text-align:left; border-bottom:1px solid var(--line); }
+  td.s { text-align:center; width:62px; font-weight:700; }
+  .s0,.s1 { background:#f6d5d2; } .s2 { background:#fbe8d6; } .s3 { background:#f2f2ee; } .s4 { background:#dcefe1; } .s5 { background:#b9e0c4; }
+  tr.ours td { font-weight:700; border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); }
+  .lists { display:grid; grid-template-columns:1fr 1fr; gap:40px; }
+  .lists ol { padding-left:22px; margin:0; } .lists li { margin-bottom:8px; }
+  details { border-top:1px solid var(--line); padding:12px 0; }
+  summary { cursor:pointer; font-weight:700; }
+  .avoid figcaption b { color:var(--bad); }
+  .avoid img { height:260px; object-fit:cover; object-position:top; }
+  .tag { display:inline-block; font-size:12px; padding:1px 6px; border:1px solid var(--ink); margin-right:6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="note">Internal board, founder only. Screenshots of other brands belong to their owners. They are here to study craft and are never used in our pages, ads or renders. Captured 2026-12-07 at 1366 and 390 px. Detail and method: benchmark.md.</p>
+
+<h1>We lose on pictures, not on fonts.</h1>
+<div class="nums">
+  <div class="num bad"><b>22</b><span>our page, out of 50 (blind scorer: 28)</span></div>
+  <div class="num"><b>30</b><span>median of 9 benchmarks (both scorers)</span></div>
+  <div class="num"><b>40</b><span>top: Graza</span></div>
+  <div class="num bad"><b>0%</b><span>photo in our first three screens (benchmark median 58%)</span></div>
+</div>
+
+<h2>The same phone screen, side by side</h2>
+<div class="row r4 tall">
+  <figure><img src="screens/ours-m-top.png" alt="Our current mobile hero"><figcaption><b>Ours</b>Drawn carton below the fold, price in brackets, dev bar on top.</figcaption></figure>
+  <figure><img src="screens/athletic-m-top.png" alt="Athletic Brewing mobile hero"><figcaption><b>Athletic Brewing</b>Can and poured glass fill the screen. Studio light, condensation on the glass.</figcaption></figure>
+  <figure><img src="screens/humantra-m-top.png" alt="Humantra mobile hero"><figcaption><b>Humantra</b>Carton front readable on a phone. A pop-up covers the fold.</figcaption></figure>
+  <figure><img src="screens/liquidiv-m-top.png" alt="Liquid IV mobile hero"><figcaption><b>Liquid I.V.</b>Sticks huge and legible. CGI fruit is the part to avoid.</figcaption></figure>
+</div>
+
+<h2>The moves we take</h2>
+<div class="row r2">
+  <figure><img src="screens/graza-d-top.png" alt="Graza hero"><figcaption><b>1. Product in use, full bleed, window light</b>A ritual, not a packshot. For us: carton and sticks on a desk by a window.</figcaption></figure>
+  <figure><img src="screens/athletic-d-top.png" alt="Athletic hero"><figcaption><b>2. Pack plus prepared drink</b>One soft key, a real contact shadow, condensation on the glass only. Our liquid colour waits for a real sample.</figcaption></figure>
+  <figure><img src="screens/crops/graza-wordmark-products.jpg" alt="Graza wordmark band and product trio"><figcaption><b>3. Poster-scale type and a calm product trio</b>Type works as an image. Three products in one light. For us: nimbu, orange, aam panna.</figcaption></figure>
+  <figure><img src="screens/crops/olipop-fiber-in-image.jpg" alt="Olipop fiber badges in imagery"><figcaption><b>4. The number lives in the picture</b>For us: mg per stick, once the lab measures it.</figcaption></figure>
+  <figure><img src="screens/crops/minimalist-hero.jpg" alt="Minimalist hero"><figcaption><b>5. The fact in the product name</b>Minimalist's percentage. Proof as identity.</figcaption></figure>
+  <figure><img src="screens/crops/graza-uses-photo.jpg" alt="Graza uses section"><figcaption><b>6. When you'd use it, shown in context</b>For us: desk, commute bag, travel. No sport, no claims.</figcaption></figure>
+</div>
+<div class="row r2" style="margin-top:16px">
+  <figure><img src="screens/crops/graza-harvest-strip.jpg" alt="Graza harvest strip"><figcaption><b>7. One thin strip of checkable facts</b></figcaption></figure>
+  <figure><img src="screens/crops/graza-fresh-headline.jpg" alt="Graza headline"><figcaption><b>8. A line that would be false on a rival's page</b></figcaption></figure>
+</div>
+
+<h2>What we avoid</h2>
+<div class="row r4 avoid">
+  <figure><img src="screens/liquidiv-d-top.png" alt="Liquid IV hero"><figcaption><b>CGI fruit, promo heroes</b></figcaption></figure>
+  <figure><img src="screens/hydrasalt-d-top.png" alt="HydraSalt page"><figcaption><b>SEO headline, cut-out grid</b></figcaption></figure>
+  <figure><img src="screens/graza-m-top.png" alt="Graza mobile hero"><figcaption><b>Mobile crop that loses the product</b></figcaption></figure>
+  <figure><img src="screens/ours-d-top.png" alt="Our current desktop hero"><figcaption><b>Flat drawings, pills, [placeholders]</b></figcaption></figure>
+</div>
+
+<h2>The bar</h2>
+<p><span class="tag">target</span>at least 42 of 50, every dimension 4 or more; product presence and distinctiveness 5. Imagery 5 only after a real shoot.</p>
+<div class="lists">
+  <div><h3>Adopt</h3><ol>
+    <li>Hero: light-paper carton and three sticks in a real-feeling desk scene, readable at 390 px, labelled "Render".</li>
+    <li>The flavour trio as real objects is the one memorable thing.</li>
+    <li>Poster-scale type on a stated scale; one wordmark band.</li>
+    <li>Four or more distinct section structures; uneven whitespace.</li>
+    <li>One strip of checkable facts; mg per stick once measured.</li></ol></div>
+  <div><h3>Remove</h3><ol>
+    <li>Flat SVG cartons, sticks and how-to drawings.</li>
+    <li>Dashed boxes and every [bracketed] placeholder.</li>
+    <li>Pill buttons.</li>
+    <li>The same card row three times.</li>
+    <li>Dev toggle bar; a four-line pre-launch bar on mobile.</li></ol></div>
+</div>
+
+<h2>Scores</h2>
+<table>
+<thead><tr><th>Site</th><th>Imagery</th><th>Type</th><th>Layout</th><th>Colour</th><th>Motion</th><th>Copy</th><th>Proof</th><th>Product</th><th>Conversion</th><th>Distinct</th><th>Total</th><th>Blind</th></tr></thead>
+<tbody>
+<tr class="ours"><td>Ours</td><td class="s s0">0</td><td class="s s3">3</td><td class="s s2">2</td><td class="s s3">3</td><td class="s s4">4</td><td class="s s3">3</td><td class="s s2">2</td><td class="s s2">2</td><td class="s s1">1</td><td class="s s2">2</td><td>22</td><td>28</td></tr>
+<tr><td>Graza</td><td class="s s5">5</td><td class="s s5">5</td><td class="s s5">5</td><td class="s s4">4</td><td class="s s2">2</td><td class="s s5">5</td><td class="s s4">4</td><td class="s s3">3</td><td class="s s2">2</td><td class="s s5">5</td><td>40</td><td>32</td></tr>
+<tr><td>Olipop</td><td class="s s3">3</td><td class="s s4">4</td><td class="s s4">4</td><td class="s s4">4</td><td class="s s2">2</td><td class="s s3">3</td><td class="s s3">3</td><td class="s s4">4</td><td class="s s3">3</td><td class="s s4">4</td><td>34</td><td>32</td></tr>
+<tr><td>Athletic Brewing</td><td class="s s4">4</td><td class="s s3">3</td><td class="s s3">3</td><td class="s s3">3</td><td class="s s3">3</td><td class="s s3">3</td><td class="s s3">3</td><td class="s s5">5</td><td class="s s3">3</td><td class="s s3">3</td><td>33</td><td>30</td></tr>
+<tr><td>The Whole Truth</td><td class="s s2">2</td><td class="s s4">4</td><td class="s s4">4</td><td class="s s3">3</td><td class="s s2">2</td><td class="s s5">5</td><td class="s s4">4</td><td class="s s2">2</td><td class="s s2">2</td><td class="s s4">4</td><td>32</td><td>31</td></tr>
+<tr><td>Minimalist</td><td class="s s3">3</td><td class="s s2">2</td><td class="s s2">2</td><td class="s s3">3</td><td class="s s2">2</td><td class="s s4">4</td><td class="s s4">4</td><td class="s s4">4</td><td class="s s3">3</td><td class="s s3">3</td><td>30</td><td>27</td></tr>
+<tr><td>Sleepy Owl</td><td class="s s4">4</td><td class="s s3">3</td><td class="s s3">3</td><td class="s s3">3</td><td class="s s1">1</td><td class="s s3">3</td><td class="s s3">3</td><td class="s s4">4</td><td class="s s3">3</td><td class="s s3">3</td><td>30</td><td>24</td></tr>
+<tr><td>Humantra</td><td class="s s3">3</td><td class="s s3">3</td><td class="s s3">3</td><td class="s s3">3</td><td class="s s4">4</td><td class="s s2">2</td><td class="s s2">2</td><td class="s s4">4</td><td class="s s3">3</td><td class="s s2">2</td><td>29</td><td>31</td></tr>
+<tr><td>Liquid I.V.</td><td class="s s3">3</td><td class="s s3">3</td><td class="s s3">3</td><td class="s s3">3</td><td class="s s3">3</td><td class="s s2">2</td><td class="s s2">2</td><td class="s s4">4</td><td class="s s3">3</td><td class="s s2">2</td><td>28</td><td>28</td></tr>
+<tr><td>HydraSalt</td><td class="s s1">1</td><td class="s s1">1</td><td class="s s1">1</td><td class="s s2">2</td><td class="s s4">4</td><td class="s s1">1</td><td class="s s1">1</td><td class="s s3">3</td><td class="s s3">3</td><td class="s s1">1</td><td>18</td><td>21</td></tr>
+</tbody></table>
+
+<h2>Details</h2>
+<details><summary>Render shot list (light paper carton, ring and wordmark)</summary>
+<ol>
+<li>Hero: carton and three fanned sticks on a desk by a window. 3/4 view, 15°, 90 mm, soft key from the left at 45°.</li>
+<li>Range flat-lay: 3 cartons and 9 sticks on a grid, top-down.</li>
+<li>Stick macro: tear notch and matte texture; the one hard-light shot.</li>
+<li>Desk: stick, laptop edge, a glass of clear water. Eye level, 40 mm.</li>
+<li>Commute bag: sticks in an unbranded tote pocket.</li>
+<li>Travel: carton in an open cabin bag.</li>
+<li>Prepared glass, out of focus. No liquid colour until a real dated sample exists.</li>
+<li>One plain catalogue cut-out for the offer block.</li>
+</ol>
+<p>No hands, people, sport cues, splashes or other brands. Every render is labelled "Render of the planned pack".</p></details>
+<details><summary>Mood-stock shot list (no product, licence row per image, CEO approves)</summary>
+<p>Indian morning window light on a desk or counter; commute platforms and streets (people small or blurred); travel windows and gates; steel tumblers, a matka, a cut nimbu; CC0 paper, stone and linen textures; a CC0 window HDRI. Sources: Unsplash, Pexels, Pixabay, Poly Haven, ambientCG.</p></details>
+<details><summary>Brand-system proposals (for the Brand Strategist; founder decides)</summary>
+<ol>
+<li>Type: specimen test of Bricolage at condensed width vs a display face with more voice vs the current pairing, on the real hero copy. Site and carton share the display face.</li>
+<li>Buttons: square-cornered ink button drawn from the mark; no pills.</li>
+<li>Colour: flavour colours on the pack and in photos, not as section fills; consider a cooler off-white page so the cream-plus-accent cluster goes.</li>
+<li>Mark: level ring as the flavour code on real sticks.</li>
+<li>Before final renders: carton and stick dimensions, dieline, back-panel layout for the FSSAI elements.</li>
+</ol></details>
+<details><summary>Why this order, and what renders can't do</summary>
+<p>Renders lift imagery to about 4 of 5 but still fail the real-photo checks (W2, W11, W12, B11, A2). A printed carton mock-up and real filled sticks, shot on a phone in daylight, are the real unlock. That needs a small print spend and founder OK.</p></details>
+</div>
+</body>
+</html>

@@ -1,11 +1,12 @@
 # Lavan: clean-label electrolyte mix (India-wide)
 
-Status: smoke-test planning · Priority: 2 (second test) · Brand name **Lavan is a placeholder** pending trademark check.
+Status: launch prep · Priority: 2 (second test) · Brand name **Lavan is a placeholder** pending trademark check.
 
 ## Product
-- Clean-label electrolyte drink mix (no artificial colours/sweeteners), **20 sachets for ₹599**.
+- Clean-label electrolyte drink mix (no artificial colours/sweeteners), **20 sachets for ₹599**: superseded: price owned by founder (2026-12-03). Agents do not set or change the price; model scenarios only when asked.
 - India-wide D2C, shipped by courier.
 - Audience: active people, outdoor workers, hot-weather daily hydration.
+- Edge: flavour range + brand for a new audience (founder, 2026-12-03). The new audience is not yet defined. See [decision](../../decisions/2026-12-03-lavan-launch-prep.md).
 
 ## Rules
 - **Never call it "ORS"** or imply it treats dehydration/diarrhoea; ORS is a regulated term.

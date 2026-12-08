@@ -1,0 +1,17 @@
+# UAE: country facts (reusable across ventures)
+Updated: 2026-11-26 by Market Researcher (Stage 2 for Mrudu). FX: AED 3.6725 per USD (peg); ₹85 per USD (studio), so ₹23.14 per AED. O = opened; S = snippet; B = blocked.
+
+| Fact | Value | Source (URL) | Source date | Status | Confidence |
+|---|---|---|---|---|---|
+| Tap water hardness | **Unknown.** Vendor press release says 150 to 250 mg/L as CaCO3 (Dubai). EGA's own desalinated potable supply (not DEWA) lists hardness about 25 to 70 mg/L, TDS 25 to 150. Dubai Municipality's unbottled drinking-water guideline text shows no hardness limit. No DEWA figure found (dewa.gov.ae 403) | https://www.thisdaylive.com/2026/05/01/why-hard-water-is-quietly-killing-dubais-smart-appliances-and-what-engineers-recommend/ (S); https://www.ega.ae/media/ppbbn3wu/ega0082-information-for-water-customers-en.pdf (O); https://www.dm.gov.ae/wp-content/uploads/2025/02/DM-HSD-GU17-DW2_Technical-Guidelines-for-Quality-of-Unbottled-Drinking-Water_V1.pdf (O) | 2025 to 2026 | mixed | Low; likely well below Bengaluru borewell levels |
+| Shower filter market on Amazon.ae | 711 results for "shower filter hard water". Generic AED 17 to 157; **premium AED 229 to 380**: blu Ionic AED 339 (4.5, 4.5K ratings, "1K+ bought in past month"), blu NXT LVL "Shower Softener" AED 229, Hello Klean AED 380, Pure Blue AED 230, SHIO AED 279; Philips in-line AED 109 to 124 (8.3K ratings, 900+/month). Many listings make hair-loss or eczema claims | https://www.amazon.ae/s?k=shower+filter+hard+water ; raw: `ventures/mrudu-shower-softener/research/raw/uae/2026-11-26/` | 2026-11-26 | O | Medium-High (observed listing) |
+| Carrefour UAE prices | AED 35 to 99 (from the first screen) | carrefouruae.com | 2026-11-26 | S (search page returned no product text) | Low |
+| Meta CPC, UAE | All-industry median about $1.65 (Sep to Nov 2025), about $1.0 (Dec 2025); global about $1.05; UAE about 3x more volatile | https://www.superads.ai/facebook-ads-costs/cpc-cost-per-click/united-arab-emirates | 2025 to 2026 | O | Low |
+| Meta CPM, UAE | about $15.8 all-industry (first screen) | superads (S) | | S | Low |
+| Trade licence | Selling online needs a commercial licence with e-commerce activity from the emirate's economic department (DED in Dubai); eTrader is for UAE/GCC nationals only. Vendor estimate: mainland e-commerce AED 6,500 to 10,000 licence + AED 15,000 to 25,000 office; TDRA NOC 1 to 5 working days. Free zone routes cheaper but restricted for UAE retail | u.ae ecommerce pages (S; the specific page returned 404); https://uppersetup.com/en/blog/uae-e-commerce-licence-2026-the-complete-guide-types-costs (S) | 2026 | S | Low-Medium; verify with DED or a setup adviser |
+| Advertiser permit | UAE Media Council permit mandatory for promotional social-media content from about 1 Feb 2026 (paid or not); brands' own staff promoting own products reportedly exempt; visiting creators need an agency route; fines reported up to AED 1M | The National 2025-07-30, Gulf News, Tamimi (S) | 2025 | S | Medium-Low; verify at uaemc.gov.ae |
+| VAT | 5%. Registration threshold AED 375,000 is from model knowledge, not sourced | | | | Unknown |
+| MOIAT product conformity for water-contact goods | Not checked | | | | Unknown |
+| Local framing | Gulf News: shower filters mainly for residual chlorine, not hardness (first screen) | gulfnews.com (S; site blocked earlier) | | S | Low-Medium |
+
+Gaps: DEWA, ADDC and SEWA hardness data by area; Noon prices (noon.com unreachable); landed cost India to UAE; BNPL norms; MOIAT.

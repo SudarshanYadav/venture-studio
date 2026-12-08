@@ -1,0 +1,8 @@
+Extracts from the fetch tool, 2026-12-03.
+- nykaa.com best-selling electrolytes page (O): top 20 with price/MRP/rating COUNT: PLIX Tender Coconut Water Premix 254/270 (429); Fast&Up Reload Orange 247/265 (51); Wellbeing HydraSalt Cucumber 639/799 (11); Liquid I.V. Lemon Lime 12 sticks 1075/1280 (count not shown); What's Up Wellness Assorted 399/449 (7); HydraSalt Blood Orange (2); Liquid I.V. 3 sticks 285/320 (5); Fast&Up Reload Zero 25 tabs 305/325 (3); Liquid I.V. Sugar Free 3 sticks 348/405 (2-3); Fast&Up stick packs 339 (1). Star ratings not shown by fetch tool.
+- nykaa What's Up Wellness page (O): 399/449, 15 sachets, 4.9 from 7 ratings, #5 bestseller in category.
+- 1mg HydraSalt (O): 639/799, 15 x 6 g, coconut water powder 35%, pink salt 12.71%, mg/K amounts not given, no rating count, "Sku unavailable" marker.
+- foodnavigator 2024-06-25 (O): Fast&Up core effervescent sales +60-70% YoY (CEO); RTD INR 60; no revenue.
+- Search snippets (S): Fast&Up Reload INR 259-265/20 tabs (Nykaa, BigBasket); Flipkart 3x20 pack INR 639, 4.4 stars, 1,725 ratings; Electral 21.8 g INR 17-25; Gatorade powder 5x25 g INR 199 (BigBasket); Liquid I.V. Nykaa 12-stick 1075, SF 12-stick 1296; entrackr Fullife FY24 revenue INR 188 cr, loss down 39% to ~30 cr (Indian Startup Times).
+- Hydrabae (sites.google.com, O): undated brand page, no price, no entity named.
+- Blocked: HUL Liquid I.V. press page (403), exchange4media (403), Amazon.in best sellers (503), Nykaa category (503), Zepto Electral (empty), Flipkart review page (429), healthkart (403), redlib Reddit thread (returned unrelated garbled text, discarded).

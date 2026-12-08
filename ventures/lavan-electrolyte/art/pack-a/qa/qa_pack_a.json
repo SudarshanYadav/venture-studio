@@ -1,0 +1,175 @@
+{
+ "closed": {
+  "ok": true,
+  "pass": true,
+  "errors": [],
+  "warnings": [
+   "Carton: 20 zero-area UV faces",
+   "Carton: ~100.0% UV overlap (ok only if mirrored/stacked on purpose; bakes break)",
+   "Carton_lid: unused material slot(s) ['Carton_inner', 'Carton_tuck'] (extra draw calls in some exporters)",
+   "Carton_lid: 4 zero-area UV faces",
+   "Carton_lid: ~98.44% UV overlap (ok only if mirrored/stacked on purpose; bakes break)",
+   "hidden back-to-back faces: Carton (16 pairs) - delete to save tris",
+   "hidden back-to-back faces: Carton<->Carton_lid (8 pairs) - delete to save tris"
+  ],
+  "ground_z": 0.0,
+  "zfighting": [],
+  "floating": [],
+  "back_to_back": [
+   {
+    "where": "Carton",
+    "tri_pairs": 16
+   },
+   {
+    "where": "Carton<->Carton_lid",
+    "tri_pairs": 8
+   }
+  ],
+  "enclosed": [],
+  "objects": {
+   "Carton": {
+    "verts": 40,
+    "faces": 30,
+    "tris": 60,
+    "ngons": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "wire_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "zero_length_edges": 0,
+    "inconsistent_normals_edges": 0,
+    "duplicate_verts": 0,
+    "islands": 5,
+    "inside_out_islands": 0,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "materials": 7,
+    "uv_maps": 1,
+    "uv_oob_pct": 0.0,
+    "uv_zero_area_faces": 20,
+    "uv_overlap_pct": 100.0,
+    "uv_coverage_pct": 100.0
+   },
+   "Carton_lid": {
+    "verts": 8,
+    "faces": 6,
+    "tris": 12,
+    "ngons": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "wire_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "zero_length_edges": 0,
+    "inconsistent_normals_edges": 0,
+    "duplicate_verts": 0,
+    "islands": 1,
+    "inside_out_islands": 0,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "materials": 5,
+    "uv_maps": 1,
+    "uv_oob_pct": 0.0,
+    "uv_zero_area_faces": 4,
+    "uv_overlap_pct": 98.44,
+    "uv_coverage_pct": 100.0
+   }
+  },
+  "extents_mm_xyz": [
+   81.0,
+   66.0,
+   114.0
+  ]
+ },
+ "open": {
+  "ok": true,
+  "pass": true,
+  "errors": [],
+  "warnings": [
+   "Carton: 45 zero-area UV faces",
+   "Carton: ~100.0% UV overlap (ok only if mirrored/stacked on purpose; bakes break)",
+   "Carton_lid: unused material slot(s) ['Carton_inner', 'Carton_tuck'] (extra draw calls in some exporters)",
+   "Carton_lid: 4 zero-area UV faces",
+   "Carton_lid: ~98.44% UV overlap (ok only if mirrored/stacked on purpose; bakes break)",
+   "hidden back-to-back faces: Carton (16 pairs) - delete to save tris"
+  ],
+  "ground_z": 0.0,
+  "zfighting": [],
+  "floating": [],
+  "back_to_back": [
+   {
+    "where": "Carton",
+    "tri_pairs": 16
+   }
+  ],
+  "enclosed": [],
+  "objects": {
+   "Carton": {
+    "verts": 90,
+    "faces": 55,
+    "tris": 160,
+    "ngons": 2,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "wire_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "zero_length_edges": 0,
+    "inconsistent_normals_edges": 0,
+    "duplicate_verts": 0,
+    "islands": 5,
+    "inside_out_islands": 0,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "materials": 7,
+    "uv_maps": 1,
+    "uv_oob_pct": 0.0,
+    "uv_zero_area_faces": 45,
+    "uv_overlap_pct": 100.0,
+    "uv_coverage_pct": 100.0
+   },
+   "Carton_lid": {
+    "verts": 8,
+    "faces": 6,
+    "tris": 12,
+    "ngons": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "wire_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "zero_length_edges": 0,
+    "inconsistent_normals_edges": 0,
+    "duplicate_verts": 0,
+    "islands": 1,
+    "inside_out_islands": 0,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "materials": 5,
+    "uv_maps": 1,
+    "uv_oob_pct": 0.0,
+    "uv_zero_area_faces": 4,
+    "uv_overlap_pct": 98.44,
+    "uv_coverage_pct": 100.0
+   }
+  },
+  "extents_mm_xyz": [
+   81.0,
+   90.04,
+   174.92
+  ]
+ }
+}

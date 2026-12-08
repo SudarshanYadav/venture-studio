@@ -1,0 +1,21 @@
+dim | ours P | ours B | bench median P | bench top P (who) | target
+d1 imagery | 0 | 0 | 3 | 5 (Graza) | 5
+d2 type | 3 | 3 | 3 | 5 (Graza) | 4
+d3 layout | 2 | 4 | 3 | 5 (Graza) | 4
+d4 colour | 3 | 4 | 3 | 4 (Olipop,Graza) | 4
+d5 motion | 4 | 4 | 2 | 4 (Humantra,HydraSalt) | 4
+d6 copy | 3 | 4 | 3 | 5 (Graza,The) | 4
+d7 proof | 2 | 2 | 3 | 4 (Graza,Minimalist,The) | 4
+d8 product | 2 | 2 | 4 | 5 (Athletic) | 5
+d9 conversion | 1 | 2 | 3 | 3 (Humantra,HydraSalt,Liquid,Olipop,Athletic,Minimalist,Sleepy) | 4
+d10 distinct | 2 | 3 | 3 | 5 (Graza) | 5
+
+totals (of 50) primary: Lavan / maximus=22, Humantra=29, HydraSalt=18, Liquid I.V.=28, Olipop=34, Graza=40, Athletic Brewing=33, Minimalist=30, The Whole Truth=32, Sleepy Owl=30
+totals (of 50) blind:   Lavan / maximus=28, Humantra=31, HydraSalt=21, Liquid I.V.=28, Olipop=32, Graza=32, Athletic Brewing=30, Minimalist=27, The Whole Truth=31, Sleepy Owl=24
+benchmark median total primary: 30; top: 40
+benchmark median total blind: 30
+disagreements > 1 point (primary vs blind):
+  Lavan / maximus (current page) d3 layout: P=2 B=4
+  HydraSalt (Wellbeing Nutrition) d7 proof: P=1 B=3
+  Graza d6 copy: P=5 B=3
+photo coverage mean of first 3 viewports (d / m): ours=0/0; humantra=None/58.1; hydrasalt=30.0/22.1; liquidiv=61.1/62.5; olipop=60.0/60.0; graza=45.7/52.7; athletic=46.6/41.4; minimalist=60.1/65.0; wholetruth=37.9/31.6; sleepyowl=72.5/45.9

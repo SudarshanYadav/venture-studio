@@ -1,0 +1,15 @@
+I've looked at all 40 screenshots and read the rubric. Here are the scores:
+
+```csv
+site,d1,d2,d3,d4,d6,d7,d8,d9,d10,notes
+A,3,3,3,3,2,2,4,3,2,Big wet-pack promo hero with the product readable on a phone; seasonal sale headline; tidy but repetitive tabs and card rows; no reviews seen
+B,0,3,4,4,4,2,2,2,3,Concept mock with only flat drawings; flavour-name headline and three-colour system are specific; price and proof are placeholders; box cut off below the mobile fold
+C,3,3,3,3,2,4,4,3,2,Can and glass hero with 38K reviews and 200 awards up top; vague tagline; busy free-shipping badge and colour bands feel templated
+D,3,4,4,4,2,3,3,3,4,Characterful display serif and an illustrated world are memorable; hero is a generic holiday BOGO promo; press logos plus one quote
+E,3,2,2,3,3,3,4,3,2,Clean studio packshots and a specific in-vivo claim; generic type and repeated carousels make it forgettable
+F,4,4,4,4,3,3,2,2,4,Owned kitchen photography; condensed serif and giant wordmark; strong olive and chartreuse palette; mobile hero shows almost no product and only a shop button
+G,3,4,4,3,4,4,3,1,3,Voiced mission headline with real people and a factory tour as proof; no product CTA or price in the hero; lots of competing doodles
+H,3,2,3,2,2,3,3,3,2,Glossy composite product hero; category circles and tile grid in random colours; generic type and copy
+I,3,3,3,3,3,3,3,3,3,Competent blue studio shot of box and bottle; campaign headline has a typo; location popup covers the fold
+J,2,2,1,2,1,3,3,2,1,Collection grid as the home page with an SEO-keyword headline; ratings on cards but no price or CTA above the mobile fold; long wall of SEO text
+```

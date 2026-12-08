@@ -34,6 +34,19 @@ Agents start with no memory of this conversation. Every brief includes:
 - **Verification**: how the agent proves it works (script checks, Playwright screenshots, recomputed numbers, compliance checklist).
 - **Report format**: short summary, file paths, assumptions, open risks, anything unverified, and it ends with **"What I'd do differently / what we're missing"**: gaps, wrong assumptions, ignored opportunities, ranked by impact.
 - **Guardrails**: legal rules below; no outward-facing actions.
+- Agents follow the "Lessons from the founder" section in their own agent file.
+
+## 13. Feedback loop (agents learn from founder feedback)
+
+- Agents have no memory between jobs. They learn only from the files they read.
+- After any founder feedback, the CEO sorts it:
+  - (a) **agent-specific**: goes in that agent's "Lessons from the founder" section in `.claude/agents/<agent>.md`;
+  - (b) **method**: goes in the relevant `playbooks/*.md`;
+  - (c) **studio-wide**: goes in `CLAUDE.md` or `founder-preferences.md`;
+  - (d) **one-off**: not saved.
+- The Chief of Staff writes it in, dated, with a one-line reason, and notes it in `ORG.md`.
+- The CEO reviews every deliverable against that agent's lessons, and sends it back if one is missed.
+- At most about 15 lessons per agent. Monthly, the Chief of Staff merges duplicates and moves stable lessons into the playbooks.
 
 ## 4. Talking to the founder
 
@@ -60,7 +73,7 @@ Do nothing that risks legal trouble. In particular:
 - Food products: FSSAI licence/registration before selling; labelling per FSSAI; never call an electrolyte mix "ORS" (reserved term).
 - Meta advertising policies: no personal-attribute targeting language ("Do you have hard water damage?"), no before/after health imagery, no misleading claims.
 - Trademarks: brand names (Mrudu, Lavan) are placeholders until a trademark search is done.
-- UAE operations, if chosen, follow UAE consumer protection and advertising rules; check before launch.
+- UAE: dropped (2026-11-26).
 
 ## 8. Founder approval required
 
@@ -77,8 +90,9 @@ Drafting, building locally and private previews do not need approval.
 - Budget: **$10k (~₹8.5L)** total. Spend in small, reversible tests.
 - Goal: **steady side income**, not a venture-scale company.
 - Proof of concept in **3–6 months**.
-- Can operate in **India or UAE**.
+- Can operate in **India only** (founder decision 2026-11-26; UAE dropped).
 - Method: validate CAC with smoke tests before buying inventory (`playbooks/smoke-test.md`).
+- **New ventures:** deep market research for India (market potential, competition, launch plan, growth potential) before any landing page, ads or spend. Method: `playbooks/market-research.md`. Research must cover current players, price points, customer problems/feedback and marketing channels.
 - Standing preferences (needle-movers only, no fancy internal tools; two-way street): see `founder-preferences.md`.
 
 ## 10. Where things live
@@ -97,3 +111,11 @@ Drafting, building locally and private previews do not need approval.
 1. Read the imported ORG.md status and ventures index above.
 2. Tell the founder in 2–4 lines where things stand and the proposed next step.
 3. Wait for direction or approval, then staff the work.
+
+## 12. Model and token budget
+
+- Admin and records work runs on haiku. Research, build, marketing and finance work runs on sonnet.
+- Opus is used only by the CEO session, or when the CEO states a reason in the brief (for example a high-stakes go/no-go synthesis).
+- Briefs stay tight. Agents do cheap desk research first and go deeper only where a decision depends on it.
+- Do not re-run finished work without a reason.
+- The model per role is listed in `ORG.md`.
