@@ -1,0 +1,48 @@
+{
+ "desktop": {
+  "broken": [],
+  "bg_urls": [
+   "renders/web/H1_hero-open-box-16x9_render.webp",
+   "renders/web/H1m_hero-open-box-4x5_render.webp",
+   "img/A3_open-box-tracker_render_nocap.webp",
+   "renders/web/H2_flavour-sticks-flatlay-1x1_render.webp",
+   "../stock/web/S1-window-light-desks_unsplash-YlEqSFHPP-o.webp",
+   "img/A5_desk-window_render_nocap.webp",
+   "img/A1_hero-3q_render_nocap.webp",
+   "img/A2_back-panel_render_nocap.webp"
+  ],
+  "console_errors": [],
+  "fonts": [
+   "BricolageGrotesque.woff2",
+   "InstrumentSans.woff2",
+   "BricolageGrotesque-ext.woff2",
+   "InstrumentSerif.woff2"
+  ],
+  "horizontal_overflow": false,
+  "height": 8350,
+  "bg_missing": []
+ },
+ "mobile": {
+  "broken": [],
+  "bg_urls": [
+   "renders/web/H1_hero-open-box-16x9_render.webp",
+   "renders/web/H1m_hero-open-box-4x5_render.webp",
+   "img/A3_open-box-tracker_render_nocap.webp",
+   "renders/web/H2_flavour-sticks-flatlay-1x1_render.webp",
+   "../stock/web/S1-window-light-desks_unsplash-YlEqSFHPP-o.webp",
+   "img/A5_desk-window_render_nocap.webp",
+   "img/A1_hero-3q_render_nocap.webp",
+   "img/A2_back-panel_render_nocap.webp"
+  ],
+  "console_errors": [],
+  "fonts": [
+   "BricolageGrotesque.woff2",
+   "InstrumentSans.woff2",
+   "BricolageGrotesque-ext.woff2",
+   "InstrumentSerif.woff2"
+  ],
+  "horizontal_overflow": false,
+  "height": 12238,
+  "bg_missing": []
+ }
+}

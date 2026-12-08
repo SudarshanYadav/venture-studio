@@ -1,0 +1,87 @@
+{
+ "a_desktop": {
+  "image_share_first_viewport_pct": 100,
+  "fold": {
+   "cta_bottom": 611,
+   "price_bottom": 616,
+   "above": true
+  },
+  "font_sizes": [
+   "21.33px",
+   "16px",
+   "89.76px",
+   "37.9px",
+   "12px",
+   "212.6px"
+  ],
+  "fonts": [
+   "InstrumentSans.woff2",
+   "BricolageGrotesque.woff2",
+   "BricolageGrotesque-ext.woff2"
+  ]
+ },
+ "a_mobile": {
+  "image_share_first_viewport_pct": 62.3,
+  "fold": {
+   "cta_bottom": 718,
+   "price_bottom": 727,
+   "above": true
+  },
+  "font_sizes": [
+   "21.33px",
+   "16px",
+   "50.52px",
+   "28.43px",
+   "12px",
+   "159.5px"
+  ],
+  "fonts": [
+   "InstrumentSans.woff2",
+   "BricolageGrotesque.woff2",
+   "BricolageGrotesque-ext.woff2"
+  ]
+ },
+ "b_desktop": {
+  "image_share_first_viewport_pct": 57.5,
+  "fold": {
+   "cta_bottom": 720,
+   "price_bottom": 720,
+   "above": true
+  },
+  "font_sizes": [
+   "21.33px",
+   "119.66px",
+   "37.9px",
+   "12px",
+   "16px",
+   "89.76px",
+   "50.52px"
+  ],
+  "fonts": [
+   "InstrumentSans.woff2",
+   "BricolageGrotesque.woff2",
+   "BricolageGrotesque-ext.woff2"
+  ]
+ },
+ "b_mobile": {
+  "image_share_first_viewport_pct": 45,
+  "fold": {
+   "cta_bottom": 721,
+   "price_bottom": 738,
+   "above": true
+  },
+  "font_sizes": [
+   "21.33px",
+   "50.52px",
+   "16px",
+   "28.43px",
+   "12px",
+   "37.9px"
+  ],
+  "fonts": [
+   "InstrumentSans.woff2",
+   "BricolageGrotesque.woff2",
+   "BricolageGrotesque-ext.woff2"
+  ]
+ }
+}
