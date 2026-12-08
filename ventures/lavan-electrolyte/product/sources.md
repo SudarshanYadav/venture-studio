@@ -35,3 +35,15 @@ Tags: O = opened and read (PDFs converted to text locally with pdftotext; web pa
 | 30 | https://www.desertcart.vn/products/543914192-wellcore-electrolytes-berlin-breeze-200g-electrolyte-drink-with-5-vital | Indian-brand taste reviews | B (403) |
 | 31 | Amazon.in, Flipkart reviews, Reddit, Healthkart, Blinkit, Zepto, Google Trends | Indian customer voice, demand | not opened |
 Direct downloads with curl were refused by the proxy; PDFs were read from the fetch tool's saved copies.
+
+## Packaging research ledger (2026-12-08)
+| URL | What it gave | Opened (O) / snippet (S) |
+|---|---|---|
+| https://www.fssai.gov.in/upload/uploadfiles/files/Compendium_Labelling_Display_04_01_2022.pdf | Labelling and Display Regs 2020 text, Version-II: Reg 4(8), 5, 6(3) Table I, 7(1), 8(1), 8(5), 8(6), veg mark sizes | O (text extracted locally) |
+| https://m.indiamart.com/impcat/duplex-box-printing-services.html and /mono-cartons.html | Carton listing prices Rs 5.5-27 | S |
+| https://m.indiamart.com/stepdesign-printways/magnetic-box.html, https://m.indiamart.com/thepaperbox/rigid-box.html, https://www.indiamart.com/synthesiscommunications/printed-gift-box.html | Rigid box listings Rs 55-600, MOQ 500 one printer | S |
+| https://m.indiamart.com/govinddevjipackagingindustries, https://www.exportersindia.com/indian-suppliers/kraft-paper-tubes.htm | Paper tube prices Rs 10-100 | S |
+| https://www.packworld.com/leaders-new/materials/plastics-resins/press-release/13282968/stick-pack-material, https://www.cphi-online.com/product/4-ply-laminates-paper-pe-alu-foil-pe/ | Stick laminate structures | S |
+| https://m.indiamart.com/rockingteaprocessor/packaging-services.html, https://m.indiamart.com/instapackenterprise/contract-packaging-services.html | Contract packing Rs 0.25-2 per unit (undefined) | S |
+| https://indianprinterpublisher.com/?p=78176 | Indian digital short-run carton printer | S |
+| https://www.khaitanco.com/sites/default/files/2026-03/Legal%20Metrology%20%28Packaged%20Commodities%29%20Rules%202011.pdf | Legal Metrology consolidated Rules (found, not read) | S |

@@ -1,0 +1,76 @@
+== Carton geometry by count (2 columns, upright) ==
+{'n': 10, 'w': 81, 'h': 114, 'd': 26, 'front_cm2': 92.3, 'surface_cm2': 286, 'blank_cm2': 437}
+{'n': 15, 'w': 81, 'h': 114, 'd': 38, 'front_cm2': 92.3, 'surface_cm2': 333, 'blank_cm2': 544}
+{'n': 20, 'w': 81, 'h': 114, 'd': 46, 'front_cm2': 92.3, 'surface_cm2': 364, 'blank_cm2': 621}
+{'n': 30, 'w': 81, 'h': 114, 'd': 66, 'front_cm2': 92.3, 'surface_cm2': 442, 'blank_cm2': 837}
+
+== Stick film per stick (arithmetic; Rs/kg are ESTIMATES) ==
+web 74x108 mm = 79.9 cm2; laminate ~70 g/m2 -> 0.56 g film/stick
+  film at Rs 400/kg printed (est): Rs 0.22 per stick
+  film at Rs 600/kg printed (est): Rs 0.34 per stick
+  film at Rs 900/kg printed (est): Rs 0.51 per stick
+
+== Carton unit cost = variable + fixed/qty (ALL ESTIMATES, Rs) ==
+GOOD  tuck-end carton, 350gsm, offset, matte lam
+   500: Rs 25-45 | 1000: Rs 17-30 | 2000: Rs 13-22
+BETTER textured board, 2 spot + soft-touch + blind emboss
+   500: Rs 58-106 | 1000: Rs 38-68 | 2000: Rs 28-49
+PREMIUM rigid 2-piece drawer, wrap print + EVA insert
+   500: Rs 82-170 | 1000: Rs 76-155 | 2000: Rs 73-148
+ALT paper tube 60x110, printed wrap, lid (laminated)
+   500: Rs 40-94 | 1000: Rs 35-82 | 2000: Rs 32-76
+ALT digital-print carton (no plates), matte lam
+   500: Rs 21-48 | 1000: Rs 20-44 | 2000: Rs 19-42
+
+== Per 20-pack added cost vs GOOD at 1,000 units (mid-points) ==
+GOOD  t: mid Rs 24  delta vs GOOD Rs +0
+BETTER : mid Rs 53  delta vs GOOD Rs +30
+PREMIUM: mid Rs 116  delta vs GOOD Rs +92
+ALT pap: mid Rs 58  delta vs GOOD Rs +35
+ALT dig: mid Rs 32  delta vs GOOD Rs +8
+
+== Stick pack + fill est. per stick, Rs (film 0.25-0.55 est + fill/seal 0.6-1.5 est + generic film band) ==
+10 sticks: Rs 8-20 stick film+fill per pack (excl. powder)
+15 sticks: Rs 13-31 stick film+fill per pack (excl. powder)
+20 sticks: Rs 17-41 stick film+fill per pack (excl. powder)
+30 sticks: Rs 26-61 stick film+fill per pack (excl. powder)
+
+== Courier weight per pack (powder 5 g, film 0.6 g, carton ~25-35 g) ==
+10: contents 56 g; with GOOD carton ~86 g; with rigid ~176 g
+15: contents 84 g; with GOOD carton ~114 g; with rigid ~204 g
+20: contents 112 g; with GOOD carton ~142 g; with rigid ~232 g
+30: contents 168 g; with GOOD carton ~198 g; with rigid ~288 g
+
+== CAC link: BRIEF.md: profit/order Rs 269, max CAC Rs 437 (superseded Rs 599 price) ==
+implied max-CAC / profit ratio = 1.62: each +Rs 10 of unit cost -> -Rs 10 profit/order, ~-Rs 16 max CAC (derived; model is the finance-analyst's)
+GOOD  t: +Rs 0/order vs GOOD -> max CAC LOWER by about Rs 0
+BETTER : +Rs 30/order vs GOOD -> max CAC LOWER by about Rs 48
+PREMIUM: +Rs 92/order vs GOOD -> max CAC LOWER by about Rs 149
+ALT pap: +Rs 35/order vs GOOD -> max CAC LOWER by about Rs 57
+ALT dig: +Rs 8/order vs GOOD -> max CAC LOWER by about Rs 13
+
+== Print-run waste: sheets overage, assumed 8% make-ready spoilage ==
+500 order incl 8% make-ready spoilage -> 540
+1000 order incl 8% make-ready spoilage -> 1080
+2000 order incl 8% make-ready spoilage -> 2160
+
+
+===== 30-STICK BASIS: carton 81x114x66 mm; working price Rs 2,100 incl taxes (founder-set; 70 x 30) =====
+stick film+fill for 30: Rs 26-61 (mid 44)
+GOOD  tuck-end carton, 350gsm, offset, m q=  500 carton Rs    26-   47 | + sticks = Rs   52- 109 | % of price  2.5- 5.2% (mid  3.8%)
+GOOD  tuck-end carton, 350gsm, offset, m q= 1000 carton Rs    18-   32 | + sticks = Rs   44-  94 | % of price  2.1- 4.5% (mid  3.3%)
+GOOD  tuck-end carton, 350gsm, offset, m q= 2000 carton Rs    14-   25 | + sticks = Rs   40-  86 | % of price  1.9- 4.1% (mid  3.0%)
+BETTER textured board, 2 spot + soft-tou q=  500 carton Rs    61-  110 | + sticks = Rs   86- 172 | % of price  4.1- 8.2% (mid  6.1%)
+BETTER textured board, 2 spot + soft-tou q= 1000 carton Rs    41-   72 | + sticks = Rs   66- 134 | % of price  3.2- 6.4% (mid  4.8%)
+BETTER textured board, 2 spot + soft-tou q= 2000 carton Rs    31-   54 | + sticks = Rs   56- 115 | % of price  2.7- 5.5% (mid  4.1%)
+PREMIUM rigid 2-piece drawer, wrap print q=  500 carton Rs    92-  191 | + sticks = Rs  118- 252 | % of price  5.6-12.0% (mid  8.8%)
+PREMIUM rigid 2-piece drawer, wrap print q= 1000 carton Rs    86-  176 | + sticks = Rs  112- 238 | % of price  5.3-11.3% (mid  8.3%)
+PREMIUM rigid 2-piece drawer, wrap print q= 2000 carton Rs    84-  168 | + sticks = Rs  109- 230 | % of price  5.2-11.0% (mid  8.1%)
+ALT paper tube 60x110, printed wrap, lid q=  500 carton Rs    44-  104 | + sticks = Rs   70- 166 | % of price  3.3- 7.9% (mid  5.6%)
+ALT paper tube 60x110, printed wrap, lid q= 1000 carton Rs    40-   92 | + sticks = Rs   65- 154 | % of price  3.1- 7.3% (mid  5.2%)
+ALT paper tube 60x110, printed wrap, lid q= 2000 carton Rs    37-   86 | + sticks = Rs   62- 148 | % of price  3.0- 7.0% (mid  5.0%)
+ALT digital-print carton (no plates), ma q=  500 carton Rs    24-   54 | + sticks = Rs   49- 116 | % of price  2.3- 5.5% (mid  3.9%)
+ALT digital-print carton (no plates), ma q= 1000 carton Rs    22-   50 | + sticks = Rs   48- 112 | % of price  2.3- 5.3% (mid  3.8%)
+ALT digital-print carton (no plates), ma q= 2000 carton Rs    21-   48 | + sticks = Rs   47- 110 | % of price  2.2- 5.2% (mid  3.7%)
+outer shipper est Rs 10-25 = 0.5-1.2% of price
+check: 70*30 = 2100
