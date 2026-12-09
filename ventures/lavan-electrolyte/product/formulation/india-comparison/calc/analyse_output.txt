@@ -1,0 +1,37 @@
+== Electral/Electrokind ion arithmetic (g of salt -> mg of ion) ==
+Na from NaCl 2.6 g = 1023 mg; Na from trisodium citrate dihydrate 2.9 g = 680 mg (anhydrous 775 mg)
+Na total = 1703 to 1798 mg; K from KCl 1.5 g = 787 mg; Cl = 2290 mg
+== Supply6: 800 mg NaCl -> Na 315 mg, Cl 485 mg
+== Enerzal check: 15 g x 950/100 = 142.5 mg Na; sugar 15 g x 69% = 10.35 g
+== Our targets: Na 230, K 180 -> Na:K mass 1.28 molar 2.17
+
+id            Na     K    Mg  Na:K m Na:K mol Na+K+Mg Na/100ml Rs/serv lo Rs per 100mg Na
+REF-HUM      231   178    26    1.30     2.21     435              106.00           45.89
+HYD          305   200   250    1.52     2.59     755               42.60           13.98
+FU-TAB       180    77    20    2.34     3.98     277       72      13.25            7.36
+FU-SALT                                                             30.60                
+ELE         1703   787          2.16     3.68    2490               20.42            1.20
+EKI         1703   787          2.16     3.68    2490               17.30            1.02
+ENZ          142    75     9    1.90     3.23     226       71       6.00            4.21
+BRI                                                                 48.70                
+WSH                                                                 24.00                
+S6           315   200    60    1.57     2.68     575               23.72            7.53
+SWT                                                                 16.30                
+FAB                                                                 20.00                
+CUR                                                                 37.45                
+PLX                                                                 22.25                
+WUP                                                                 26.60                
+LIV                                                                 95.00                
+AQN                                                                 45.00                
+ORS          270   160          1.69     2.87     430      135      39.48           14.62
+SHR                                                                 37.40                
+
+India rows: 18 | with numeric Na and K: 7 ['HYD', 'FU-TAB', 'ELE', 'EKI', 'ENZ', 'S6', 'ORS']
+India rows with mg NOT published on opened page: 11 ['FU-SALT', 'BRI', 'WSH', 'SWT', 'FAB', 'CUR', 'PLX', 'WUP', 'LIV', 'AQN', 'SHR']
+India rows with vitamins listed: 11 ['HYD', 'FU-TAB', 'FU-SALT', 'BRI', 'SWT', 'FAB', 'CUR', 'LIV', 'AQN', 'ORS', 'SHR']
+stevia: ['HYD', 'BRI', 'S6', 'SWT', 'CUR', 'LIV', 'ORS'] | INS 955 (sucralose): ['FU-TAB', 'FU-SALT', 'SWT']
+erythritol seen: []
+rows printing 'Health Supplement'/'Nutraceutical' on page text: []
+rows with 'not for medicinal use' on page: ['FU-TAB', 'BRI', 'S6', 'SWT']
+Daily stick/sachet price per serving (low), sorted: [(16.3, 'SWT'), (22.25, 'PLX'), (23.72, 'S6'), (24.0, 'WSH'), (26.6, 'WUP'), (30.6, 'FU-SALT'), (37.45, 'CUR'), (42.6, 'HYD'), (45.0, 'AQN'), (48.7, 'BRI'), (95.0, 'LIV')]
+Daily stick/tablet/tub India rows: 13 | printing numeric Na and K on opened page: 3 ['HYD', 'FU-TAB', 'S6']

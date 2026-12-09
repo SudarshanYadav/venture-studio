@@ -61,3 +61,26 @@ Direct downloads with curl were refused by the proxy; PDFs were read from the fe
 | https://www.fssai.gov.in/upload/media/FSSAI_News_Supplement_FNB_18_09_2018.pdf | Trade-press note that FSSAI circulated the ICMR TUL study; no table | O (low value) |
 | Searches (FSSAI 2026 amendments, 2026 order dt 06.05.2026, labelling first amendment 24.03.2026) | Existence only; texts not opened | S |
 Not opened: 2016 Regulations amendments after 2021; Labelling and Display Regs 2020/2026 text; full ICMR-NIN book; any supplier price list other than stevia snippets.
+
+## India formulation comparison ledger (2026-12-09)
+| URL | What it gave | O / S |
+|---|---|---|
+| https://www.1mg.com/otc/fast-up-reload-lime-lemon-effervescent-tablet-otc506244 | Reload tablet: Na 180, K 77, Mg 20, Ca 12.5, Cl 122.87 mg, C 37.5 mg, B12 1 ug, fructose 640 mg, INS 955, Rs 265 / 20 | O |
+| https://in.fastandup.com/products/fast-up-reload-salts-high-sodium-electrolyte-mix-orange-5s | Salts+ ingredients (no mg), INS 955, Rs 32.4 per serving, FSSAI lic. no. | O |
+| https://pharmeasy.in/health-care/products/electral-powder-21-80gm-45104 | Electral composition in g, Rs 20.42 (MRP 23.20) | O |
+| https://www.1mg.com/otc/briyo-daylift-hydration-energy-electrolyte-drink-mix-sachet-8gm-each-litro-lemon-sugar-free-otc1131790 | Briyo vitamins, amino blend, INS 990, Rs 487 | O |
+| https://www.1mg.com/otc/supply6-salts-electrolyte-mix-4gm-each-lime-no-added-sugar-otc1092830 | Supply6: salt 800, K 200, Mg 60, Zn 5.5 mg; stevia; Rs 427 / 18 | O |
+| https://www.1mg.com/otc/sweetmate-electrolyte-drink-mix-5gm-each-assorted-otc1116621 | Sweetmate ingredients incl. dextrose, stevia, INS 955; Rs 489 | O |
+| https://www.1mg.com/otc/fabnergy-electrolytes-sachet-15gm-each-orange-otc910980 | Fabnergy ingredients (sucrose, dextrose), Rs 200 / 10 | O |
+| https://1mg.com/otc/wishnew-wellness-hydrafuel-replenish-rehydrate-energize-with-potassium-magnesium-sodium-sachet-10gm-each-orange-otc943997 | Wishnew sugar + monk fruit, Rs 480 / 20 | O |
+| https://www.1mg.com/otc/plix-tender-coconut-water-daily-hydration-premix-10gm-each-otc869185 | Plix ingredients, Rs 333.69 / 15 | O |
+| https://www.1mg.com/otc/sharrets-nutritions-electrolytes-for-hydration-powder-orange-otc795292 | Sharrets scoop, Rs 1,496 / 200 g | O |
+| https://www.kindlife.in/electrolytes-drink-mix-assorted-flavour-pack-lemonade-guava-80gm-zero-sugar-zero-carbs-zero-calories-hydration-recovery-supplement/ | Curiously +IVE ingredients, Rs 749 / 20 | O |
+| https://www.nykaa.com/what-s-up-wellness-daily-electrolytes-for-hydration-sachets-assorted/p/26914998 | What's Up price Rs 399 / 15, no panel | O |
+| https://www.nykaa.com/liquid-i-v-lemon-lime-hydration-multiplier-electrolyte-drink-mix-pack-of-3/p/28534267 | Liquid I.V. 16 g stick, Rs 285 / 3, no panel | O |
+| https://pulse.d2cinsider.com/ishant-sharma-and-yuzvendra-chahal-launch-aquon-to-tap-indias-fast-growing-hydration-market/ | AQUON composition (qualitative), price, maker | O |
+| https://www.kenvue.com/en-in/locations/india/orsl-advanced-hydration-variants-backed-with-power-of-electrolytes-and-micronutrients | ORSL: FSSAI "Electrolyte Drinks" food category, not an ORS | O |
+| https://www.foodresearchlab.com/insights/market-trends/electrolyte-drinks-india/ | Roundup: most pages give no mg; ORSL 135 / 80 mg per 100 ml (L, first 100k chars) | O, secondary |
+| https://www.truemeds.in/otc/electrokind-powder-215-gm-tm-poer1-000705 ; https://www.apollopharmacy.in/otc/enerzal-lime-powder-50g ; Zepto/Flipkart Electral listings | Electrokind composition and price; Enerzal per-15 g panel | S |
+| Liquid I.V. US label (HEB, iHerb listings) | US Na 500-530, K 370-380, C 73-76 mg; orientation only | S |
+| Blocked or empty: whatsupwellness site (404), in.fastandup.com reload page (404), HealthKart (403), Blinkit (403), 1mg Enerzal (403), HUL Liquid I.V. page (403), drnutrition Humantra (403), Dr Berg 1mg (404), iHerb Liquid I.V. (no panel) | not used | B |
