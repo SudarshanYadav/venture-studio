@@ -1,0 +1,52 @@
+Spot-check of sourced statements against extracted source text (pdftotext), 2026-12-09
+
+[1] HS/Nutra Regs 2016 (consolidated Version-I 29.09.2021) reg 3(4): cap at ICMR RDA
+125:   (4) The quantity of nutrients added to the articles of food shall not exceed the
+126-       recommended daily allowance as specified by the Indian Council of Medical
+127-       Research and in case such standards are not specified, the standards laid down by
+128-       international food standards body, namely, Codex Alimentarius Commission,
+
+[2] reg 6(3)(iii): mandatory HS label words
+514:        (a) the words “HEALTH SUPPLEMENT”;
+524:        (d) an advisory warning ‘NOT FOR MEDICINAL USE’ prominently written;
+531:        (f)   a statement that the health supplement is not be used as a substitute for a
+648:          (f)   an advisory warning ‘NOT FOR MEDICINAL USE’ prominently written;
+910:       (g)    an advisory warning ‘NOT FOR MEDICINAL USE’ prominently written;
+1170:               (e)    an advisory warning ‘NOT FOR MEDICINAL USE’ prominently written; and
+1215:           (d)    an advisory warning ‘NOT FOR MEDICINAL USE’ prominently written;
+
+[3] reg 3(11): tolerance -10%
+168-
+169:   (11) The tolerance limit for variation in case of articles of food covered in these
+170-      regulations during analysis of samples of finished products, shall not be more
+171-      than (-) ten per cent from the declared value of the nutrients or nutritional
+
+[4] Sch I Table C overage vit C 20, B12 25; Sch VA steviol 2,500 mg/kg
+1591:    2. Vitamin C                                         20
+1598:    9. Vitamin B12                                       25
+6161:     36.           960                        Steviol Glycosides                2,500 mg/kg
+
+[5] Food Additives Regs compendium Version-XIV 25.03.2021: 14.1.4 title, steviol 200 mg/kg note 26
+24556:       14.1.4 Water-based flavoured drinks, including "sport," “energy,” or "electrolyte" drinks
+26304:14.1.4 Water-based flavoured drinks, including “sport,” “energy,” or “electrolyte” drinks
+                                    Sodium alginate         401        GMP
+
+35378:26          As steviol equivalents.
+
+[6] ICMR-NIN 2020 short report (nin.res.in brief note + college-hosted copy)
+253:   Vitamin B12        1         2.2           2            2.4
+255:   Vitamin C (mg)     40        80            65           90
+276:   Vitamin B12 (µg)    1          2.2          2           2.4
+277:   Vitamin C (mg)      40         65           55          75
+712:                                                           women            1     Phosphorous     1000 mg
+715:      (PE ratio)*                                                           2     Sodium          2000 mg
+722:                                                                            3     Potassium       3500 mg
+728:      Carbohydrate 40-60            45-65      45-65         45-65          6     Chromium         50 µg
+
+[7] FoSCoS eligibility doc: HS and nutraceuticals = Central, any turnover, Rs 7500
+Food or Health Supplements and Nutraceuticals etc.                 No restriction on     Central      Rs. 7500
+As per Food Safety and Standards (Food or Health Supplements,      turnover threshold    License
+Nutraceuticals, Foods for Special Dietary Uses, Foods for Special
+
+[5b] row inside the 14.1.4 table block (header line 34263, row line 34341):
+                                  Steviol glycosides      960     200 mg/kg     26

@@ -47,3 +47,17 @@ Direct downloads with curl were refused by the proxy; PDFs were read from the fe
 | https://m.indiamart.com/rockingteaprocessor/packaging-services.html, https://m.indiamart.com/instapackenterprise/contract-packaging-services.html | Contract packing Rs 0.25-2 per unit (undefined) | S |
 | https://indianprinterpublisher.com/?p=78176 | Indian digital short-run carton printer | S |
 | https://www.khaitanco.com/sites/default/files/2026-03/Legal%20Metrology%20%28Packaged%20Commodities%29%20Rules%202011.pdf | Legal Metrology consolidated Rules (found, not read) | S |
+
+## Formulation brief research ledger (2026-12-09)
+| URL | What it gave | Opened (O) / snippet (S) |
+|---|---|---|
+| https://faolex.fao.org/docs/pdf/IND168163.pdf | FSS HS/Nutraceutical/FSDU Regs 2016, consolidated Version-I 29.09.2021: reg 3(4), 3(5), 3(11), 6, 7; Schedule I (forms, Table C overages); Schedules VA and VE additives | O (text extracted locally) |
+| https://www.nin.res.in/rdabook/brief_note.pdf | ICMR-NIN 2020 brief note: RDA/EAR for vitamin C, B12, zinc, magnesium, calcium (adult men/women) | O |
+| https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf | College-hosted copy of the NIN short report: phosphorus 1,000 mg, sodium 2,000 mg, potassium 3,500 mg, chromium 50 ug, TUL table (zinc 40, vitamin C 2,000, Ca 2,500, Mg 350) | O (secondary host, M-H) |
+| https://www.fssai.gov.in/upload/uploadfiles/files/Compendium_Food_Additives_Regulations_26_03_2021.pdf | Food Additives Regs compendium Version-XIV: category 14.1.4 names electrolyte drinks; steviol glycosides 200 mg/kg, note 26 steviol equivalents; 14.1.4.3 concentrates | O (text extracted locally) |
+| https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf | Health supplements and nutraceuticals: Central licence, no turnover threshold, Rs 7,500; Relabeller definition | O |
+| https://www.freyrsolutions.com/blog/fssai-revises-nutraceutical-regulations.md | Secondary summary of the 2021 amendment (1 RDA ceiling, new Schedule I forms); status not stated | O, secondary, L |
+| https://m.indiamart.com/impcat/rebaudioside-a.html (and search listings) | Reb A 97 to 99% listed Rs 2,000 to 7,200 per kg, many "get latest price" | S |
+| https://www.fssai.gov.in/upload/media/FSSAI_News_Supplement_FNB_18_09_2018.pdf | Trade-press note that FSSAI circulated the ICMR TUL study; no table | O (low value) |
+| Searches (FSSAI 2026 amendments, 2026 order dt 06.05.2026, labelling first amendment 24.03.2026) | Existence only; texts not opened | S |
+Not opened: 2016 Regulations amendments after 2021; Labelling and Display Regs 2020/2026 text; full ICMR-NIN book; any supplier price list other than stevia snippets.
