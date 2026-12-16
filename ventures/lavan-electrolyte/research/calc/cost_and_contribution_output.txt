@@ -1,0 +1,97 @@
+== 1. Bulk-price arithmetic for ingredients per sachet (ASSUMED 4.0 g formula, bulk listings) ==
+  NaCl 0.7 g @ Rs 10/kg                                                                 Rs  0.007
+  Na citrate 0.8 g @ Rs 90/kg                                                           Rs  0.072
+  KCl 0.38 g @ Rs 60/kg                                                                 Rs  0.023
+  Mg citrate 0.31 g @ Rs 500/kg                                                         Rs  0.155
+  Citric acid 0.6 g @ Rs 90/kg                                                          Rs  0.054
+  Natural flavour 0.15 g @ Rs 3,000/kg (ASSUMPTION; flavour house price not found)      Rs  0.450
+  Stevia 0.02 g @ Rs 2,500/kg                                                           Rs  0.050
+  Dextrose 1.0 g @ Rs 60/kg                                                             Rs  0.060
+  Bulk-arithmetic total per sachet: Rs 0.87 (small-lot cases below use Rs 1.5 / 3 / 6 to allow lot-size premiums and wastage)
+
+== 2. Landed cost per 20-sachet pack ==
+  low   ingredients 1.5, film 0.8, conversion 1.0 per sachet; carton 6.0, other 2.0 per pack -> Rs   74.0 per pack = Rs  3.70 per sachet
+  base  ingredients 3.0, film 1.2, conversion 2.0 per sachet; carton 10.0, other 4.0 per pack -> Rs  138.0 per pack = Rs  6.90 per sachet
+  high  ingredients 6.0, film 2.0, conversion 3.5 per sachet; carton 15.0, other 6.0 per pack -> Rs  251.0 per pack = Rs 12.55 per sachet
+  Finance placeholder: Rs 180 landed per pack (unit-economics.md section 1)
+
+== 3. Contribution per order (P1, before ad spend) by price and GST scenario ==
+  Prepaid only. Shipping+packing+gateway+returns per order as assumed above. Price is tax-inclusive.
+
+  GST scenario: 5% (HSN 2106, powder mix; Notif 9/2025 Sch I as amended)
+   price |      low     base     high | base margin % of price | base max CAC / GO bar
+     399 |      232      132      -28 |     33.0%             |     214 /    150
+     449 |      277      175       13 |     39.0%             |     285 /    199
+     499 |      321      219       55 |     43.8%             |     355 /    249
+     549 |      366      262       96 |     47.7%             |     426 /    298
+     599 |      411      305      137 |     51.0%             |     496 /    347
+     649 |      456      349      179 |     53.8%             |     567 /    397
+     699 |      501      392      220 |     56.1%             |     637 /    446
+     799 |      591      479      303 |     60.0%             |     779 /    545
+
+  GST scenario: 18% (if reclassified)
+   price |      low     base     high | base margin % of price | base max CAC / GO bar
+     399 |      190       90      -70 |     22.5%             |     146 /    102
+     449 |      229      128      -34 |     28.5%             |     208 /    146
+     499 |      269      166        2 |     33.3%             |     270 /    189
+     549 |      309      204       38 |     37.2%             |     332 /    232
+     599 |      349      243       75 |     40.5%             |     394 /    276
+     649 |      388      281      111 |     43.3%             |     456 /    319
+     699 |      428      319      147 |     45.6%             |     518 /    363
+     799 |      507      395      219 |     49.5%             |     642 /    450
+
+  GST scenario: 40% (if treated as Ch.22 beverage)
+   price |      low     base     high | base margin % of price | base max CAC / GO bar
+     399 |      137       37     -123 |      9.2%             |      60 /     42
+     449 |      170       68      -94 |     15.2%             |     111 /     78
+     499 |      203      100      -64 |     20.0%             |     162 /    113
+     549 |      236      131      -35 |     23.9%             |     213 /    149
+     599 |      269      163       -5 |     27.2%             |     265 /    185
+     649 |      302      194       24 |     29.9%             |     316 /    221
+     699 |      335      226       54 |     32.3%             |     367 /    257
+     799 |      401      289      113 |     36.2%             |     469 /    329
+
+== 4. Max CAC and GO bar at Rs 599, 5% GST, by cost case ==
+  low   P1 Rs    411 (68.7% of price)  max CAC Rs    668  GO bar Rs    468
+  base  P1 Rs    305 (51.0% of price)  max CAC Rs    496  GO bar Rs    347
+  high  P1 Rs    137 (22.9% of price)  max CAC Rs    223  GO bar Rs    156
+
+  Same at 18% GST (finance-model basis):
+  low   P1 Rs    349 (58.2% of price)  max CAC Rs    566  GO bar Rs    396
+  base  P1 Rs    243 (40.5% of price)  max CAC Rs    394  GO bar Rs    276
+  high  P1 Rs     75 (12.5% of price)  max CAC Rs    121  GO bar Rs     85
+
+== 5. Competitor price per serving anchor (tax-incl., from REPORT section 5) ==
+  Wellversed OSMO 30 sachets             Rs  12.97 per serving
+  Supply6 18 sachets (Flipkart)          Rs  25.89 per serving
+  Fast&Up Reload sticks 15               Rs  29.93 per serving
+  Unived Daily Hydration 20 sachets      Rs  30.00 per serving
+  UP&RUN 15 sachets                      Rs  39.93 per serving
+  Hydrasalt 15 sachets                   Rs  42.60 per serving
+  Electral 4.4 g sachet (1mg)            Rs   4.68 per serving
+  Lavan at Rs 599 / 20                   Rs  29.95 per serving
+
+== 6. First-inventory outlay vs kill criterion 2 (inventory + licences < 35% of Rs 8.5 lakh = Rs 2.98 lakh before demand is proven) ==
+    500 packs: low Rs  0.62 lakh ( 7.3% of budget)   base Rs  1.14 lakh (13.4% of budget)   high Rs  2.06 lakh (24.2% of budget)   
+   1000 packs: low Rs  0.99 lakh (11.6% of budget)   base Rs  1.83 lakh (21.5% of budget)   high Rs  3.31 lakh (38.9% of budget)   
+   2000 packs: low Rs  1.73 lakh (20.4% of budget)   base Rs  3.21 lakh (37.8% of budget)   high Rs  5.82 lakh (68.5% of budget)   
+   3000 packs: low Rs  2.47 lakh (29.1% of budget)   base Rs  4.59 lakh (54.0% of budget)   high Rs  8.33 lakh (98.0% of budget)   
+  MOQ per flavour at a co-packer is UNKNOWN (no public quote). Rs 1,000 packs = 20,000 sachets; a smoke test should buy no inventory until paid pre-orders clear.
+
+== 7. What a bulk-powder MOQ would mean (Merit Healthcare IndiaMART listing, 2026-11-29: C-Jal electrolyte powder, MOQ 300-500 kg, Rs 120/kg, ex-tax; generic energy powder, NOT our formula) ==
+  MOQ 300 kg at 4.0 g fill = 75,000 sachets = 3,750 packs; at base landed Rs 138/pack = Rs   5.2 lakh =   61% of the Rs 8.5 lakh budget
+  MOQ 300 kg at 6.0 g fill = 50,000 sachets = 2,500 packs; at base landed Rs 138/pack = Rs   3.5 lakh =   41% of the Rs 8.5 lakh budget
+  MOQ 500 kg at 4.0 g fill = 125,000 sachets = 6,250 packs; at base landed Rs 138/pack = Rs   8.6 lakh =  101% of the Rs 8.5 lakh budget
+  MOQ 500 kg at 6.0 g fill = 83,333 sachets = 4,167 packs; at base landed Rs 138/pack = Rs   5.7 lakh =   68% of the Rs 8.5 lakh budget
+  A bulk MOQ of that size fails kill criterion 2 (35% of budget) by itself; the plan must find a co-packer or pre-mix supplier with a pack-level MOQ of about 1,000 packs (20,000 sachets) or accept a smaller first flavour run.
+
+== 8. Variants (5% GST, prepaid, base shipping etc. as above; 30-sachet carton +Rs 3) ==
+  20 sachets at Rs 259 (Rs  12.9 a serving): P1 low   106 base    10 high  -144; base max CAC Rs    16, GO bar Rs    11
+  20 sachets at Rs 299 (Rs  14.9 a serving): P1 low   142 base    45 high  -111; base max CAC Rs    73, GO bar Rs    51
+  20 sachets at Rs 349 (Rs  17.4 a serving): P1 low   187 base    88 high   -70; base max CAC Rs   143, GO bar Rs   100
+  30 sachets at Rs 449 (Rs  15.0 a serving): P1 low   241 base   110 high  -105; base max CAC Rs   179, GO bar Rs   125
+  30 sachets at Rs 499 (Rs  16.6 a serving): P1 low   285 base   154 high   -63; base max CAC Rs   249, GO bar Rs   175
+  30 sachets at Rs 599 (Rs  20.0 a serving): P1 low   375 base   240 high    19; base max CAC Rs   391, GO bar Rs   273
+  20 sachets at Rs 599 (Rs  29.9 a serving): P1 low   411 base   305 high   137; base max CAC Rs   496, GO bar Rs   347
+
+== 9. Break-even landed cost for the 35% margin line at Rs 599, 5% GST, base order costs: Rs 234 per 20-pack = Rs 11.7 a sachet ==

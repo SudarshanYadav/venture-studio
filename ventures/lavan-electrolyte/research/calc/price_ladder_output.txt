@@ -1,0 +1,28 @@
+== Price per serving ladder (low to high), tax-inclusive ==
+ Rs/serv | pack price |    MRP | disc% |   n | product | format | sugar/sweetener | tag
+     4.7 |          5 |      - |     - |   1 | Electral 4.4 g sachet (1mg) | sachet, ORS-type | drug-licensed ORS-type | O
+     9.1 |        163 |    215 |    24 |  18 | Glucon-D Tangy Orange 450 g (Flipkart) | powder tub, sugar | about 91 g sugar per 100 g | O
+     9.5 |        429 |    599 |    28 |  45 | Wellversed OSMO jar 270 g (Flipkart) | powder jar | zero sugar; sucralose + Ace-K | O
+     9.9 |        199 |    249 |    20 |  20 | MuscleBlaze Hydr8 tablets x 20 (Flipkart) | effervescent tablet | n/a (not read) | O
+    10.2 |        204 |   1099 |    81 |  20 | Diet Gear tablets x 20 (Flipkart) | effervescent tablet | zero sugar claim | O
+    12.8 |        384 |    700 |    45 |  30 | PII Electrolyte x 30 sachets (Flipkart) | sachet | label not read (image) | O
+    12.9 |        259 |    265 |     2 |  20 | Fast&Up Reload tablets x 20 (Flipkart) | effervescent tablet | low sugar (about 1.2 g) | O
+    13.0 |        389 |    599 |    35 |  30 | Wellversed OSMO 30 sachets (brand site) | sachet | zero sugar; sucralose + Ace-K | O
+    15.5 |        620 |   1200 |    48 |  40 | Cipla Prolyte ORS 21 g x 40 (Flipkart) | sachet, ORS | glucose-based ORS | O
+    18.9 |        340 |   1199 |    72 |  18 | sainebio Nano 18 x 16 g (Flipkart) | sachet | contains sugar (reviewer) | O
+    25.3 |        759 |    898 |    15 |  30 | What's Up Wellness 2 x 15 (Flipkart) | sachet | zero added sugar | O
+    25.9 |        466 |    540 |    14 |  18 | Supply6 Salts x 18 (Flipkart) | sachet | added sugar 0 g | O
+    28.6 |        458 |    549 |    17 |  16 | Nutriburst Advanced 16 x 5 g (Flipkart) | sachet | not read | O
+    29.9 |        449 |    499 |    10 |  15 | Fast&Up Reload Zero sticks x 15 (brand) | stick pack | zero sugar; sucralose | O
+    29.9 |        599 |      - |     - |  20 | LAVAN (proposed) 20 sachets at Rs 599 | sachet | to be decided | -
+    30.0 |        600 |    600 |     0 |  20 | Unived Daily Hydration x 20 (brand) | sachet | dextrose 22 g per sachet | O
+    31.4 |        314 |    499 |    37 |  10 | Dr. Morepen Hydrolyte x 10 (Flipkart) | sachet | not read | O
+    39.8 |        199 |      - |     - |   5 | Gatorade Sports Powder 5 x 25 g (BigBasket) | sachet, sugar | sugar-based | S
+    39.9 |        599 |    599 |     0 |  15 | UP&RUN Advance x 15 (brand) | sachet | zero sugar; stevia | O
+    42.6 |        639 |    799 |    20 |  15 | Wellbeing Hydrasalt x 15 (brand) | sachet | zero sugar; stevia | O
+
+Sugar-free or low-sugar sachet/tablet/stick products in the ladder: n=9; Rs/serving min 9.5, median 25.3, max 42.6
+Premium zero-sugar sachets with natural sweetener (stevia): UP&RUN Rs 39.9, Hydrasalt Rs 42.6 -> Lavan at Rs 29.95 is 25-30% below them and 2.3x Wellversed (Rs 13).
+
+Flipkart discount depth (selling price vs MRP shown) over 179 electrolyte-type listings: median 21%, p25 13%, p75 37%
+Implication: MRPs are inflated; a Rs 599 'MRP' with a sale price below it is the market norm. Prices shown to customers must be tax-inclusive and not exceed MRP (Legal Metrology).

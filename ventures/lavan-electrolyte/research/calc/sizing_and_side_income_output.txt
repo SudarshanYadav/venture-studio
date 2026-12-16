@@ -1,0 +1,39 @@
+== 1. TAM / SAM / SOM, India ==
+A. TAM (third-party, 'electrolyte hydration drinks', all formats incl. RTD, 2025): USD 63.2-91.3M = Rs 537-776 crore  [Deep Market Insights; Low]
+   SAM-A = TAM x 15%-40% (ASSUMPTION: powder/tablet/stick, low or zero sugar, online) = Rs 81-310 crore
+B. Pool = gym members 12.3M [Deloitte-HFA, O] + race participants 2.5M x 50% non-overlap [Procam via ThePrint, S] = 13.6M
+   SAM-B = pool x 5%-15% buyers x 1.5-3.0 packs/yr x Rs 599 = Rs 61-365 crore (excludes outdoor workers, hot-weather daily users, kids: not sized, no data)
+   Geometric mid-points: SAM-A Rs 158 crore, SAM-B Rs 149 crore -> ratio 1.06x (within 3x: PASS). Ranges overlap at Rs 81-310 crore.
+   Swing factor: the share of gym/runner pool that pays Rs 25-45 per serving (5-15%) and the share of the TAM that is zero/low-sugar powder (15-40%). Both unsourced.
+C. Competitor-led check: Fullife (Fast&Up parent) FY24 revenue Rs 188 crore, ALL products incl. protein and supplements [Entrackr 2025-03-13, O]; Wellbeing Nutrition FY25 about Rs 170 crore claimed, ALL products [Entrackr, O].
+   If electrolyte lines were 15-40% of Fast&Up's Rs 188 crore = Rs 28-75 crore (ASSUMPTION), one leader alone is 10-35% of the narrow SAM above -> SAM of Rs ~80-310 crore is plausible. Low confidence.
+
+== 2. SOM sized against the founder's goal ==
+Goal: about Rs 50,000/month net profit by month 12 (provisional, unconfirmed). Budget Rs 8.5 lakh total ($10k at Rs 85); kill criterion 2: first inventory + licences < 35% of budget (Rs 2.98 lakh) before demand is proven.
+  cost case low : P1 = Rs   411; orders needed per month for Rs 50k net after Rs 8,000 fixed and ZERO ad spend =   141 ( 0.8 lakh GMV/month)
+  cost case base: P1 = Rs   305; orders needed per month for Rs 50k net after Rs 8,000 fixed and ZERO ad spend =   190 ( 1.1 lakh GMV/month)
+  cost case high: P1 = Rs   137; orders needed per month for Rs 50k net after Rs 8,000 fixed and ZERO ad spend =   422 ( 2.5 lakh GMV/month)
+
+Scenarios (ASSUMPTIONS; P1 at Rs 599, 5% GST, base cost case Rs 305); month-12 net per month, 12-month cumulative net, ad spend, customers acquired, month-12 orders:
+  scenario                                                     M12 net    12m cum  ad spend  custs M12 orders 12m orders 12m GMV lakh
+  Paid only, CPO 1200, reorder 10%/mo, Rs 30k/mo flat          -25,784   -325,442   360,000    300         40        428          2.6
+  Paid only, CPO 800, reorder 15%/mo, Rs 30k/mo flat           -16,240   -230,959   360,000    450         71        737          4.4
+  Paid + 30% organic, CPO 800, reorder 20%/mo, Rs 40k flat      -4,328   -135,308   480,000    780        143       1443          8.6
+  Paid + 50% organic, CPO 500, reorder 25%/mo, Rs 40k flat      43,620    331,037   480,000   1440        300       2970         17.8
+  Paid + 50% organic, CPO 500, reorder 25%/mo, Rs 40k +10%/mo    96,284    534,923   855,371   2566        715       4867         29.2
+  Best case: CPO 400, reorder 35%/mo, 80% organic, Rs 40k +10%/mo   273,797  1,699,632   855,371   3849       1296       8680         52.0
+
+== 3. Required customers, steady state, for Rs 50k net/month at base P1 with ads switched off ==
+  reorder 10%/month: need about 1,899 active customers (acquired in the last 6 months); at CPO Rs 800 acquiring them costs Rs 15.2 lakh; at CPO Rs 500 Rs 9.5 lakh (total budget Rs 8.5 lakh)
+  reorder 15%/month: need about 1,266 active customers (acquired in the last 6 months); at CPO Rs 800 acquiring them costs Rs 10.1 lakh; at CPO Rs 500 Rs 6.3 lakh (total budget Rs 8.5 lakh)
+  reorder 25%/month: need about 760 active customers (acquired in the last 6 months); at CPO Rs 800 acquiring them costs Rs 6.1 lakh; at CPO Rs 500 Rs 3.8 lakh (total budget Rs 8.5 lakh)
+  reorder 35%/month: need about 543 active customers (acquired in the last 6 months); at CPO Rs 800 acquiring them costs Rs 4.3 lakh; at CPO Rs 500 Rs 2.7 lakh (total budget Rs 8.5 lakh)
+
+== 4. CPO vs max CAC, Meta paid (CPC from research/countries/india.md: Rs 8-25; CVR for a Rs 599 cold-traffic pre-order is an ASSUMPTION) ==
+  Base case max CAC Rs 496, GO bar Rs 347 (finance convention: P1 + 25% of 2.5 repeats; GO = 70%).
+    CPC  CVR 1.0%  CVR 1.5%  CVR 2.5%  CVR 4.0%
+      8       800       533       320       200
+     12     1,200       800       480       300
+     18     1,800     1,200       720       450
+     25     2,500     1,667     1,000       625
+  Cells at or below the GO bar (Rs 347): CPC 8 at CVR 2.5% or 4%, and CPC 12 at CVR 4%. Inside max CAC (Rs 496) but above the GO bar: CPC 12 at 2.5% (480), CPC 18 at 4% (450). At the central cell (CPC Rs 12-18, CVR 1.5%) CPO is Rs 800-1,200, 1.6-2.4x max CAC.

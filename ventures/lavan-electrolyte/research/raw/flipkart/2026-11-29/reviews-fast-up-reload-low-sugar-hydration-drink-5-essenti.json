@@ -1,0 +1,612 @@
+[
+ {
+  "rating": 1,
+  "title": "Horrible",
+  "text": "Very bad taste",
+  "city": "Kamrup Metropolitan",
+  "state": "Assam",
+  "created": "4 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 1,
+  "title": "Utterly Disappointed",
+  "text": "Very bad",
+  "city": "Howrah",
+  "state": "West Bengal",
+  "created": "10 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 1,
+  "title": "Very poor",
+  "text": "Product is not bett",
+  "city": "Visakhapatnam",
+  "state": "Andhra Pradesh",
+  "created": "Nov, 2024",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 1,
+  "title": "Very poor",
+  "text": "The taste is so bed \ud83e\udd22",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "created": "Jul, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 1,
+  "title": "Not recommended at all",
+  "text": "Poor quality and poor taste.\nNot recommended",
+  "city": "Delhi Division",
+  "state": "Delhi",
+  "created": "May, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 1,
+  "title": "Horrible",
+  "text": "Not effective for me i don't know about yours",
+  "city": "Bargarh District",
+  "state": "Odisha",
+  "created": "Sep, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 1,
+  "title": "Very poor",
+  "text": "cherry flavor is not good",
+  "city": "Thane",
+  "state": "Maharashtra",
+  "created": "Aug, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 1,
+  "title": "Hated it!",
+  "text": "It's very bad product",
+  "city": "Ultratech Cement Plant Rawan",
+  "state": "Chhattisgarh",
+  "created": "Jul, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 2,
+  "title": "Bad quality",
+  "text": "Don't show any effect on body main work it plays it that you doesn't need water again and again during workout \nDoesn't play any role in recovery",
+  "city": "Adampur",
+  "state": "Haryana",
+  "created": "Aug, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 3,
+  "title": "Decent product",
+  "text": "Taste is so different\nIt work very shlow in your body \nThis product is not for high lavel training",
+  "city": "Ranchi",
+  "state": "Jharkhand",
+  "created": "Aug, 2021",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ },
+ {
+  "rating": 3,
+  "title": "Does the job",
+  "text": "\ud83e\udd22bad taste",
+  "city": "Talcher",
+  "state": "Odisha",
+  "created": "Nov, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 3,
+  "title": "Decent product",
+  "text": "lime is good but berry is yuckkk",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "created": "6 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 3,
+  "title": "Decent product",
+  "text": "Okk",
+  "city": "Dhubri District",
+  "state": "Assam",
+  "created": "Nov, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 3,
+  "title": "Fair",
+  "text": "Barry Flovar Is not good.. pitch flover very very good...",
+  "city": "Dwarka",
+  "state": "Gujarat",
+  "created": "Oct, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Nice product",
+  "text": "Very good",
+  "city": "Wani",
+  "state": "Maharashtra",
+  "created": "Jul, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Good quality product",
+  "text": "Good",
+  "city": "Soro",
+  "state": "Odisha",
+  "created": "Feb, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Good choice",
+  "text": "Product Is Nice,But Test Is Not Good",
+  "city": "Chopda",
+  "state": "Maharashtra",
+  "created": "Jun, 2024",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Value-for-money",
+  "text": "Good product filing enarget",
+  "city": "Dera Bassi",
+  "state": "Punjab",
+  "created": "Nov, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Good quality product",
+  "text": "Good product",
+  "city": "Dhemaji District",
+  "state": "Assam",
+  "created": "Jan, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Really Nice",
+  "text": "Good one \ud83e\udd70",
+  "city": "Tholur",
+  "state": "Kerala",
+  "created": "Nov, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Good quality product",
+  "text": "Nice",
+  "city": "Lakhimpur District",
+  "state": "Assam",
+  "created": "Nov, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Good quality product",
+  "text": "Nice product \ud83d\udc4d",
+  "city": "Nasiyanur",
+  "state": "Tamil Nadu",
+  "created": "Nov, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Wonderful",
+  "text": "Nice",
+  "city": "Maunath Bhanjan",
+  "state": "Uttar Pradesh",
+  "created": "Oct, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Good quality product",
+  "text": "Average product",
+  "city": "Silchar",
+  "state": "Assam",
+  "created": "Aug, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Wonderful",
+  "text": "It's good, it's sweet in taste but not perfect, i may order different flavour next time",
+  "city": "Arrah",
+  "state": "Bihar",
+  "created": "Jun, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Must buy!",
+  "text": "Very nice Thanks Flipkart",
+  "city": "Chhutmalpur",
+  "state": "Uttar Pradesh",
+  "created": "Jun, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Perfect product!",
+  "text": "It's working",
+  "city": "Kollam District",
+  "state": "Kerala",
+  "created": "Jul, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Classy product",
+  "text": "Very good product.....",
+  "city": "Barjora",
+  "state": "West Bengal",
+  "created": "Oct, 2020",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Classy product",
+  "text": "Fine",
+  "city": "Pilibhit District",
+  "state": "Uttar Pradesh",
+  "created": "6 months ago",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Fabulous!",
+  "text": "Good",
+  "city": "Rangpo",
+  "state": "Sikkim",
+  "created": "Oct, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Mind-blowing purchase",
+  "text": "Thanks Flipkart \ud83c\udfcf\ud83e\udd70",
+  "city": "Patiala Division",
+  "state": "Punjab",
+  "created": "Oct, 2025",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Just wow!",
+  "text": "Very useful workout",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "created": "Nov, 2024",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Perfect product!",
+  "text": "Best for instant energy",
+  "city": "Budaun",
+  "state": "Uttar Pradesh",
+  "created": "Apr, 2024",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Super!",
+  "text": "Great value",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "created": "Dec, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Worth every penny",
+  "text": "Good product",
+  "city": "Mira Bhayandar",
+  "state": "Maharashtra",
+  "created": "Nov, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Brilliant",
+  "text": "Super",
+  "city": "Modinagar",
+  "state": "Uttar Pradesh",
+  "created": "Jul, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Just wow!",
+  "text": "Good",
+  "city": "Matheran",
+  "state": "Maharashtra",
+  "created": "Mar, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Wonderful",
+  "text": "Very good product",
+  "city": "Jalandhar",
+  "state": "Punjab",
+  "created": "Feb, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Just wow!",
+  "text": "Good \ud83d\udc4d",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "created": "Jan, 2023",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Mind-blowing purchase",
+  "text": "Verry good",
+  "city": "Hugli District",
+  "state": "West Bengal",
+  "created": "Dec, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Mind-blowing purchase",
+  "text": "Very good electrolytes",
+  "city": "Warangal Urban District",
+  "state": "Telangana",
+  "created": "Dec, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Great product",
+  "text": "Amazing",
+  "city": "Deoghar",
+  "state": "Jharkhand",
+  "created": "Nov, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Highly recommended",
+  "text": "Nyc product",
+  "city": "Rangia",
+  "state": "Assam",
+  "created": "Oct, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Super!",
+  "text": "It is very effective, it help to recover, good for track session in summer, rain etc......,VERY GOOD PRODUCT. \ud83d\udc4d\ud83d\udc4d",
+  "city": "Belgaum",
+  "state": "Karnataka",
+  "created": "Oct, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Fabulous!",
+  "text": "Value for money",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "created": "Oct, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Worth every penny",
+  "text": "Good \ud83d\udc4d",
+  "city": null,
+  "state": null,
+  "created": "Sep, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Classy product",
+  "text": "Very nice product \ud83d\udc4d\ud83d\udc4d",
+  "city": "Anupshahr",
+  "state": "Uttar Pradesh",
+  "created": "Sep, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Excellent",
+  "text": "Very nice",
+  "city": "Faridabad",
+  "state": "Haryana",
+  "created": "Sep, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Brilliant",
+  "text": "Good product \ud83d\udc4d",
+  "city": "Bhagalpur",
+  "state": "Bihar",
+  "created": "Aug, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Terrific purchase",
+  "text": "Super Product",
+  "city": "Rourkela",
+  "state": "Odisha",
+  "created": "Aug, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Awesome",
+  "text": "Nice",
+  "city": "Mahrajganj District",
+  "state": "Uttar Pradesh",
+  "created": "Aug, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Wonderful",
+  "text": "Good",
+  "city": "Thiruvananthapuram",
+  "state": "Kerala",
+  "created": "Aug, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Classy product",
+  "text": "Very good energy drink",
+  "city": "Gurugram",
+  "state": "Haryana",
+  "created": "Jul, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Brilliant",
+  "text": "Very use full this product",
+  "city": "Bhusawal",
+  "state": "Maharashtra",
+  "created": "Jul, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Mind-blowing purchase",
+  "text": "Best product",
+  "city": "Gua",
+  "state": "Jharkhand",
+  "created": "Jun, 2022",
+  "sort": "MOST_RECENT",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Fabulous!",
+  "text": "Good product",
+  "city": "Ranchi",
+  "state": "Jharkhand",
+  "created": "Jun, 2019",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Wonderful",
+  "text": "Very good paisa vasool best prodact",
+  "city": "Dinanagar",
+  "state": "Punjab",
+  "created": "Jun, 2020",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ },
+ {
+  "rating": 3,
+  "title": "Good",
+  "text": "Okay",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "created": "Mar, 2021",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ },
+ {
+  "rating": 3,
+  "title": "Does the job",
+  "text": "not bad",
+  "city": "Neyyattinkara",
+  "state": "Kerala",
+  "created": "Nov, 2019",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Excellent",
+  "text": "super power...full day energy pack",
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "created": "Jan, 2020",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Classy product",
+  "text": "Very useful it works like Body fuel",
+  "city": "Razole",
+  "state": "Andhra Pradesh",
+  "created": "Sep, 2019",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ }
+]

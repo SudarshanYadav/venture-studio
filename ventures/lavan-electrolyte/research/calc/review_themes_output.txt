@@ -1,0 +1,181 @@
+Listings with reviews: 32 | unique reviews: 1427
+By family: {'Diet Gear': 154, 'Glucon-D': 564, 'PII': 28, 'Wellversed OSMO': 155, 'MuscleBlaze': 64, 'XLR8': 129, 'Dr. Morepen': 41, 'Electral': 8, 'Tang': 70, 'sainebio': 41, 'Wild Buck': 100, 'Fast&Up Reload': 62, 'Supply6': 11}
+Rating mix in sample: {1: 216, 2: 73, 3: 113, 4: 187, 5: 838}
+
+ALL unique reviews: n=1427
+  Taste liked (good/nice/tasty/refreshing)                                233   16.3%
+  Taste complaint (bad/salty/bitter/artificial/chemical/sweet)             61    4.3%
+  Sugar / low-sugar / sugar-free mentioned                                 79    5.5%
+  Artificial sweetener / chemical concern                                  10    0.7%
+  Price / value / expensive / costly                                      155   10.9%
+  Stomach / digestion / acidity / nausea / loose motion                    17    1.2%
+  Mixing / dissolving / clumps / fizz / effervescent                       50    3.5%
+  Pack/sachet size / quantity / empty / short                              21    1.5%
+  Availability / delivery / late / out of stock / counterfeit/expiry       27    1.9%
+  Works: energy / hydration / cramps / fatigue / summer / heat            256   17.9%
+  Kids / family / elders / illness use                                     15    1.1%
+  Repeat / reorder / regular use                                           39    2.7%
+
+1-2 star reviews: n=289
+  Taste liked (good/nice/tasty/refreshing)                                 24    8.3%
+  Taste complaint (bad/salty/bitter/artificial/chemical/sweet)             50   17.3%
+  Sugar / low-sugar / sugar-free mentioned                                 17    5.9%
+  Artificial sweetener / chemical concern                                   1    0.3%
+  Price / value / expensive / costly                                       43   14.9%
+  Stomach / digestion / acidity / nausea / loose motion                     6    2.1%
+  Mixing / dissolving / clumps / fizz / effervescent                        2    0.7%
+  Pack/sachet size / quantity / empty / short                               4    1.4%
+  Availability / delivery / late / out of stock / counterfeit/expiry        7    2.4%
+  Works: energy / hydration / cramps / fatigue / summer / heat              7    2.4%
+  Kids / family / elders / illness use                                      4    1.4%
+  Repeat / reorder / regular use                                           10    3.5%
+
+4-5 star reviews: n=1025
+  Taste liked (good/nice/tasty/refreshing)                                193   18.8%
+  Taste complaint (bad/salty/bitter/artificial/chemical/sweet)              5    0.5%
+  Sugar / low-sugar / sugar-free mentioned                                 52    5.1%
+  Artificial sweetener / chemical concern                                   8    0.8%
+  Price / value / expensive / costly                                      109   10.6%
+  Stomach / digestion / acidity / nausea / loose motion                    11    1.1%
+  Mixing / dissolving / clumps / fizz / effervescent                       47    4.6%
+  Pack/sachet size / quantity / empty / short                              17    1.7%
+  Availability / delivery / late / out of stock / counterfeit/expiry       19    1.9%
+  Works: energy / hydration / cramps / fatigue / summer / heat            242   23.6%
+  Kids / family / elders / illness use                                     11    1.1%
+  Repeat / reorder / regular use                                           28    2.7%
+
+Family: Glucon-D: n=564
+  Taste liked (good/nice/tasty/refreshing)                                 55    9.8%
+  Taste complaint (bad/salty/bitter/artificial/chemical/sweet)             29    5.1%
+  Sugar / low-sugar / sugar-free mentioned                                 18    3.2%
+  Artificial sweetener / chemical concern                                   2    0.4%
+  Price / value / expensive / costly                                       64   11.3%
+  Stomach / digestion / acidity / nausea / loose motion                     2    0.4%
+  Mixing / dissolving / clumps / fizz / effervescent                        2    0.4%
+  Pack/sachet size / quantity / empty / short                               7    1.2%
+  Availability / delivery / late / out of stock / counterfeit/expiry       17    3.0%
+  Works: energy / hydration / cramps / fatigue / summer / heat             28    5.0%
+  Kids / family / elders / illness use                                     10    1.8%
+  Repeat / reorder / regular use                                            8    1.4%
+
+Family: Fast&Up Reload: n=62
+  Taste liked (good/nice/tasty/refreshing)                                  4    6.5%
+  Taste complaint (bad/salty/bitter/artificial/chemical/sweet)              3    4.8%
+  Sugar / low-sugar / sugar-free mentioned                                  1    1.6%
+  Artificial sweetener / chemical concern                                   0    0.0%
+  Price / value / expensive / costly                                        1    1.6%
+  Stomach / digestion / acidity / nausea / loose motion                     0    0.0%
+  Mixing / dissolving / clumps / fizz / effervescent                        1    1.6%
+  Pack/sachet size / quantity / empty / short                               0    0.0%
+  Availability / delivery / late / out of stock / counterfeit/expiry        1    1.6%
+  Works: energy / hydration / cramps / fatigue / summer / heat              9   14.5%
+  Kids / family / elders / illness use                                      1    1.6%
+  Repeat / reorder / regular use                                            1    1.6%
+
+Family: Wellversed OSMO: n=155
+  Taste liked (good/nice/tasty/refreshing)                                 45   29.0%
+  Taste complaint (bad/salty/bitter/artificial/chemical/sweet)              3    1.9%
+  Sugar / low-sugar / sugar-free mentioned                                  5    3.2%
+  Artificial sweetener / chemical concern                                   1    0.6%
+  Price / value / expensive / costly                                       17   11.0%
+  Stomach / digestion / acidity / nausea / loose motion                     5    3.2%
+  Mixing / dissolving / clumps / fizz / effervescent                       17   11.0%
+  Pack/sachet size / quantity / empty / short                               5    3.2%
+  Availability / delivery / late / out of stock / counterfeit/expiry        3    1.9%
+  Works: energy / hydration / cramps / fatigue / summer / heat             65   41.9%
+  Kids / family / elders / illness use                                      1    0.6%
+  Repeat / reorder / regular use                                            6    3.9%
+
+Family: XLR8: n=129
+  Taste liked (good/nice/tasty/refreshing)                                 12    9.3%
+  Taste complaint (bad/salty/bitter/artificial/chemical/sweet)              2    1.6%
+  Sugar / low-sugar / sugar-free mentioned                                  5    3.9%
+  Artificial sweetener / chemical concern                                   0    0.0%
+  Price / value / expensive / costly                                       10    7.8%
+  Stomach / digestion / acidity / nausea / loose motion                     1    0.8%
+  Mixing / dissolving / clumps / fizz / effervescent                        0    0.0%
+  Pack/sachet size / quantity / empty / short                               0    0.0%
+  Availability / delivery / late / out of stock / counterfeit/expiry        1    0.8%
+  Works: energy / hydration / cramps / fatigue / summer / heat             18   14.0%
+  Kids / family / elders / illness use                                      1    0.8%
+  Repeat / reorder / regular use                                            2    1.6%
+
+== Reviewer states (all reviews with a location) ==
+n with state: 1424
+  Uttar Pradesh           227  15.9%
+  West Bengal             171  12.0%
+  Bihar                   166  11.7%
+  Maharashtra              99   7.0%
+  Odisha                   96   6.7%
+  Delhi                    87   6.1%
+  Rajasthan                66   4.6%
+  Assam                    62   4.4%
+  Kerala                   52   3.7%
+  Haryana                  52   3.7%
+  Uttrakhand               38   2.7%
+  Tamil Nadu               37   2.6%
+  Jharkhand                37   2.6%
+  Punjab                   36   2.5%
+  Karnataka                35   2.5%
+
+== Reviewer cities (top 20) ==
+  New Delhi                75   5.3%
+  Kanpur                   24   1.7%
+  Kolkata                  23   1.6%
+  Patna                    19   1.3%
+  Bengaluru                16   1.1%
+  Lucknow                  14   1.0%
+  Thane                    13   0.9%
+  Varanasi                 12   0.8%
+  Jaipur                   11   0.8%
+  Sikar                    11   0.8%
+  Ghaziabad                11   0.8%
+  Dehradun                 10   0.7%
+  Howrah                    9   0.6%
+  Faridabad                 8   0.6%
+  Chennai                   8   0.6%
+  Prayagraj                 8   0.6%
+  Pune                      8   0.6%
+  Bhagalpur                 8   0.6%
+  Haridwar                  8   0.6%
+  Cuttack                   8   0.6%
+
+== Reviewer states, electrolyte-sachet/tablet brands only (excl. Glucon-D, Tang) ==
+n: 791
+  Uttar Pradesh           123  15.5%
+  Maharashtra              82  10.4%
+  Delhi                    65   8.2%
+  West Bengal              62   7.8%
+  Rajasthan                48   6.1%
+  Bihar                    44   5.6%
+  Odisha                   39   4.9%
+  Kerala                   37   4.7%
+  Assam                    37   4.7%
+  Haryana                  33   4.2%
+  Karnataka                30   3.8%
+  Uttrakhand               28   3.5%
+
+Metro cities share (Delhi/New Delhi, Mumbai, Bengaluru/Bangalore, Hyderabad, Chennai, Pune, Kolkata, Ahmedabad):
+  Delhi       122   8.6% of located reviews
+  Mumbai       20   1.4% of located reviews
+  Bengaluru    23   1.6% of located reviews
+  Hyderabad     7   0.5% of located reviews
+  Chennai       8   0.6% of located reviews
+  Pune         11   0.8% of located reviews
+  Kolkata      23   1.6% of located reviews
+  Ahmedabad     6   0.4% of located reviews
+
+== Metro clusters among reviewers of electrolyte-type brands only (excl. Glucon-D, Tang) ==
+n located: 791
+  Delhi NCR (Delhi, Noida, Gurugram, Ghaziabad, Faridabad)         90  11.4%
+  Mumbai MMR (Mumbai, Thane, Navi Mumbai, Kalyan, Vasai)           21   2.7%
+  Bengaluru                                                        21   2.7%
+  Hyderabad                                                         4   0.5%
+  Chennai                                                           5   0.6%
+  Pune                                                             10   1.3%
+  Kolkata                                                          13   1.6%
+  Ahmedabad                                                         5   0.6%
+  Jaipur                                                            9   1.1%
+  Lucknow                                                          10   1.3%
+  Patna                                                            10   1.3%
+  Eleven named clusters together: 198 = 25.0% of located electrolyte-brand reviewers

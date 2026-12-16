@@ -1,0 +1,32 @@
+[
+ {
+  "rating": 5,
+  "title": "Just wow!",
+  "text": "Thnku Flipkart",
+  "city": "Lower Siang District",
+  "state": "Arunachal Pradesh",
+  "created": "Jun, 2023",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ },
+ {
+  "rating": 5,
+  "title": "Mind-blowing purchase",
+  "text": "Good",
+  "city": "Kangra District",
+  "state": "Himachal Pradesh",
+  "created": "Feb, 2024",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ },
+ {
+  "rating": 4,
+  "title": "Good choice",
+  "text": "Good",
+  "city": "Dhenkanal District",
+  "state": "Odisha",
+  "created": "Jul, 2025",
+  "sort": "MOST_HELPFUL",
+  "certified": true
+ }
+]
