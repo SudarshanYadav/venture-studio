@@ -1,0 +1,115 @@
+== 1. Reference value implied by the printed NRV% (amount / %), no outside source needed ==
+Vitamin C       115 mg  printed    143%  -> implied reference      80.4 mg
+Vitamin B12     130 ug  printed   5200%  -> implied reference       2.5 ug
+Potassium       178 mg  printed    8.9%  -> implied reference    2000.0 mg
+Chloride        357 mg  printed     44%  -> implied reference     811.4 mg
+Calcium          46 mg  printed    5.8%  -> implied reference     793.1 mg
+Phosphorus       39 mg  printed    5.6%  -> implied reference     696.4 mg
+Magnesium        26 mg  printed    7.0%  -> implied reference     371.4 mg
+Zinc            2.7 mg  printed     27%  -> implied reference      10.0 mg
+Chromium         55 ug  printed    137%  -> implied reference      40.1 ug
+Sodium          231 mg  printed     11%  -> implied reference    2100.0 mg
+
+== Humantra panel (founder photo): % of ICMR-NIN 2020 value per stick (male / female) ==
+Vitamin C         115 ->    143.8% /    176.9%  <-- ABOVE 100%
+Vitamin B12       130 ->   5909.1% /   5909.1%  <-- ABOVE 100%
+Potassium         178 ->      5.1% /      5.1%
+Chloride          357 -> n/a (no ICMR value)
+Calcium            46 ->      4.6% /      4.6%
+Phosphorus         39 ->      3.9% /      3.9%
+Magnesium          26 ->      5.9% /      7.0%
+Zinc              2.7 ->     15.9% /     20.8%
+Chromium           55 ->    110.0% /    110.0%  <-- ABOVE 100%
+Sodium            231 ->     11.6% /     11.6%
+
+== HydraSalt (brand page, teardown 2026-12-06): % of ICMR-NIN 2020 value per stick (male / female) ==
+Sodium          304.8 ->     15.2% /     15.2%
+Chloride        462.6 -> n/a (no ICMR value)
+Potassium         200 ->      5.7% /      5.7%
+Magnesium         250 ->     56.8% /     67.6%
+Calcium           100 ->     10.0% /     10.0%
+Vitamin C          65 ->     81.2% /    100.0%
+Niacin             11 ->     61.1% /     78.6%
+Vitamin B6        1.9 ->     79.2% /    100.0%
+
+B12 multiple of ICMR RDA (Humantra 130 ug / 2.2 ug): 59.1x
+
+== 3a. Vitamin input vs the lowest ICMR RDA (cap = 1 RDA, reg 3(4)/6(2)(iii)) ==
+Vitamin C: label 54.0 -> input with overage 64.80 vs lowest RDA 65 -> input = 100% of RDA; label = 83%
+Vitamin B12: label 1.7 -> input with overage 2.12 vs lowest RDA 2.2 -> input = 97% of RDA; label = 77%
+
+== 3b. Ingredient fractions from formulae ==
+NaCl_Na   39.34%
+NaCl_Cl   60.66%
+TSC_Na    23.45%
+TKC_K     36.16%
+KCl_K     52.45%
+KCl_Cl    47.55%
+ZnGl_Zn   14.35%
+
+== 3c. Active ingredient mass per stick (mg) ==
+Sodium chloride                                         432.1
+Trisodium citrate dihydrate                             255.8
+Tripotassium citrate monohydrate                        304.2
+Potassium chloride                                      133.5
+Magnesium citrate (14% Mg assumed)                      214.3
+Zinc gluconate                                           18.8
+L-ascorbic acid (input incl. overage)                    64.8
+Cyanocobalamin 0.1% premix (input incl. overage)          2.1
+Steviol glycosides (assumed 10 mg, see 4)                10.0
+Sum of actives                                         1435.7
+Resulting chloride (reported, not a target): 326 mg
+Erythritol (carrier/bulk, GMP per Sch VE)              1500.0
+Acidulant, placeholder until flavour stage              400.0
+Flavour + fruit/veg powder placeholder                  500.0
+Anti-caking (silicon dioxide) placeholder                40.0
+ESTIMATED FILL WEIGHT (mg)                             3875.7   (Humantra reported 3,900 mg; HydraSalt 6,000 mg)
+
+== 3d. Lavan target % of ICMR value (male/female) ==
+Sodium          230 ->   11.5% /   11.5%
+Potassium       180 ->    5.1% /    5.1%
+Magnesium        30 ->    6.8% /    8.1%
+Zinc            2.7 ->   15.9% /   20.8%
+Vitamin C        54 ->   67.5% /   83.1%
+Vitamin B12     1.7 ->   77.3% /   77.3%
+Chloride 326 mg -> no ICMR value
+
+== 4. Steviol glycoside ceiling by reading of the rule ==
+Estimated stick = 3.88 g
+HS Sch VA 2,500 mg/kg, basis = powder as sold: 9.7 mg per stick
+HS Sch VA 2,500 mg/kg, basis = steviol equivalents (conversion ~0.33-0.40 steviol per glycoside, I): 24 to 29 mg glycosides
+Additives Regs 14.1.4 200 mg/kg steviol eq. (as consumed, 250 ml ~ 250 g): 50 mg steviol eq -> 125 to 152 mg glycosides
+Additives Regs 14.1.4 200 mg/kg steviol eq. (as consumed, 350 ml ~ 350 g): 70 mg steviol eq -> 175 to 212 mg glycosides
+Additives Regs 14.1.4 200 mg/kg steviol eq. (as consumed, 500 ml ~ 500 g): 100 mg steviol eq -> 250 to 303 mg glycosides
+10 mg glycosides x 200 sweetness = 2.0 g sucrose-eq; per 250 ml = 0.80 g/100 ml; per 400 ml = 0.50 g/100 ml (sweetness factor I,M)
+10 mg glycosides x 300 sweetness = 3.0 g sucrose-eq; per 250 ml = 1.20 g/100 ml; per 400 ml = 0.75 g/100 ml (sweetness factor I,M)
+30 mg glycosides x 200 sweetness = 6.0 g sucrose-eq; per 250 ml = 2.40 g/100 ml; per 400 ml = 1.50 g/100 ml (sweetness factor I,M)
+30 mg glycosides x 300 sweetness = 9.0 g sucrose-eq; per 250 ml = 3.60 g/100 ml; per 400 ml = 2.25 g/100 ml (sweetness factor I,M)
+60 mg glycosides x 200 sweetness = 12.0 g sucrose-eq; per 250 ml = 4.80 g/100 ml; per 400 ml = 3.00 g/100 ml (sweetness factor I,M)
+60 mg glycosides x 300 sweetness = 18.0 g sucrose-eq; per 250 ml = 7.20 g/100 ml; per 400 ml = 4.50 g/100 ml (sweetness factor I,M)
+Erythritol 1.5 g x 0.65 (I,M) = 0.98 g sucrose-eq
+
+== 5. Sodium and chloride concentration by serving volume (230 mg Na) ==
+250 ml: Na    920 mg/L =  40.0 mmol/L
+300 ml: Na    767 mg/L =  33.3 mmol/L
+350 ml: Na    657 mg/L =  28.6 mmol/L
+400 ml: Na    575 mg/L =  25.0 mmol/L
+500 ml: Na    460 mg/L =  20.0 mmol/L
+
+== 6. Ingredient-only cost per stick (INR), flavour/colour/film/carton/conversion EXCLUDED ==
+Sodium chloride                                         432.1 mg  INR  0.006 -  0.017
+Trisodium citrate dihydrate                             255.8 mg  INR  0.026 -  0.051
+Tripotassium citrate monohydrate                        304.2 mg  INR  0.091 -  0.183
+Potassium chloride                                      133.5 mg  INR  0.007 -  0.016
+Magnesium citrate (14% Mg assumed)                      214.3 mg  INR  0.086 -  0.193
+Zinc gluconate                                           18.8 mg  INR  0.023 -  0.047
+L-ascorbic acid (input incl. overage)                    64.8 mg  INR  0.029 -  0.052
+Cyanocobalamin 0.1% premix (input incl. overage)          2.1 mg  INR  0.011 -  0.032
+Steviol glycosides (assumed 10 mg, see 4)                10.0 mg  INR  0.020 -  0.072
+Erythritol (carrier/bulk, GMP per Sch VE)              1500.0 mg  INR  0.300 -  0.600
+Acidulant, placeholder until flavour stage              400.0 mg  INR  0.032 -  0.060
+Anti-caking (silicon dioxide) placeholder                40.0 mg  INR  0.006 -  0.012
+Option A ingredient subtotal                         INR 0.64 - 1.33
+Cost of the vitamin C + B12 + zinc add-on:  INR 0.06 - 0.13
+Option B ingredient subtotal:              INR 0.57 - 1.20
+Chromium (40 ug) via 0.1% premix = 40 mg premix; at INR 5,000-15,000/kg (I,L) = INR 0.20-0.60

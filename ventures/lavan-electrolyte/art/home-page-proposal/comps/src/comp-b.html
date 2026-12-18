@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comp B: Flavour Code (internal concept)</title><link rel="stylesheet" href="tokens.css">
+<style>
+.hero{position:relative;height:768px;display:grid;grid-template-columns:5fr 7fr;background:var(--stone)}
+.top{position:absolute;top:0;left:0;width:41.66%;display:flex;justify-content:space-between;align-items:center;padding:24px 32px 24px 64px;z-index:2}
+.top a:not(.mark){color:var(--ink);font-weight:500;text-decoration:none}
+.h-copy{padding:144px 32px 48px 64px;display:flex;flex-direction:column}
+.h-copy h1{font:750 var(--s7)/0.9 var(--disp);font-stretch:75%;letter-spacing:-0.02em}
+.h-copy h1 span{display:block}
+.h-copy p{margin-top:32px;font-size:var(--s1);line-height:1.45;max-width:26ch}
+.buy{margin-top:auto;display:flex;align-items:flex-end;gap:24px;justify-content:space-between}
+.price{font:700 var(--s3)/1 var(--disp);font-stretch:75%}
+.price small{display:block;margin-top:6px;font:400 var(--s-1)/1.3 var(--text);font-stretch:100%}
+.h-img{position:relative;overflow:hidden}
+.h-img img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.cap{right:24px;bottom:24px}
+/* mid: what's inside */
+.inside{background:var(--stone);padding:96px 0 120px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--gut);display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gut)}
+.i-img{grid-column:1/6;position:relative;align-self:start}
+.i-img img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 45%}
+.i-img .cap{left:16px;bottom:16px;right:auto}
+.i-txt{grid-column:7/13}
+.i-txt h2{font:750 var(--s6)/0.92 var(--disp);font-stretch:75%;letter-spacing:-0.01em}
+.facts{margin-top:48px;border-top:1.5px solid var(--ink)}
+.facts div{display:grid;grid-template-columns:1fr auto;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
+.facts dt{font-size:var(--s1)}
+.facts dd{font:700 var(--s4)/1 var(--disp);font-stretch:75%;font-variant-numeric:tabular-nums lining-nums}
+.facts dd small{font-size:var(--s1);font-weight:600;margin-left:6px}
+.i-txt p.ing{margin-top:32px;max-width:60ch}
+.i-txt p.fine{margin-top:16px}
+@media (max-width:600px){
+  .hero{height:auto;grid-template-columns:1fr}
+  .top{position:relative;width:auto;padding:16px}
+  .top a:not(.mark){display:none}
+  .h-img{order:1;height:390px}
+  .h-copy{order:2;padding:20px 16px 24px}
+  .h-copy h1{font-size:var(--s4);line-height:0.95}
+  .h-copy h1 span{display:inline}
+  .h-copy p{margin-top:12px;font-size:var(--s0);max-width:none}
+  .buy{margin-top:16px;align-items:center}
+  .price{font-size:var(--s2)}
+  .top{order:0}
+  .cap{right:12px;bottom:12px}
+  .inside{padding:64px 0}
+  .wrap{grid-template-columns:repeat(4,1fr);column-gap:16px;padding:0 16px}
+  .i-img{grid-column:1/5;order:2;margin-top:32px}
+  .i-txt{grid-column:1/5}
+  .i-txt h2{font-size:var(--s4)}
+  .facts{margin-top:24px}
+  .facts dd{font-size:var(--s3)}
+}
+</style></head><body>
+<section class="hero" id="hero">
+  <header class="top"><a class="mark" href="#"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.6" fill="none" stroke="#14201B" stroke-width="2.2"/><path d="M1.4 10a8.6 8.6 0 0 1 17.2 0z" fill="#14201B"/></svg> maximus</a><a href="#">Flavours</a></header>
+  <div class="h-copy"><h1><span>Nimbu.</span> <span>Orange.</span> <span>Aam panna.</span></h1>
+    <p>Thirty sticks to a carton, one flavour each. Sodium, potassium and magnesium. Tear one into 250&nbsp;ml of water.</p>
+    <div class="buy"><div class="price num">₹2,100<small>30 sticks, incl. all taxes. Founder's working price.</small></div><a class="btn" href="#">Pre-order for&nbsp;<span class="num">₹2,100</span></a></div></div>
+  <div class="h-img"><img src="../../renders/web/H2_flavour-sticks-flatlay-1x1_render.webp" alt="Render, top down, of three planned stick sachets on pale oak: nimbu, orange and aam panna, each with the level ring filled to a different height" width="2000" height="2000"><span class="cap">Render of the planned sticks</span></div>
+</section>
+<section class="inside" id="mid"><div class="wrap">
+  <figure class="i-img"><img src="../../img/A2_back-panel_render_nocap.webp" alt="Render of the back panel of the planned nimbu carton, showing the ingredient list and nutrition table" width="1600" height="1880" loading="lazy"><span class="cap">Render of the planned pack, dummy label values</span></figure>
+  <div class="i-txt"><h2>Read the back before the front.</h2>
+    <dl class="facts">
+      <div><dt>Sodium</dt><dd>250<small>mg</small></dd></div>
+      <div><dt>Potassium</dt><dd>100<small>mg</small></dd></div>
+      <div><dt>Magnesium</dt><dd>30<small>mg</small></dd></div>
+      <div><dt>Energy</dt><dd>3<small>kcal</small></dd></div>
+    </dl>
+    <p class="ing">Erythritol, citric acid, salt, potassium chloride, magnesium citrate, lemon fruit powder, lime-lemon flavouring, steviol glycosides (stevia), anticaking agent.</p>
+    <p class="fine">Per 5&nbsp;g stick, nimbu. Draft targets from our formulation brief, not measured. Published values follow the lab report.</p></div>
+</div></section>
+</body></html>

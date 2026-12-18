@@ -39,6 +39,9 @@ Pass bar (proposed): all must-pass items = 1 and at least 12 of 15 total.
 
 # Part B: Formulation brief for co-packers (sendable once the founder approves)
 
+> **Update 2026-12-09:** For vitamins, minerals and the Indian legal ceilings, `formulation/humantra-class-brief.md` supersedes B2 ("Vitamins and other additions: none") and B3 (ranges), and adds the Option A / Option B decision. Sweetener limits and the licence route depend on that decision; do not send Part B until the food-law professional has answered the questions in section 7 of that file.
+
+
 ## B1. Summary
 We are developing a powdered drink mix in single-serve sticks for adults in India, sold online by courier. We are looking for an FSSAI-licensed manufacturer to develop flavour systems, produce samples, and then a first commercial batch. We ask for a written quote, MOQ, lead time and sample terms.
 
