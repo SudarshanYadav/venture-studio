@@ -2,18 +2,18 @@
 
 2026-12-20. Desk research only; nobody has been contacted. Details are as published by each company or listing; check before use.
 
-| # | Company | City | Best for | Phone | Email | Website |
-|---|---|---|---|---|---|---|
-| 1 | Fermentis Life Sciences | Manesar, Haryana | Creatine and private label | +91 87964 03704 | pm_executive@fermentislife.com | fermentislife.com |
-| 2 | Sapiens Labs | Baddi, HP (office Chandigarh) | Creatine sachets proven | +91 80438 45109 (IndiaMART); +91 1538 748576 (ZoomInfo) | not found | sapienslabs.info |
-| 3 | Infy Life Science | Gandhinagar, Gujarat | Electrolyte stick packs, fast samples | +91 90239 33030 | info@infylifescience.com | infylifescience.com |
-| 4 | Tirupati Wellness Pvt Ltd | Paonta Sahib, HP | Creatine maker for a brand | +91 98167 00121 | info@tirupatigroup.co.in | tirupatigroup.co.in |
-| 5 | Tirupati Lifesciences | Paonta Sahib, HP | Makes HydraSalt powder | +91 98167 00122 | info@tirupatigroup.co.in | tirupatigroup.co.in |
-| 6 | Akums (Maxcure Nutravedics) | Haridwar, Uttarakhand | Large maker, stick packs | +91 99990 12080 | enquiry@akums.net | akums.in |
-| 7 | Biofril Healthcare | Nalagarh, HP | Small maker, MOQ published | +91 97658 93730 (also WhatsApp) | biofrilhealthcare@gmail.com | biofril.com |
-| 8 | Sonfus Pharma | Silvassa, Dadra & NH | Sachets, no stated minimum | +91 91526 03821 | plant@sonfus.com | sonfuspharma.com |
-| 9 | Halewood Laboratories | Ahmedabad, Gujarat | Instant drink powders | +91 79 2646 4701; +91 22 2683 9491 (Mumbai) | info@halewoodlabs.com | halewoodlabs.com |
-| 10 | Higer Health Science | Mumbai | Instant drink sachets, low MOQ | +91 99870 37554; +91 98202 76554 | info@higerhealth.com | higerhealth.com |
+| # | Company | Already makes for (competitor) | City | Best for | Phone | Email | Website |
+|---|---|---|---|---|---|---|---|
+| 1 | Fermentis Life Sciences | BeastLife, UP&RUN, Wishnew | Manesar, Haryana | Creatine and private label | +91 87964 03704 | pm_executive@fermentislife.com | fermentislife.com |
+| 2 | Sapiens Labs | MuscleBlaze, AQUON | Baddi, HP (office Chandigarh) | Creatine sachets proven | +91 80438 45109 (IndiaMART); +91 1538 748576 (ZoomInfo) | not found | sapienslabs.info |
+| 3 | Infy Life Science | none known | Gandhinagar, Gujarat | Electrolyte stick packs, fast samples | +91 90239 33030 | info@infylifescience.com | infylifescience.com |
+| 4 | Tirupati Wellness Pvt Ltd | Wellbeing Nutrition (creatine) | Paonta Sahib, HP | Creatine maker for a brand | +91 98167 00121 | info@tirupatigroup.co.in | tirupatigroup.co.in |
+| 5 | Tirupati Lifesciences | HydraSalt, Briyo | Paonta Sahib, HP | Makes HydraSalt powder | +91 98167 00122 | info@tirupatigroup.co.in | tirupatigroup.co.in |
+| 6 | Akums (Maxcure Nutravedics) | MuscleBlaze (sachets) | Haridwar, Uttarakhand | Large maker, stick packs | +91 99990 12080 | enquiry@akums.net | akums.in |
+| 7 | Biofril Healthcare | none known | Nalagarh, HP | Small maker, MOQ published | +91 97658 93730 (also WhatsApp) | biofrilhealthcare@gmail.com | biofril.com |
+| 8 | Sonfus Pharma | none known | Silvassa, Dadra & NH | Sachets, no stated minimum | +91 91526 03821 | plant@sonfus.com | sonfuspharma.com |
+| 9 | Halewood Laboratories | PII | Ahmedabad, Gujarat | Instant drink powders | +91 79 2646 4701; +91 22 2683 9491 (Mumbai) | info@halewoodlabs.com | halewoodlabs.com |
+| 10 | Higer Health Science | none known | Mumbai | Instant drink sachets, low MOQ | +91 99870 37554; +91 98202 76554 | info@higerhealth.com | higerhealth.com |
 
 ## 1. Fermentis Life Sciences
 **Summary:** Contract maker of sports nutrition and private-label products.  
