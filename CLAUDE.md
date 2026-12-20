@@ -30,7 +30,7 @@ Agents start with no memory of this conversation. Every brief includes:
 - **Goal**: one or two sentences, and what decision it feeds.
 - **Context**: venture, relevant numbers, constraints, what was tried before (link the files: `ventures/<venture>/BRIEF.md`, finance outputs, decisions).
 - **Playbooks/skills to read**: exact paths (e.g. `playbooks/smoke-test.md`, `.claude/skills/cro/SKILL.md`).
-- **Deliverables + paths**: under `ventures/<venture>/<team>/` (finance, landing, marketing).
+- **Deliverables + paths**: under `ventures/<venture>/<team>/` (finance, landing, marketing). Every deliverable the founder reads starts with a one-page plain summary (model: `ventures/lavan-electrolyte/product/formulation/simple/formulation-simple.md`); detail goes in a separate linked file (founder 2026-12-20).
 - **Verification**: how the agent proves it works (script checks, Playwright screenshots, recomputed numbers, compliance checklist).
 - **Report format**: short summary, file paths, assumptions, open risks, anything unverified, and it ends with **"What I'd do differently / what we're missing"**: gaps, wrong assumptions, ignored opportunities, ranked by impact.
 - **Guardrails**: legal rules below; no outward-facing actions.

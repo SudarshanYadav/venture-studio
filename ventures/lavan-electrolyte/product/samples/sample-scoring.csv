@@ -1,0 +1,5 @@
+sample_id,packer,recipe_code,date_received,received_by,sticks_received,packer_batch_no,coa_received_YN,coa_na_mg,coa_k_mg,coa_mg_mg,coa_creatine_g,coa_vitd_iu,target_na_mg,target_k_mg,target_mg_mg,target_creatine_g,target_vitd_iu_label,na_within_target_YN,k_within_target_YN,mg_within_target_YN,stick_seal_leaks_YN,free_flowing_1to9,caking_lumps_YN,dissolves_cold_water_under_60s_YN,seconds_to_dissolve,sediment_none_light_heavy,creatine_grit_none_slight_obvious,creatine_sediment_2min_none_light_heavy,cold_water_4C_grit_none_slight_obvious,saltiness_1to9,sweetness_1to9,stevia_aftertaste_1to9_9_is_none,sourness_1to9,flavour_true_to_name_1to9,overall_1to9,tester_initials,notes
+,,A+-Nimbu,,,,,,,,,,,250,100,30,3.0,480,,,,,,,,,,,,,,,,,,,,
+,,A+-Orange,,,,,,,,,,,250,100,30,3.0,480,,,,,,,,,,,,,,,,,,,,
+,,A+-AamPanna,,,,,,,,,,,250,100,30,3.0,480,,,,,,,,,,,,,,,,,,,,
+,,A2+-Nimbu,,,,,,,,,,,250,100,30,3.0,480,,,,,,,,,,,,,,,,,,,,

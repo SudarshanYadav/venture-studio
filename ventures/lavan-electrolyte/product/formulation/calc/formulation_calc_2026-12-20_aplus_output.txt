@@ -1,0 +1,115 @@
+==============================================================================
+1. CREATINE: monohydrate vs creatine content
+==============================================================================
+M creatine 131.13, M monohydrate 149.15, creatine fraction 87.9 %
+3.0 g monohydrate = 2.64 g creatine -> at or under the 3 g/day Schedule III cap on either reading (which basis applies = professional question)
+
+==============================================================================
+2. VITAMIN D3
+==============================================================================
+RDA (ICMR-NIN 2020, adults, men and women) = 600 IU = 15 ug
+Input 600 IU = 15.0 ug = 100 % RDA
+Label 480 IU = 12.0 ug = 80 % RDA; input/label = 1.25 (overage 25 %, allowed up to 30 %)
+Premix at 100,000 IU/g: 600/100000 = 6.0 mg per stick = 750 ppm of the stick (needs a pre-blend for even mixing)
+
+==============================================================================
+3. OPTION A+ RECIPES, grams per 8.0 g stick (balance = erythritol)
+==============================================================================
+
+--- A+ Nimbu ---
+NaCl                                                          0.508 g
+Na3-citrate.2H2O                                              0.213 g
+KCl                                                           0.191 g
+Mg-gluconate (anhyd)                                          0.512 g
+citric acid                                                   0.500 g
+malic acid                                                    0.000 g
+steviol glycosides (Reb A 97, 50% / Reb M 95, 50% blend)      0.008 g
+silicon dioxide (INS 551) anticaking                          0.050 g
+natural flavour powder (lime/lemon/orange/mango)              0.100 g
+lemon fruit powder                                            0.200 g
+black salt (kala namak)                                       0.030 g
+creatine monohydrate                                          3.000 g
+vitamin D3 premix 100,000 IU/g                                0.006 g
+erythritol                                                    2.682 g
+TOTAL 8.000 g | Na 250.0 K 100.0 Mg 30.0 mg | creatine monohydrate 3.00 g | D3 input 600 IU
+
+--- A+ Orange ---
+NaCl                                                          0.508 g
+Na3-citrate.2H2O                                              0.213 g
+KCl                                                           0.191 g
+Mg-gluconate (anhyd)                                          0.512 g
+citric acid                                                   0.500 g
+malic acid                                                    0.100 g
+steviol glycosides (Reb A 97, 50% / Reb M 95, 50% blend)      0.008 g
+silicon dioxide (INS 551) anticaking                          0.050 g
+natural flavour powder (lime/lemon/orange/mango)              0.120 g
+orange colour (carrot/beta-carotene, fruit-veg)               0.020 g
+creatine monohydrate                                          3.000 g
+vitamin D3 premix 100,000 IU/g                                0.006 g
+erythritol                                                    2.772 g
+TOTAL 8.000 g | Na 250.0 K 100.0 Mg 30.0 mg | creatine monohydrate 3.00 g | D3 input 600 IU
+
+--- A+ Aam panna ---
+NaCl                                                          0.508 g
+Na3-citrate.2H2O                                              0.213 g
+KCl                                                           0.191 g
+Mg-gluconate (anhyd)                                          0.512 g
+citric acid                                                   0.500 g
+malic acid                                                    0.100 g
+steviol glycosides (Reb A 97, 50% / Reb M 95, 50% blend)      0.008 g
+silicon dioxide (INS 551) anticaking                          0.050 g
+natural flavour powder (lime/lemon/orange/mango)              0.080 g
+amchur / raw-mango powder                                     0.350 g
+cumin powder                                                  0.030 g
+black salt (kala namak)                                       0.030 g
+creatine monohydrate                                          3.000 g
+vitamin D3 premix 100,000 IU/g                                0.006 g
+erythritol                                                    2.422 g
+TOTAL 8.000 g | Na 250.0 K 100.0 Mg 30.0 mg | creatine monohydrate 3.00 g | D3 input 600 IU
+
+--- A2+ Nimbu (Mg citrate; thaumatin not costed) ---
+NaCl                                                          0.508 g
+Na3-citrate.2H2O                                              0.213 g
+KCl                                                           0.191 g
+citric acid                                                   0.500 g
+malic acid                                                    0.000 g
+steviol glycosides (Reb A 97, 50% / Reb M 95, 50% blend)      0.008 g
+silicon dioxide (INS 551) anticaking                          0.050 g
+natural flavour powder (lime/lemon/orange/mango)              0.100 g
+lemon fruit powder                                            0.200 g
+black salt (kala namak)                                       0.030 g
+Mg3-citrate2 (anhyd)                                          0.186 g
+creatine monohydrate                                          3.000 g
+vitamin D3 premix 100,000 IU/g                                0.006 g
+erythritol                                                    3.008 g
+TOTAL 8.000 g | Na 250.0 K 100.0 Mg 30.0 mg | creatine monohydrate 3.00 g | D3 input 600 IU
+
+==============================================================================
+4. COST per stick, ingredients only, ex-GST, +5 % wastage (E), vs Option A (5 g)
+==============================================================================
+                                                 low    base    high
+Option A  Nimbu                                 0.80    1.38    2.59
+Option A+ Nimbu                                 1.74    2.80    7.11
+  delta per stick                                 0.94    1.42    4.52
+  delta per 30 sticks                             28.3    42.6   135.6
+Option A  Orange                                0.81    1.41    2.72
+Option A+ Orange                                1.76    2.83    7.24
+  delta per stick                                 0.94    1.42    4.52
+  delta per 30 sticks                             28.3    42.6   135.6
+Option A  Aam panna                             0.76    1.32    2.47
+Option A+ Aam panna                             1.70    2.74    6.99
+  delta per stick                                 0.94    1.42    4.52
+  delta per 30 sticks                             28.3    42.6   135.6
+Creatine alone per stick: 0.95 / 1.42 / 4.50; vitamin D premix: 0.001 / 0.004 / 0.019 (negligible; even a vegan lichen D3 at 10x the price stays under Rs 0.2)
+Film and fill are NOT recomputed (8 g fill differs from the 5 g figures in REPORT section F): Unknown until quoted.
+
+==============================================================================
+5. DISSOLVING AND SWEETNESS CHECKS
+==============================================================================
+250 ml: creatine 12.0 g/L; sodium 43.5 mmol/L
+300 ml: creatine 10.0 g/L; sodium 36.2 mmol/L
+Creatine monohydrate solubility in water (literature from memory, I, Low): about 6 g/L at 4 C, 14 g/L at 20 C, 34 g/L at 50 C.
+=> 3 g in 250 ml (12 g/L) is near saturation at 20 C and over it in cold water; 300 ml (10 g/L) is safer.
+Sweetness ~ 3.74 g sucrose-equivalent per stick (I); per 300 ml = 1.25 g/100 ml (same as Option A; erythritol 2.68 g)
+
+ASSERTS PASSED: Na/K/Mg 250/100/30, creatine 3.0 g, vitamin D input <= RDA and within overage, totals = 8.000 g for every recipe.
