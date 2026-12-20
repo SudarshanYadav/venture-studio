@@ -1,25 +1,26 @@
 # Email to Fermentis Life Sciences (DRAFT, not sent; needs founder OK)
 
 To: pm_executive@fermentislife.com (published address; see ../contacts.md)
-Word count of the email text below (subject to sign-off): 235
+Word count of the email text below (subject to sign-off): 255
 
 ---
 
-Subject: Quote and sample request: powdered drink mix, 5 g stick packs, 30 per carton
+Subject: Quote and sample request: powdered drink mix, 8 g stick packs, 30 per carton
 
 Dear Fermentis Life Sciences team,
 
-We are a new Indian food brand planning a first run of a powdered drink mix. Please tell us whether you can blend and fill stick packs in house or whether packing is done by another firm (name it and its licence), and which of your units in IMT Manesar would make our product.
+We are a new Indian food brand planning a first run of a powdered drink mix. Please tell us whether you can blend and fill stick packs in house or whether packing is done by another firm (name it and its licence); which Manesar unit would make it.
 
-Product: powdered drink mix, 5 g per stick, dissolved in 250 to 300 ml of water, 30 sticks per carton. Ingredient targets per stick: sodium 250 mg, potassium 100 mg, magnesium 30 mg. Sweetened with steviol glycosides and erythritol only (no sucralose, acesulfame K, aspartame or saccharin). Colour from fruit or vegetable sources only. No vitamins, zinc or other additions.
+Product: powdered drink mix, about 8 g stick, mixed into 300 ml of water, 30 per carton. Per stick: sodium 250 mg, potassium 100 mg, magnesium 30 mg, creatine monohydrate 3.0 g, vitamin D3 480 IU (12 µg) (label) from 600 IU (15 µg) input. Sweetened with steviol glycosides and erythritol only. Colour from fruit or vegetable sources only. Adults only.
 
 Please could you tell us:
 
-1. Your FSSAI licence number, holder, categories, validity and plant address.
-2. Whether you fill stick packs in house, and your film width and fill range.
-3. MOQ per flavour, and price per 1,000 sticks at three volume tiers (powder, film, conversion separate).
-4. Sample cost and lead time for 20 sticks each of: Nimbu (lime-lemon), Orange, Aam panna (raw mango), and one alternative Nimbu variant.
-5. Whether you will sign a confidentiality and non-use agreement before we share the full gram recipe. We will not share it until then.
+1. FSSAI licence number, holder, categories (does it cover nutraceuticals, e.g. creatine?), validity, plant address.
+2. Whether you fill 8 g stick packs in house; film width and fill range.
+3. MOQ per flavour; price per 1,000 sticks at three volume tiers (powder, film, conversion separate).
+4. Can you blend 3 g micronised creatine and a small vitamin D3 premix (vegetarian source preferred) evenly, and what blend tests do you run?
+5. Sample cost and lead time, 20 sticks each of: Nimbu (lime-lemon), Orange, Aam panna (raw mango), and one alternative Nimbu variant.
+6. Will you sign a confidentiality and non-use agreement before we share the gram recipe? We will not share it until then.
 
 Thank you.
 

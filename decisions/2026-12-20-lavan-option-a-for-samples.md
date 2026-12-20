@@ -1,5 +1,7 @@
 # 2026-12-20: Lavan Option A "Daily Light" is the formula to sample
 
+> **Superseded by** [2026-12-20 Option A+](2026-12-20-lavan-option-a-plus-creatine-vitd.md) (Option A plus 3 g creatine and vitamin D3). The text below is kept as the record of the earlier decision.
+
 ## Decision
 
 Founder, 2026-12-20: **Option A "Daily Light"** is the formula to sample.
