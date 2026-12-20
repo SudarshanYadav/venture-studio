@@ -44,3 +44,17 @@ Budget used: 17 searches, 22 fetches (several failed).
 | 34 | Search results: thekredible.com, entrackr.com, inc42.com/company pages, tracxn, modash.io, afaqs.com, medianews4u.com (campaigns) | revenue conflicts, campaigns for other products | S |
 | 35 | https://www.foodresearchlab.com/?p=73001 | AQUON (July 2026, Rs299/6), first 100,000 characters read | O (roundup, L) |
 | 36 | Nykaa Raspberry Lemon /p/20193755 (503), Tira Beauty (403), Amazon.in search (503), Meta Ad Library (403), archive.org (404), two brand slugs (404) | | B |
+
+## Added 2026-12-15: adjacent supplements screen (see adjacent-supplements-screen.md)
+| # | URL | Used for | Tag |
+|---|---|---|---|
+| 37 | https://fssai.gov.in/upload/uploadfiles/files/Direction_New_compressed.pdf | FSSAI Nutra Regulations 2022 (Annexure 1): creatine 3 g/day adults only (Sched. III A item 14), health supplement scope "not to treat or cure any deficiency", one-RDA cap, magnesium salts, claims para; PDF converted to text locally, 2026-12-15 | O |
+| 38 | https://www.nutraingredients.com/Article/2026/06/22/creatine-chews-muscleblazes-new-launch-to-capture-lifestyle-cognitive-users/ | MuscleBlaze chews, creatine largest SKU, lifestyle users | O |
+| 39 | https://openthemagazine.com/business/indias-supplements-market-could-nearly-double-digital-first-brands-want-a-bigger-share-report | Redseer market, quick-commerce mix (creatine 8%) | O |
+| 40 | https://inc42.com/features/making-sense-of-the-nutraceutical-gold-rush/ | enforcement, magnesium/D3 combos, creatine limit (year mismatch) | O |
+| 41 | https://www.oneindia.com/business/fssai-cracks-down-on-bournvita-amway-and-150-brands-over-misleading-food-claims-8187055.html | 150+ notices, Juza "boost immunity" removal, 2026-08-25 | O |
+| 42 | https://www.1mg.com/otc/gssb-creatine-gummies-sweet-strawberry-no-added-sugar-otc1110630 | creatine gummies price, dose, no FSSAI number shown | O |
+| 43 | https://indiantelevision.com/mam/man-matters-enters-performance-nutrition-with-creatineelectrolyte/ | Man Matters Creatine+Electrolyte launch | O |
+| 44 | Search snippets: PMC9254792, PMC4318108 (vitamin D prevalence); Nykaa Vlado's/Inlife D3, Amazon.in D3 searches, 1mg Super D3; Nykaa/Flipkart MuscleBlaze CreAMP; Blind posts (teamblind.com); Mint/Magzter magnesium; Protyze, GNC, Beast Life launches; Euromonitor/Mintel/LocalCircles summaries | prevalence, prices, themes | S |
+| 45 | Nykaa creatine category (503), ThePrint GNC (timeout), foodresearchlab creatine ranking (no data in first 100k chars), Meta Ad Library, Google Trends, Reddit | | B |
+Budget used: 13 searches, 11 fetches.
