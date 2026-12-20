@@ -1,0 +1,191 @@
+==============================================================================
+1. MASS FRACTION OF THE ELEMENT IN EACH SALT FORM (computed from molar mass)
+==============================================================================
+NaCl                     M =    58.44 g/mol   Na =  39.34 %   (1 g gives  393.4 mg Na)
+KCl                      M =    74.55 g/mol    K =  52.45 %   (1 g gives  524.5 mg K)
+Na3-citrate.2H2O         M =   294.10 g/mol   Na =  23.45 %   (1 g gives  234.5 mg Na)
+K3-citrate.H2O           M =   324.41 g/mol    K =  36.16 %   (1 g gives  361.6 mg K)
+Mg-gluconate (anhyd)     M =   414.60 g/mol   Mg =   5.86 %   (1 g gives   58.6 mg Mg)
+Mg-gluconate.2H2O        M =   450.63 g/mol   Mg =   5.39 %   (1 g gives   53.9 mg Mg)
+Mg3-citrate2 (anhyd)     M =   451.11 g/mol   Mg =  16.16 %   (1 g gives  161.6 mg Mg)
+Mg-malate (anhyd)        M =   156.38 g/mol   Mg =  15.54 %   (1 g gives  155.4 mg Mg)
+MgCl2.6H2O               M =   203.30 g/mol   Mg =  11.96 %   (1 g gives  119.6 mg Mg)
+MgO                      M =    40.30 g/mol   Mg =  60.30 %   (1 g gives  603.0 mg Mg)
+Ca3-citrate2.4H2O        M =   570.49 g/mol   Ca =  21.08 %   (1 g gives  210.8 mg Ca)
+Zn3-citrate2.2H2O        M =   610.37 g/mol   Zn =  32.13 %   (1 g gives  321.3 mg Zn)
+Cl in NaCl = 60.66 %, Cl in KCl = 47.55 %
+Steviol-equivalent fraction (steviol 318.45 / glycoside M): {'Reb A': 32.9, 'Reb M': 24.7, 'Stevioside': 39.6} %
+
+==============================================================================
+2. FORMULATIONS, grams per 5.0 g stick (balance = erythritol)
+==============================================================================
+
+--- A Daily Light / Nimbu ---
+ingredient                                                  g/stick   Rs low  Rs base  Rs high
+NaCl                                                          0.508    0.003    0.010    0.023
+Na3-citrate.2H2O                                              0.213    0.016    0.019    0.044
+KCl                                                           0.191    0.006    0.010    0.048
+Mg-gluconate (anhyd)                                          0.512    0.051    0.143    0.461
+citric acid                                                   0.500    0.030    0.040    0.060
+malic acid                                                    0.000    0.000    0.000    0.000
+steviol glycosides (Reb A 97, 50% / Reb M 95, 50% blend)      0.008    0.040    0.131    0.136
+silicon dioxide (INS 551) anticaking                          0.050    0.008    0.013    0.020
+natural flavour powder (lime/lemon/orange/mango)              0.100    0.040    0.150    0.400
+lemon fruit powder                                            0.200    0.026    0.057    0.060
+black salt (kala namak)                                       0.030    0.001    0.003    0.004
+erythritol                                                    2.688    0.538    0.739    1.210
+TOTAL (ingredients only, ex-tax, no wastage)                  5.000    0.758    1.315    2.465
+minerals per stick (recomputed from salt grams x fraction): Na 250.0 mg, K 100.0 mg, Mg 30.0 mg, Cl 399.1 mg
+
+--- A Daily Light / Orange ---
+ingredient                                                  g/stick   Rs low  Rs base  Rs high
+NaCl                                                          0.508    0.003    0.010    0.023
+Na3-citrate.2H2O                                              0.213    0.016    0.019    0.044
+KCl                                                           0.191    0.006    0.010    0.048
+Mg-gluconate (anhyd)                                          0.512    0.051    0.143    0.461
+citric acid                                                   0.500    0.030    0.040    0.060
+malic acid                                                    0.100    0.010    0.015    0.025
+steviol glycosides (Reb A 97, 50% / Reb M 95, 50% blend)      0.008    0.040    0.131    0.136
+silicon dioxide (INS 551) anticaking                          0.050    0.008    0.013    0.020
+natural flavour powder (lime/lemon/orange/mango)              0.120    0.048    0.180    0.480
+orange colour (carrot/beta-carotene, fruit-veg)               0.020    0.006    0.016    0.040
+erythritol                                                    2.778    0.556    0.764    1.250
+TOTAL (ingredients only, ex-tax, no wastage)                  5.000    0.773    1.341    2.586
+minerals per stick (recomputed from salt grams x fraction): Na 250.0 mg, K 100.0 mg, Mg 30.0 mg, Cl 399.1 mg
+
+--- A Daily Light / Aam panna ---
+ingredient                                                  g/stick   Rs low  Rs base  Rs high
+NaCl                                                          0.508    0.003    0.010    0.023
+Na3-citrate.2H2O                                              0.213    0.016    0.019    0.044
+KCl                                                           0.191    0.006    0.010    0.048
+Mg-gluconate (anhyd)                                          0.512    0.051    0.143    0.461
+citric acid                                                   0.500    0.030    0.040    0.060
+malic acid                                                    0.100    0.010    0.015    0.025
+steviol glycosides (Reb A 97, 50% / Reb M 95, 50% blend)      0.008    0.040    0.131    0.136
+silicon dioxide (INS 551) anticaking                          0.050    0.008    0.013    0.020
+natural flavour powder (lime/lemon/orange/mango)              0.080    0.032    0.120    0.320
+amchur / raw-mango powder                                     0.350    0.032    0.077    0.105
+cumin powder                                                  0.030    0.006    0.010    0.015
+black salt (kala namak)                                       0.030    0.001    0.003    0.004
+erythritol                                                    2.428    0.486    0.668    1.093
+TOTAL (ingredients only, ex-tax, no wastage)                  5.000    0.719    1.259    2.353
+minerals per stick (recomputed from salt grams x fraction): Na 250.0 mg, K 100.0 mg, Mg 30.0 mg, Cl 399.1 mg
+
+--- B Strong (sweat-day) / Nimbu ---
+ingredient                                                  g/stick   Rs low  Rs base  Rs high
+NaCl                                                          1.017    0.005    0.020    0.046
+Na3-citrate.2H2O                                              0.426    0.032    0.038    0.087
+KCl                                                           0.381    0.011    0.019    0.095
+Mg-gluconate (anhyd)                                          1.023    0.102    0.287    0.921
+citric acid                                                   0.450    0.027    0.036    0.054
+malic acid                                                    0.000    0.000    0.000    0.000
+steviol glycosides (Reb A 97, 50% / Reb M 95, 50% blend)      0.008    0.040    0.131    0.136
+silicon dioxide (INS 551) anticaking                          0.050    0.008    0.013    0.020
+natural flavour powder (lime/lemon/orange/mango)              0.100    0.040    0.150    0.400
+lemon fruit powder                                            0.200    0.026    0.057    0.060
+black salt (kala namak)                                       0.030    0.001    0.003    0.004
+erythritol                                                    1.314    0.263    0.361    0.591
+TOTAL (ingredients only, ex-tax, no wastage)                  5.000    0.555    1.115    2.415
+minerals per stick (recomputed from salt grams x fraction): Na 500.0 mg, K 200.0 mg, Mg 60.0 mg, Cl 798.1 mg
+
+--- C Coconut-base Daily / Orange ---
+ingredient                                                  g/stick   Rs low  Rs base  Rs high
+NaCl                                                          0.508    0.003    0.010    0.023
+Na3-citrate.2H2O                                              0.213    0.016    0.019    0.044
+KCl                                                           0.191    0.006    0.010    0.048
+Mg-gluconate (anhyd)                                          0.512    0.051    0.143    0.461
+citric acid                                                   0.500    0.030    0.040    0.060
+malic acid                                                    0.100    0.010    0.015    0.025
+steviol glycosides (Reb A 97, 50% / Reb M 95, 50% blend)      0.008    0.040    0.131    0.136
+silicon dioxide (INS 551) anticaking                          0.050    0.008    0.013    0.020
+natural flavour powder (lime/lemon/orange/mango)              0.120    0.048    0.180    0.480
+orange colour (carrot/beta-carotene, fruit-veg)               0.020    0.006    0.016    0.040
+coconut water powder                                          1.000    0.600    0.900    1.400
+erythritol                                                    1.778    0.356    0.489    0.800
+TOTAL (ingredients only, ex-tax, no wastage)                  5.000    1.173    1.966    3.536
+minerals per stick (recomputed from salt grams x fraction): Na 250.0 mg, K 100.0 mg, Mg 30.0 mg, Cl 399.1 mg
+
+==============================================================================
+3. SODIUM CONCENTRATION IN THE GLASS (mmol/L) = (mg Na / 22.99) / litres
+==============================================================================
+Supply6 Salts, 800 mg in 500 ml (own directions)                                        69.6 mmol/L
+UP&RUN, 1000 mg in 500 ml (own site, low end of 500-1000 ml)                            87.0 mmol/L
+UP&RUN, 1000 mg in 1000 ml                                                              43.5 mmol/L
+HydraSalt, 304 mg in 250 ml (pack says 250 ml)                                          52.9 mmol/L
+Fast&Up Reload tablet, 180 mg in 250 ml                                                 31.3 mmol/L
+Dr Morepen Hydrolyte, 200 mg in 250 ml                                                  34.8 mmol/L
+Option A, 250 mg in 250 ml                                                              43.5 mmol/L
+Option A, 250 mg in 300 ml                                                              36.2 mmol/L
+Option B, 500 mg in 500 ml                                                              43.5 mmol/L
+Option B, 500 mg in 400 ml                                                              54.4 mmol/L
+Reference: WHO reduced-osmolarity formula sodium (published figure, NOT our product)  75 mmol/L (figure from foodresearchlab page, opened)
+Sodium chloride equivalent of Option A in 250 ml: 0.254 % w/v (= g NaCl per 100 ml)
+
+==============================================================================
+4. DO THE COMPETITOR LABELS ADD UP? Salt grams implied by the printed mg
+==============================================================================
+Supply6 (4.0 g stick) implied grams: {'NaCl': 2.034, 'KCl': 0.381, 'MgGluc_anh': 1.023, 'MgGluc_2H2O': 1.112, 'ZnCit': 0.017, 'Fibersol': 0.4}
+  listed ingredients (anhydrous gluconate) = 3.856 g; (dihydrate) = 3.944 g; stick = 4.0 g -> room left for citric acid, flavour, stevia = 0.144 / 0.056 g
+  Supply6 chloride from NaCl+KCl = 1415 mg (not printed)
+  NaCl share of the 4 g stick = 50.8 %
+UP&RUN (6.0 g stick) implied grams: {'NaCl': 2.542, 'KCl': 0.381, 'MgMalate': 0.386} -> sum 3.309 g; left for citric acid, flavour, INS 551, stevia, mangosteen extract = 2.691 g
+HydraSalt (6 g stick) implied grams: {'NaCl': 0.773, 'Kcit': 0.553, 'Mgcit': 1.547, 'Cacit': 0.474, 'coconut': 1.107, 'vitC': 0.065, 'B3': 0.011, 'B6': 0.002, 'citrulline': 0.1}
+  sum of listed = 4.632 g of 6.0 g; left for acid, sweetener, flavour, lycopene = 1.368 g
+  chloride if all from NaCl = 468.8 mg vs label 462.6 mg (diff -6.2 mg)
+
+==============================================================================
+5. STEVIOL-GLYCOSIDE CEILING (FSSAI Appendix A, 14.1.4: 200 mg/kg 'as steviol equivalents')
+==============================================================================
+glass 250 ml (~0.25 kg): max 50 mg steviol equivalents = 152 mg Reb A or 203 mg Reb M
+glass 300 ml (~0.30 kg): max 60 mg steviol equivalents = 182 mg Reb A or 243 mg Reb M
+glass 500 ml (~0.50 kg): max 100 mg steviol equivalents = 304 mg Reb A or 406 mg Reb M
+Design dose 8 mg glycosides per stick = 2.0-2.6 mg steviol equivalents (Reb M..Reb A) -> far below the ceiling; the limit is not what constrains the formula.
+If the 200 mg/kg limit were read on the POWDER AS SOLD: 8 mg Reb M in a 5 g stick = 1.97 mg steviol eq / 0.005 kg = 395 mg/kg (above 200). Read on the diluted drink (250 ml): 7.9 mg/kg (below 200). Which reading applies = professional question.
+If the 200 mg/kg limit were read on the POWDER AS SOLD: 8 mg Reb A in a 5 g stick = 2.63 mg steviol eq / 0.005 kg = 527 mg/kg (above 200). Read on the diluted drink (250 ml): 10.5 mg/kg (below 200). Which reading applies = professional question.
+Option A Nimbu sweetness ~ 3.75 g sucrose-equivalent per stick (= 1.50 g/100 ml in 250 ml; a sugar soft drink is ~10 g/100 ml). I, not tasted.
+
+==============================================================================
+6. 'SUGAR FREE' THRESHOLD (<= 0.5 g sugars per 100 g, FSSAI claims compendium) APPLIED TO A 5 g STICK
+==============================================================================
+0.5 g/100 g on a 5.0 g stick = 25 mg sugars per stick (if judged on the powder as sold)
+Supply6 prints 0.1 g total sugar in a 4 g stick = 2.5 g/100 g -> above 0.5 g/100 g (so a 'sugar free' claim would not follow from its own table).
+Option C coconut powder 1.0 g at an assumed 60-80 % sugars = 600-800 mg sugars per stick = 12-16 g/100 g (E; assay needed)
+
+==============================================================================
+7. COST BLOCK (ingredients only, ex-GST, Rs; E from listings; 30-stick carton)
+==============================================================================
+wastage allowance on powder = 5 % (I)
+option / flavour                     low/stick base/stick high/stick   low/30  base/30  high/30
+A Daily Light / Nimbu                     0.80       1.38       2.59     23.9     41.4     77.6
+A Daily Light / Orange                    0.81       1.41       2.72     24.3     42.2     81.5
+A Daily Light / Aam panna                 0.76       1.32       2.47     22.7     39.6     74.1
+B Strong (sweat-day) / Nimbu              0.58       1.17       2.54     17.5     35.1     76.1
+C Coconut-base Daily / Orange             1.23       2.06       3.71     36.9     61.9    111.4
+
+Cross-check against the 2026-11-29 desk estimate (4 g sachet, 500 mg Na, 200 K, 50 Mg, IndiaMART bulk): Rs 0.87 per sachet.
+salts only for that spec at today's base prices = Rs 0.15 per stick (salts are cheap; sweetener, flavour and Mg form drive the cost).
+
+==============================================================================
+8. COST DRIVERS, Option A Nimbu, base case (Rs per stick, share of total)
+==============================================================================
+erythritol                                                 Rs  0.739   56.2 %
+natural flavour powder (lime/lemon/orange/mango)           Rs  0.150   11.4 %
+Mg-gluconate (anhyd)                                       Rs  0.143   10.9 %
+steviol glycosides (Reb A 97, 50% / Reb M 95, 50% blend)   Rs  0.131   10.0 %
+lemon fruit powder                                         Rs  0.057    4.3 %
+citric acid                                                Rs  0.040    3.0 %
+Na3-citrate.2H2O                                           Rs  0.019    1.5 %
+silicon dioxide (INS 551) anticaking                       Rs  0.013    1.0 %
+NaCl                                                       Rs  0.010    0.8 %
+KCl                                                        Rs  0.010    0.7 %
+black salt (kala namak)                                    Rs  0.003    0.2 %
+malic acid                                                 Rs  0.000    0.0 %
+
+==============================================================================
+8b. MAGNESIUM FORM SWAP, 30 mg Mg per stick (base / low / high price, Rs per stick)
+==============================================================================
+Mg-gluconate (anhyd)      0.512 g   Rs low 0.051  base 0.143  high 0.461
+Mg3-citrate2 (anhyd)      0.186 g   Rs low 0.042  base 0.065  high 0.167
+Gluconate is 5.9 % Mg (bulky: 0.51 g of a 5 g stick); citrate is 16.2 % Mg (0.19 g) but is sour and less soluble (I).
+
+ASSERTS PASSED: every option returns its target Na/K/Mg from the salt grams, and sums to 5.000 g.

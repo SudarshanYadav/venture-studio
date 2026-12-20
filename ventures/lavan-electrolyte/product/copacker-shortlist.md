@@ -31,6 +31,8 @@ Observed: Akums and Foodsure list sachet (and for Akums, stick) formats on their
 10. Which of your customers (named with their permission) are in a similar category?
 
 ## 4. Quote-request template (not sent)
+Superseded 2026-12-12: use the 30-stick quote request in `formulation/REPORT.md` §D.
+
 > Subject: Quote request, powdered drink mix in stick packs (India, first run)
 > We are a new Indian food brand. Please quote for: a powdered drink mix, 4 to 6 g per stick, 20 sticks per carton; 3 flavours (lime-lemon, orange, raw-mango) and a variety carton; steviol-glycoside sweetened, no added sugar as design start; colours from fruit and vegetable powders. Please send: FSSAI licence number and category; MOQ per flavour and per printed film design; price per 1,000 sticks at three volume tiers; film and carton costs; sample terms (3 flavours x 20 sticks) and lead time; stability and CoA practice. The full brief is attached. We will sign an NDA before discussing the final formula.
 
